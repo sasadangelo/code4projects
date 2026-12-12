@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 400" width="760" height="400">
+  <defs>
+    <marker id="a-57606a" markerWidth="8" markerHeight="8" refX="7" refY="3.5" orient="auto"><path d="M0,0 L0,7 L8,3.5 Z" fill="#57606a"/></marker>
+    <marker id="a-2563eb" markerWidth="8" markerHeight="8" refX="7" refY="3.5" orient="auto"><path d="M0,0 L0,7 L8,3.5 Z" fill="#2563eb"/></marker>
+    <marker id="a-6d28d9" markerWidth="8" markerHeight="8" refX="7" refY="3.5" orient="auto"><path d="M0,0 L0,7 L8,3.5 Z" fill="#6d28d9"/></marker>
+    <marker id="a-0d9488" markerWidth="8" markerHeight="8" refX="7" refY="3.5" orient="auto"><path d="M0,0 L0,7 L8,3.5 Z" fill="#0d9488"/></marker>
+    <marker id="a-059669" markerWidth="8" markerHeight="8" refX="7" refY="3.5" orient="auto"><path d="M0,0 L0,7 L8,3.5 Z" fill="#059669"/></marker>
+    <marker id="a-d97706" markerWidth="8" markerHeight="8" refX="7" refY="3.5" orient="auto"><path d="M0,0 L0,7 L8,3.5 Z" fill="#d97706"/></marker>
+    <marker id="a-dc2626" markerWidth="8" markerHeight="8" refX="7" refY="3.5" orient="auto"><path d="M0,0 L0,7 L8,3.5 Z" fill="#dc2626"/></marker>
+    <marker id="a-3b4a5e" markerWidth="8" markerHeight="8" refX="7" refY="3.5" orient="auto"><path d="M0,0 L0,7 L8,3.5 Z" fill="#3b4a5e"/></marker>
+    <marker id="a-8b949e" markerWidth="8" markerHeight="8" refX="7" refY="3.5" orient="auto"><path d="M0,0 L0,7 L8,3.5 Z" fill="#8b949e"/></marker>
+    <marker id="a-2dd4bf" markerWidth="8" markerHeight="8" refX="7" refY="3.5" orient="auto"><path d="M0,0 L0,7 L8,3.5 Z" fill="#2dd4bf"/></marker>
+    <marker id="a-58a6ff" markerWidth="8" markerHeight="8" refX="7" refY="3.5" orient="auto"><path d="M0,0 L0,7 L8,3.5 Z" fill="#58a6ff"/></marker>
+    <marker id="a-a78bfa" markerWidth="8" markerHeight="8" refX="7" refY="3.5" orient="auto"><path d="M0,0 L0,7 L8,3.5 Z" fill="#a78bfa"/></marker>
+    <marker id="a-fbbf24" markerWidth="8" markerHeight="8" refX="7" refY="3.5" orient="auto"><path d="M0,0 L0,7 L8,3.5 Z" fill="#fbbf24"/></marker>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#0d1117"/><stop offset="100%" stop-color="#1a2332"/></linearGradient>
+  </defs>
+  <rect width="760" height="400" fill="url(#bg)" rx="12"/>
+  <g font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif">
+  <text x="380.0" y="72.0" text-anchor="middle" font-size="36" fill="#ffffff" font-weight="700">Choosing and Using</text>
+  <text x="380.0" y="116.0" text-anchor="middle" font-size="36" fill="#fbbf24" font-weight="700">an AI Model</text>
+  <text x="380.0" y="150.0" text-anchor="middle" font-size="15" fill="#8b949e">Tasks, model cards, costs, and risks</text>
+  <rect x="160.0" y="196.0" width="440.0" height="46.0" rx="23" fill="#161f2c" stroke="#fbbf24" stroke-width="2"/>
+  <text x="380.0" y="225.0" text-anchor="middle" font-size="17" fill="#e6edf3" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-weight="700">Llama-3-8B-Instruct-Q4_K_M.gguf</text>
+  <rect x="95.0" y="270.0" width="86.0" height="30.0" rx="15" fill="#161f2c" stroke="#0d9488" stroke-width="1.6"/>
+  <text x="138.0" y="290.0" text-anchor="middle" font-size="13" fill="#0d9488" font-weight="700">task</text>
+  <rect x="193.0" y="270.0" width="86.0" height="30.0" rx="15" fill="#161f2c" stroke="#58a6ff" stroke-width="1.6"/>
+  <text x="236.0" y="290.0" text-anchor="middle" font-size="13" fill="#58a6ff" font-weight="700">size</text>
+  <rect x="291.0" y="270.0" width="86.0" height="30.0" rx="15" fill="#161f2c" stroke="#a78bfa" stroke-width="1.6"/>
+  <text x="334.0" y="290.0" text-anchor="middle" font-size="13" fill="#a78bfa" font-weight="700">context</text>
+  <rect x="389.0" y="270.0" width="86.0" height="30.0" rx="15" fill="#161f2c" stroke="#2dd4bf" stroke-width="1.6"/>
+  <text x="432.0" y="290.0" text-anchor="middle" font-size="13" fill="#2dd4bf" font-weight="700">license</text>
+  <rect x="487.0" y="270.0" width="86.0" height="30.0" rx="15" fill="#161f2c" stroke="#fbbf24" stroke-width="1.6"/>
+  <text x="530.0" y="290.0" text-anchor="middle" font-size="13" fill="#fbbf24" font-weight="700">cost</text>
+  <rect x="585.0" y="270.0" width="86.0" height="30.0" rx="15" fill="#161f2c" stroke="#f87171" stroke-width="1.6"/>
+  <text x="628.0" y="290.0" text-anchor="middle" font-size="13" fill="#f87171" font-weight="700">risks</text>
+  <line x1="60.0" y1="350.0" x2="700.0" y2="350.0" stroke="#fbbf24" stroke-width="2" opacity="0.4"/>
+  <text x="60.0" y="376.0" text-anchor="start" font-size="13" fill="#8b949e">Generative &amp; Agentic AI · Introduction to AI, Part 4 of 4</text>
+  </g>
+</svg>

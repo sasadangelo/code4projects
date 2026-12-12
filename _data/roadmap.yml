@@ -1446,10 +1446,111 @@
     instagram: false
     facebook: false
 - id: getting-started-with-artificial-intelligence
-  title: "Artificial Intelligence: A Practical Introduction for Beginners"
-  status: idea
+  title: "What AI Really Is: From the 1950s to ChatGPT"
+  status: published
+  slug: what-ai-really-is
   category: Artificial Intelligence
   series: generative-and-agentic-ai
+  scheduled: 2026-12-12
+  notes: >
+    Part 1 of 4 of the AI introduction (before the agent articles). Introduction that invites
+    people who always wanted to understand AI but did not know where to start. History from the
+    1950s (Turing 1950, Dartmouth and McCarthy 1956, Rosenblatt's perceptron 1958, AI winters,
+    expert systems, backpropagation 1986, ImageNet 2012) to "Attention Is All You Need" (2017) as
+    the watershed: name it here, explain it in Part 2. Then the nested circles AI > machine
+    learning > deep learning > generative AI, so that what people call "AI" today is shown as one
+    small part; narrow vs general AI (ANI/AGI). Slides: "Quando e nata l'AI?", the LLM timeline
+    (update past 2024, do not invent events), McCarthy's definition, ANI, AGI, AI Landscape.
+    Source: the author's two slide decks, ~/AI/AI-Intro-v9-1202025.pdf (Italian intro to AI) and
+    ~/AI/AI_Concepts.pdf (AI and neural networks, foundation models). Audience: people with little
+    technical background who always wanted to understand AI but never knew where to start.
+    Redraw every third-party image as our own SVG; drop every reference to IBM and its products (internal links, courses, Granite, watsonx, Red Hat).
+  distributed:
+    medium: false
+    substack: false
+    twitter: false
+    linkedin: false
+    instagram: false
+    facebook: false
+- id: how-machines-learn-from-a-line-to-a-neural-network
+  title: "How Machines Learn: From a Straight Line to a Neural Network"
+  status: published
+  slug: how-machines-learn
+  category: Artificial Intelligence
+  series: generative-and-agentic-ai
+  scheduled: 2026-12-12
+  notes: >
+    Part 2 of 4. Regression: house price vs distance from the centre, start from a line with
+    random a and b, reduce the error step by step until it fits the points (only formula:
+    y = a*x + b; epochs vs iterations in one line). Classification: dogs vs muffins (redraw, the
+    grid image is third-party). The neuron (weights, bias, activation), the multilayer network,
+    networks only understand numbers so text must become numbers, everything ends as matrix
+    multiplication (show a small table of numbers, no notation). Pattern recognition on text with
+    the Robinson Crusoe next-word example from the intro deck ("Nacqui l'anno 1632 nella citta di
+    New York..."): the bridge to Part 3. Then the limits: multilayer networks, the deep networks
+    of the 2010s (CNN for images, RNN/LSTM for text that forget the start of a long sentence),
+    and how attention (2017) fixes it, in plain words. Slides: Regression, Classification,
+    Neuron, Neural Network, How does a NN work, "What have we learned so far?".
+    Source: the author's two slide decks, ~/AI/AI-Intro-v9-1202025.pdf (Italian intro to AI) and
+    ~/AI/AI_Concepts.pdf (AI and neural networks, foundation models). Audience: people with little
+    technical background who always wanted to understand AI but never knew where to start.
+    Redraw every third-party image as our own SVG; drop every reference to IBM and its products (internal links, courses, Granite, watsonx, Red Hat).
+  distributed:
+    medium: false
+    substack: false
+    twitter: false
+    linkedin: false
+    instagram: false
+    facebook: false
+- id: what-a-large-language-model-is
+  title: "What a Large Language Model Is: Foundation Models in Plain English"
+  status: published
+  slug: what-a-large-language-model-is
+  category: Artificial Intelligence
+  series: generative-and-agentic-ai
+  scheduled: 2026-12-12
+  notes: >
+    Part 3 of 4. Before: one custom pipeline per problem; now: a foundation model as a common
+    base, and you add only the delta of your domain. The model is a function from numbers to
+    numbers ("The aliens come from another" -> "planet (97%)"); a chatbot seems to remember only
+    because every turn resends the whole conversation (intro deck "Come funziona un Chat Bot").
+    Parameters are the "billions" in 7B/70B; early LLMs were released as files to download, often
+    quantized (recompute the 7B Q2/Q4/Q8 sizes). Tokenizer and embeddings, then the architecture:
+    encoder-decoder for a translator ("Hello World" -> "Ciao Mondo"), decoder-only for a
+    ChatGPT-style model. Present Llama 7B as an example, not as a current model. No references to IBM products.
+    Link the published LangChain chatbot series as the hands-on follow-up.
+    Source: the author's two slide decks, ~/AI/AI-Intro-v9-1202025.pdf (Italian intro to AI) and
+    ~/AI/AI_Concepts.pdf (AI and neural networks, foundation models). Audience: people with little
+    technical background who always wanted to understand AI but never knew where to start.
+    Redraw every third-party image as our own SVG; drop every reference to IBM and its products (internal links, courses, Granite, watsonx, Red Hat).
+  distributed:
+    medium: false
+    substack: false
+    twitter: false
+    linkedin: false
+    instagram: false
+    facebook: false
+- id: choosing-and-using-an-ai-model
+  title: "Choosing and Using an AI Model: Tasks, Characteristics, and Risks"
+  status: published
+  slug: choosing-and-using-an-ai-model
+  category: Artificial Intelligence
+  series: generative-and-agentic-ai
+  scheduled: 2026-12-12
+  notes: >
+    Part 4 of 4. No model does everything: tasks by modality (vision, language, audio) and by
+    architecture (encoder, decoder, sequence-to-sequence), link huggingface.co/tasks. An AI
+    application is mostly ordinary deterministic code where the model plays a small role. Model
+    characteristics: name, family, type (base vs instruct/chat), parameters, format (GGUF,
+    safetensors), quantization, context length (explain context in plain words). Training cost.
+    Risks: harmful or biased output, wrong answers stated with confidence, legal aspects (EU AI
+    Act), energy use; the ethics slide points in brief (responsibility, privacy, manipulation,
+    dependence). End with a short glossary that closes the introduction. Professions, AI vs human
+    intelligence, and preparing for the future go to "Don't Fear Intelligent Machines" instead.
+    Source: the author's two slide decks, ~/AI/AI-Intro-v9-1202025.pdf (Italian intro to AI) and
+    ~/AI/AI_Concepts.pdf (AI and neural networks, foundation models). Audience: people with little
+    technical background who always wanted to understand AI but never knew where to start.
+    Redraw every third-party image as our own SVG; drop every reference to IBM and its products (internal links, courses, Granite, watsonx, Red Hat).
   distributed:
     medium: false
     substack: false
@@ -1462,6 +1563,11 @@
   status: idea
   category: Artificial Intelligence
   series: generative-and-agentic-ai
+  notes: >
+    Comes after the four-part AI introduction. Also covers the topics of the intro deck
+    (~/AI/AI-Intro-v9-1202025.pdf) left out of Parts 1-4: AI vs human intelligence and how they
+    collaborate, preparing for the future, and the new professions (prompt engineer, AI trainer,
+    data curator, AI application developer, generative AI engineer...).
   distributed:
     medium: true
     substack: false

@@ -45,7 +45,7 @@ Docker 2025 is the reference implementation. All new series follow this model.
 | `getting-started-with-html` | Getting Started with HTML & CSS | ✅ Complete | 4 published |
 | `getting-started-with-git` | Getting Started with Git | 🔵 In progress | 2 published, 2 ideas |
 | `getting-started-with-kubernetes-2026` | Getting Started with Kubernetes 2026 | 🔵 Planned | 0 published, 10 ideas |
-| `generative-and-agentic-ai` | Generative and Agentic AI | 🔵 Planned | 0 published, 5 ideas |
+| `generative-and-agentic-ai` | Generative and Agentic AI | 🔵 In progress | 4 published (plus 6 earlier parts), 4 ideas |
 | `android-game-programming` | Android Game Programming | ⚙️ Decision pending | 12 published, stopped mid-series |
 | `getting-started-with-docker` | Getting Started with Docker (legacy 2018) | 🗄️ Archived | 7 published |
 | `getting-started-with-kubernetes` | Getting Started with Kubernetes (legacy 2019) | 🗄️ Archived | 4 published |
@@ -233,11 +233,14 @@ Planned title: **"Generative and Agentic AI: A Practical Guide"**
 Planned sequence:
 | # | Title | Status |
 |---|---|---|
-| 1 | Artificial Intelligence: A Practical Introduction for Beginners | 💡 idea |
-| 2 | Don't Fear Intelligent Machines: Work with Them | 💡 idea |
-| 3 | What Is an AI Agent? Building Autonomous Workflows with LangChain and LangGraph | 💡 idea |
-| 4 | Multi-Agent Design Patterns: Supervisor, Pipeline, and Fan-Out/Fan-In | 💡 idea |
-| 5 | Architecting an Agentic Platform: File-Based Agents, SKILL.md, and Golem | 💡 idea |
+| 1 | What AI Really Is: From the 1950s to ChatGPT | ✅ published (2026-12-12) |
+| 2 | How Machines Learn: From a Straight Line to a Neural Network | ✅ published (2026-12-12) |
+| 3 | What a Large Language Model Is: Foundation Models in Plain English | ✅ published (2026-12-12) |
+| 4 | Choosing and Using an AI Model: Tasks, Characteristics, and Risks | ✅ published (2026-12-12) |
+| 5 | Don't Fear Intelligent Machines: Work with Them | 💡 idea |
+| 6 | What Is an AI Agent? Building Autonomous Workflows with LangChain and LangGraph | 💡 idea |
+| 7 | Multi-Agent Design Patterns: Supervisor, Pipeline, and Fan-Out/Fan-In | 💡 idea |
+| 8 | Architecting an Agentic Platform: File-Based Agents, SKILL.md, and Golem | 💡 idea |
 
 Priority: **Q2 2027**.
 

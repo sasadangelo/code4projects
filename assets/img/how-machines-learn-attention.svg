@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 340" width="760" height="340">
+  <defs>
+    <marker id="a-57606a" markerWidth="8" markerHeight="8" refX="7" refY="3.5" orient="auto"><path d="M0,0 L0,7 L8,3.5 Z" fill="#57606a"/></marker>
+    <marker id="a-2563eb" markerWidth="8" markerHeight="8" refX="7" refY="3.5" orient="auto"><path d="M0,0 L0,7 L8,3.5 Z" fill="#2563eb"/></marker>
+    <marker id="a-6d28d9" markerWidth="8" markerHeight="8" refX="7" refY="3.5" orient="auto"><path d="M0,0 L0,7 L8,3.5 Z" fill="#6d28d9"/></marker>
+    <marker id="a-0d9488" markerWidth="8" markerHeight="8" refX="7" refY="3.5" orient="auto"><path d="M0,0 L0,7 L8,3.5 Z" fill="#0d9488"/></marker>
+    <marker id="a-059669" markerWidth="8" markerHeight="8" refX="7" refY="3.5" orient="auto"><path d="M0,0 L0,7 L8,3.5 Z" fill="#059669"/></marker>
+    <marker id="a-d97706" markerWidth="8" markerHeight="8" refX="7" refY="3.5" orient="auto"><path d="M0,0 L0,7 L8,3.5 Z" fill="#d97706"/></marker>
+    <marker id="a-dc2626" markerWidth="8" markerHeight="8" refX="7" refY="3.5" orient="auto"><path d="M0,0 L0,7 L8,3.5 Z" fill="#dc2626"/></marker>
+    <marker id="a-3b4a5e" markerWidth="8" markerHeight="8" refX="7" refY="3.5" orient="auto"><path d="M0,0 L0,7 L8,3.5 Z" fill="#3b4a5e"/></marker>
+    <marker id="a-8b949e" markerWidth="8" markerHeight="8" refX="7" refY="3.5" orient="auto"><path d="M0,0 L0,7 L8,3.5 Z" fill="#8b949e"/></marker>
+    <marker id="a-2dd4bf" markerWidth="8" markerHeight="8" refX="7" refY="3.5" orient="auto"><path d="M0,0 L0,7 L8,3.5 Z" fill="#2dd4bf"/></marker>
+    <marker id="a-58a6ff" markerWidth="8" markerHeight="8" refX="7" refY="3.5" orient="auto"><path d="M0,0 L0,7 L8,3.5 Z" fill="#58a6ff"/></marker>
+    <marker id="a-a78bfa" markerWidth="8" markerHeight="8" refX="7" refY="3.5" orient="auto"><path d="M0,0 L0,7 L8,3.5 Z" fill="#a78bfa"/></marker>
+    <marker id="a-fbbf24" markerWidth="8" markerHeight="8" refX="7" refY="3.5" orient="auto"><path d="M0,0 L0,7 L8,3.5 Z" fill="#fbbf24"/></marker>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#0d1117"/><stop offset="100%" stop-color="#1a2332"/></linearGradient>
+  </defs>
+  <rect width="760" height="340" fill="#ffffff"/>
+  <g font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif">
+  <text x="380.0" y="30.0" text-anchor="middle" font-size="16" fill="#1f2328" font-weight="700">Attention: Look at All the Words at Once</text>
+  <text x="380.0" y="50.0" text-anchor="middle" font-size="12" fill="#57606a">For each word, the network decides how much the other words matter</text>
+  <rect x="40.0" y="130.0" width="41.8" height="30.0" rx="6" fill="#f7f8fa" stroke="#d1d5db" stroke-width="1"/>
+  <text x="60.9" y="150.0" text-anchor="middle" font-size="12.5" fill="#1f2328" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace">The</text>
+  <rect x="87.8" y="130.0" width="67.6" height="30.0" rx="6" fill="#f7f8fa" stroke="#d1d5db" stroke-width="1"/>
+  <text x="121.6" y="150.0" text-anchor="middle" font-size="12.5" fill="#1f2328" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace">animal</text>
+  <rect x="161.4" y="130.0" width="67.6" height="30.0" rx="6" fill="#f7f8fa" stroke="#d1d5db" stroke-width="1"/>
+  <text x="195.2" y="150.0" text-anchor="middle" font-size="12.5" fill="#1f2328" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace">didn't</text>
+  <rect x="235.0" y="130.0" width="59.0" height="30.0" rx="6" fill="#f7f8fa" stroke="#d1d5db" stroke-width="1"/>
+  <text x="264.5" y="150.0" text-anchor="middle" font-size="12.5" fill="#1f2328" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace">cross</text>
+  <rect x="300.0" y="130.0" width="41.8" height="30.0" rx="6" fill="#f7f8fa" stroke="#d1d5db" stroke-width="1"/>
+  <text x="320.9" y="150.0" text-anchor="middle" font-size="12.5" fill="#1f2328" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace">the</text>
+  <rect x="347.8" y="130.0" width="67.6" height="30.0" rx="6" fill="#f7f8fa" stroke="#d1d5db" stroke-width="1"/>
+  <text x="381.6" y="150.0" text-anchor="middle" font-size="12.5" fill="#1f2328" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace">street</text>
+  <rect x="421.4" y="130.0" width="76.2" height="30.0" rx="6" fill="#f7f8fa" stroke="#d1d5db" stroke-width="1"/>
+  <text x="459.5" y="150.0" text-anchor="middle" font-size="12.5" fill="#1f2328" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace">because</text>
+  <rect x="503.6" y="130.0" width="33.2" height="30.0" rx="6" fill="#f3e8ff" stroke="#6d28d9" stroke-width="1.6"/>
+  <text x="520.2" y="150.0" text-anchor="middle" font-size="12.5" fill="#6d28d9" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-weight="700">it</text>
+  <rect x="542.8" y="130.0" width="41.8" height="30.0" rx="6" fill="#f7f8fa" stroke="#d1d5db" stroke-width="1"/>
+  <text x="563.7" y="150.0" text-anchor="middle" font-size="12.5" fill="#1f2328" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace">was</text>
+  <rect x="590.6" y="130.0" width="41.8" height="30.0" rx="6" fill="#f7f8fa" stroke="#d1d5db" stroke-width="1"/>
+  <text x="611.5" y="150.0" text-anchor="middle" font-size="12.5" fill="#1f2328" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace">too</text>
+  <rect x="638.4" y="130.0" width="59.0" height="30.0" rx="6" fill="#f7f8fa" stroke="#d1d5db" stroke-width="1"/>
+  <text x="667.9" y="150.0" text-anchor="middle" font-size="12.5" fill="#1f2328" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace">tired</text>
+  <path d="M520.2 130 Q320.9 28.3 121.6 130" fill="none" stroke="#6d28d9" stroke-width="5.5" opacity="0.93"/>
+  <path d="M520.2 130 Q594.0 73.4 667.9 130" fill="none" stroke="#6d28d9" stroke-width="4.5" opacity="0.77"/>
+  <path d="M520.2 130 Q450.9 75.1 381.6 130" fill="none" stroke="#6d28d9" stroke-width="1.4" opacity="0.31"/>
+  <rect x="40.0" y="260.0" width="41.8" height="30.0" rx="6" fill="#f7f8fa" stroke="#d1d5db" stroke-width="1"/>
+  <text x="60.9" y="280.0" text-anchor="middle" font-size="12.5" fill="#1f2328" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace">The</text>
+  <rect x="87.8" y="260.0" width="67.6" height="30.0" rx="6" fill="#f7f8fa" stroke="#d1d5db" stroke-width="1"/>
+  <text x="121.6" y="280.0" text-anchor="middle" font-size="12.5" fill="#1f2328" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace">animal</text>
+  <rect x="161.4" y="260.0" width="67.6" height="30.0" rx="6" fill="#f7f8fa" stroke="#d1d5db" stroke-width="1"/>
+  <text x="195.2" y="280.0" text-anchor="middle" font-size="12.5" fill="#1f2328" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace">didn't</text>
+  <rect x="235.0" y="260.0" width="59.0" height="30.0" rx="6" fill="#f7f8fa" stroke="#d1d5db" stroke-width="1"/>
+  <text x="264.5" y="280.0" text-anchor="middle" font-size="12.5" fill="#1f2328" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace">cross</text>
+  <rect x="300.0" y="260.0" width="41.8" height="30.0" rx="6" fill="#f7f8fa" stroke="#d1d5db" stroke-width="1"/>
+  <text x="320.9" y="280.0" text-anchor="middle" font-size="12.5" fill="#1f2328" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace">the</text>
+  <rect x="347.8" y="260.0" width="67.6" height="30.0" rx="6" fill="#f7f8fa" stroke="#d1d5db" stroke-width="1"/>
+  <text x="381.6" y="280.0" text-anchor="middle" font-size="12.5" fill="#1f2328" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace">street</text>
+  <rect x="421.4" y="260.0" width="76.2" height="30.0" rx="6" fill="#f7f8fa" stroke="#d1d5db" stroke-width="1"/>
+  <text x="459.5" y="280.0" text-anchor="middle" font-size="12.5" fill="#1f2328" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace">because</text>
+  <rect x="503.6" y="260.0" width="33.2" height="30.0" rx="6" fill="#f3e8ff" stroke="#6d28d9" stroke-width="1.6"/>
+  <text x="520.2" y="280.0" text-anchor="middle" font-size="12.5" fill="#6d28d9" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-weight="700">it</text>
+  <rect x="542.8" y="260.0" width="41.8" height="30.0" rx="6" fill="#f7f8fa" stroke="#d1d5db" stroke-width="1"/>
+  <text x="563.7" y="280.0" text-anchor="middle" font-size="12.5" fill="#1f2328" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace">was</text>
+  <rect x="590.6" y="260.0" width="41.8" height="30.0" rx="6" fill="#f7f8fa" stroke="#d1d5db" stroke-width="1"/>
+  <text x="611.5" y="280.0" text-anchor="middle" font-size="12.5" fill="#1f2328" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace">too</text>
+  <rect x="638.4" y="260.0" width="50.4" height="30.0" rx="6" fill="#f7f8fa" stroke="#d1d5db" stroke-width="1"/>
+  <text x="663.6" y="280.0" text-anchor="middle" font-size="12.5" fill="#1f2328" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace">wide</text>
+  <path d="M520.2 260 Q450.9 205.1 381.6 260" fill="none" stroke="#6d28d9" stroke-width="5.5" opacity="0.93"/>
+  <path d="M520.2 260 Q591.9 204.2 663.6 260" fill="none" stroke="#6d28d9" stroke-width="4.5" opacity="0.77"/>
+  <path d="M520.2 260 Q320.9 158.3 121.6 260" fill="none" stroke="#6d28d9" stroke-width="1.4" opacity="0.31"/>
+  <text x="40.0" y="186.0" text-anchor="start" font-size="11" fill="#57606a" font-style="italic">"it" pays most attention to animal and tired</text>
+  <text x="40.0" y="316.0" text-anchor="start" font-size="11" fill="#57606a" font-style="italic">change one word, and "it" now looks at street</text>
+  </g>
+</svg>

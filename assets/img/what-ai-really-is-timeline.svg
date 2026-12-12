@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 380" width="760" height="380">
+  <defs>
+    <marker id="a-57606a" markerWidth="8" markerHeight="8" refX="7" refY="3.5" orient="auto"><path d="M0,0 L0,7 L8,3.5 Z" fill="#57606a"/></marker>
+    <marker id="a-2563eb" markerWidth="8" markerHeight="8" refX="7" refY="3.5" orient="auto"><path d="M0,0 L0,7 L8,3.5 Z" fill="#2563eb"/></marker>
+    <marker id="a-6d28d9" markerWidth="8" markerHeight="8" refX="7" refY="3.5" orient="auto"><path d="M0,0 L0,7 L8,3.5 Z" fill="#6d28d9"/></marker>
+    <marker id="a-0d9488" markerWidth="8" markerHeight="8" refX="7" refY="3.5" orient="auto"><path d="M0,0 L0,7 L8,3.5 Z" fill="#0d9488"/></marker>
+    <marker id="a-059669" markerWidth="8" markerHeight="8" refX="7" refY="3.5" orient="auto"><path d="M0,0 L0,7 L8,3.5 Z" fill="#059669"/></marker>
+    <marker id="a-d97706" markerWidth="8" markerHeight="8" refX="7" refY="3.5" orient="auto"><path d="M0,0 L0,7 L8,3.5 Z" fill="#d97706"/></marker>
+    <marker id="a-dc2626" markerWidth="8" markerHeight="8" refX="7" refY="3.5" orient="auto"><path d="M0,0 L0,7 L8,3.5 Z" fill="#dc2626"/></marker>
+    <marker id="a-3b4a5e" markerWidth="8" markerHeight="8" refX="7" refY="3.5" orient="auto"><path d="M0,0 L0,7 L8,3.5 Z" fill="#3b4a5e"/></marker>
+    <marker id="a-8b949e" markerWidth="8" markerHeight="8" refX="7" refY="3.5" orient="auto"><path d="M0,0 L0,7 L8,3.5 Z" fill="#8b949e"/></marker>
+    <marker id="a-2dd4bf" markerWidth="8" markerHeight="8" refX="7" refY="3.5" orient="auto"><path d="M0,0 L0,7 L8,3.5 Z" fill="#2dd4bf"/></marker>
+    <marker id="a-58a6ff" markerWidth="8" markerHeight="8" refX="7" refY="3.5" orient="auto"><path d="M0,0 L0,7 L8,3.5 Z" fill="#58a6ff"/></marker>
+    <marker id="a-a78bfa" markerWidth="8" markerHeight="8" refX="7" refY="3.5" orient="auto"><path d="M0,0 L0,7 L8,3.5 Z" fill="#a78bfa"/></marker>
+    <marker id="a-fbbf24" markerWidth="8" markerHeight="8" refX="7" refY="3.5" orient="auto"><path d="M0,0 L0,7 L8,3.5 Z" fill="#fbbf24"/></marker>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#0d1117"/><stop offset="100%" stop-color="#1a2332"/></linearGradient>
+  </defs>
+  <rect width="760" height="380" fill="#ffffff"/>
+  <g font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif">
+  <text x="380.0" y="30.0" text-anchor="middle" font-size="16" fill="#1f2328" font-weight="700">Seventy Years of AI</text>
+  <text x="380.0" y="50.0" text-anchor="middle" font-size="12" fill="#57606a">Booms, winters, and the 2017 turning point</text>
+  <rect x="248.9" y="195.0" width="36.9" height="20.0" rx="4" fill="#e0f2fe" stroke="#7dd3fc" stroke-width="1"/>
+  <text x="267.3" y="187.0" text-anchor="middle" font-size="9.5" fill="#0369a1" font-weight="700">AI winter</text>
+  <rect x="328.7" y="195.0" width="36.9" height="20.0" rx="4" fill="#e0f2fe" stroke="#7dd3fc" stroke-width="1"/>
+  <text x="347.1" y="187.0" text-anchor="middle" font-size="9.5" fill="#0369a1" font-weight="700">AI winter</text>
+  <line x1="30.0" y1="205.0" x2="735.0" y2="205.0" stroke="#1f2328" stroke-width="2" marker-end="url(#a-1f2328)"/>
+  <line x1="40.0" y1="201" x2="40.0" y2="209" stroke="#1f2328" stroke-width="1.4"/>
+  <line x1="162.9" y1="201" x2="162.9" y2="209" stroke="#1f2328" stroke-width="1.4"/>
+  <line x1="285.7" y1="201" x2="285.7" y2="209" stroke="#1f2328" stroke-width="1.4"/>
+  <line x1="408.6" y1="201" x2="408.6" y2="209" stroke="#1f2328" stroke-width="1.4"/>
+  <line x1="470.0" y1="201" x2="470.0" y2="209" stroke="#1f2328" stroke-width="1.4"/>
+  <line x1="632.5" y1="201" x2="632.5" y2="209" stroke="#1f2328" stroke-width="1.4"/>
+  <text x="730.0" y="355.0" text-anchor="end" font-size="9.5" fill="#57606a" font-style="italic">the scale is stretched after 2010</text>
+  <line x1="58.4" y1="205" x2="58.4" y2="230.0" stroke="#2563eb" stroke-width="1" stroke-dasharray="2 2"/>
+  <circle cx="58.4" cy="205.0" r="4.5" fill="#2563eb" stroke="#ffffff" stroke-width="1.5"/>
+  <text x="58.4" y="243.0" text-anchor="middle" font-size="11" fill="#2563eb" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-weight="700">1943</text>
+  <text x="58.4" y="257.0" text-anchor="middle" font-size="10" fill="#1f2328">First artificial</text>
+  <text x="58.4" y="270.0" text-anchor="middle" font-size="10" fill="#1f2328">neuron</text>
+  <line x1="101.4" y1="205" x2="101.4" y2="161.0" stroke="#2563eb" stroke-width="1" stroke-dasharray="2 2"/>
+  <circle cx="101.4" cy="205.0" r="4.5" fill="#2563eb" stroke="#ffffff" stroke-width="1.5"/>
+  <text x="101.4" y="129.0" text-anchor="middle" font-size="11" fill="#2563eb" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-weight="700">1950</text>
+  <text x="101.4" y="143.0" text-anchor="middle" font-size="10" fill="#1f2328">Turing asks:</text>
+  <text x="101.4" y="156.0" text-anchor="middle" font-size="10" fill="#1f2328">Can machines think?</text>
+  <line x1="138.3" y1="205" x2="138.3" y2="290.0" stroke="#2563eb" stroke-width="1" stroke-dasharray="2 2"/>
+  <circle cx="138.3" cy="205.0" r="4.5" fill="#2563eb" stroke="#ffffff" stroke-width="1.5"/>
+  <text x="138.3" y="303.0" text-anchor="middle" font-size="11" fill="#2563eb" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-weight="700">1956</text>
+  <text x="138.3" y="317.0" text-anchor="middle" font-size="10" fill="#1f2328">Dartmouth workshop</text>
+  <text x="138.3" y="330.0" text-anchor="middle" font-size="10" fill="#1f2328">names the field</text>
+  <line x1="150.6" y1="205" x2="150.6" y2="101.0" stroke="#2563eb" stroke-width="1" stroke-dasharray="2 2"/>
+  <circle cx="150.6" cy="205.0" r="4.5" fill="#2563eb" stroke="#ffffff" stroke-width="1.5"/>
+  <text x="150.6" y="69.0" text-anchor="middle" font-size="11" fill="#2563eb" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-weight="700">1958</text>
+  <text x="150.6" y="83.0" text-anchor="middle" font-size="10" fill="#1f2328">Rosenblatt's</text>
+  <text x="150.6" y="96.0" text-anchor="middle" font-size="10" fill="#1f2328">perceptron</text>
+  <line x1="322.6" y1="205" x2="322.6" y2="161.0" stroke="#2563eb" stroke-width="1" stroke-dasharray="2 2"/>
+  <circle cx="322.6" cy="205.0" r="4.5" fill="#2563eb" stroke="#ffffff" stroke-width="1.5"/>
+  <text x="322.6" y="129.0" text-anchor="middle" font-size="11" fill="#2563eb" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-weight="700">1986</text>
+  <text x="322.6" y="143.0" text-anchor="middle" font-size="10" fill="#1f2328">Backpropagation</text>
+  <text x="322.6" y="156.0" text-anchor="middle" font-size="10" fill="#1f2328">trains deep networks</text>
+  <line x1="390.1" y1="205" x2="390.1" y2="230.0" stroke="#2563eb" stroke-width="1" stroke-dasharray="2 2"/>
+  <circle cx="390.1" cy="205.0" r="4.5" fill="#2563eb" stroke="#ffffff" stroke-width="1.5"/>
+  <text x="390.1" y="243.0" text-anchor="middle" font-size="11" fill="#2563eb" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-weight="700">1997</text>
+  <text x="390.1" y="257.0" text-anchor="middle" font-size="10" fill="#1f2328">Deep Blue beats</text>
+  <text x="390.1" y="270.0" text-anchor="middle" font-size="10" fill="#1f2328">Kasparov; LSTM</text>
+  <line x1="502.5" y1="205" x2="502.5" y2="161.0" stroke="#2563eb" stroke-width="1" stroke-dasharray="2 2"/>
+  <circle cx="502.5" cy="205.0" r="4.5" fill="#2563eb" stroke="#ffffff" stroke-width="1.5"/>
+  <text x="502.5" y="129.0" text-anchor="middle" font-size="11" fill="#2563eb" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-weight="700">2012</text>
+  <text x="502.5" y="143.0" text-anchor="middle" font-size="10" fill="#1f2328">AlexNet wins</text>
+  <text x="502.5" y="156.0" text-anchor="middle" font-size="10" fill="#1f2328">ImageNet</text>
+  <line x1="567.5" y1="205" x2="567.5" y2="230.0" stroke="#2563eb" stroke-width="1" stroke-dasharray="2 2"/>
+  <circle cx="567.5" cy="205.0" r="4.5" fill="#2563eb" stroke="#ffffff" stroke-width="1.5"/>
+  <text x="567.5" y="243.0" text-anchor="middle" font-size="11" fill="#2563eb" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-weight="700">2016</text>
+  <text x="567.5" y="257.0" text-anchor="middle" font-size="10" fill="#1f2328">AlphaGo beats</text>
+  <text x="567.5" y="270.0" text-anchor="middle" font-size="10" fill="#1f2328">Lee Sedol</text>
+  <line x1="583.8" y1="205" x2="583.8" y2="101.0" stroke="#6d28d9" stroke-width="1" stroke-dasharray="2 2"/>
+  <circle cx="583.8" cy="205.0" r="7" fill="#6d28d9" stroke="#ffffff" stroke-width="1.5"/>
+  <rect x="519.8" y="53.0" width="128.0" height="52.0" rx="6" fill="#f3e8ff" stroke="#6d28d9" stroke-width="1.2"/>
+  <text x="583.8" y="69.0" text-anchor="middle" font-size="11" fill="#6d28d9" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-weight="700">2017</text>
+  <text x="583.8" y="83.0" text-anchor="middle" font-size="10" fill="#1f2328" font-weight="700">Attention Is</text>
+  <text x="583.8" y="96.0" text-anchor="middle" font-size="10" fill="#1f2328" font-weight="700">All You Need</text>
+  <line x1="665.0" y1="205" x2="665.0" y2="290.0" stroke="#2563eb" stroke-width="1" stroke-dasharray="2 2"/>
+  <circle cx="665.0" cy="205.0" r="4.5" fill="#2563eb" stroke="#ffffff" stroke-width="1.5"/>
+  <text x="665.0" y="303.0" text-anchor="middle" font-size="11" fill="#2563eb" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-weight="700">2022</text>
+  <text x="665.0" y="317.0" text-anchor="middle" font-size="10" fill="#1f2328">ChatGPT</text>
+  <text x="665.0" y="330.0" text-anchor="middle" font-size="10" fill="#1f2328">is released</text>
+  <line x1="713.8" y1="205" x2="713.8" y2="161.0" stroke="#2563eb" stroke-width="1" stroke-dasharray="2 2"/>
+  <circle cx="713.8" cy="205.0" r="4.5" fill="#2563eb" stroke="#ffffff" stroke-width="1.5"/>
+  <text x="717.8" y="129.0" text-anchor="end" font-size="11" fill="#2563eb" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-weight="700">2025</text>
+  <text x="717.8" y="143.0" text-anchor="end" font-size="10" fill="#1f2328">DeepSeek R1</text>
+  <text x="717.8" y="156.0" text-anchor="end" font-size="10" fill="#1f2328">open weights</text>
+  </g>
+</svg>
