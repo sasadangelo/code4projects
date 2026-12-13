@@ -1502,6 +1502,35 @@
     linkedin: false
     instagram: false
     facebook: false
+- id: backpropagation-handwritten-digits
+  title: "How a Neural Network Learns: Backpropagation Explained"
+  status: idea
+  category: Artificial Intelligence
+  series: generative-and-agentic-ai
+  notes: >
+    Optional deep dive after Part 2 "How Machines Learn" (slug how-machines-learn), for readers who
+    want to see how a network really learns. The four-part introduction stays as it is: the line
+    and dogs vs muffins are enough to understand that a machine learns; this article explains how.
+    It must open with a clear notice: this article is optional and more technical; if you do not
+    want to go deeper into training, skip to Part 3 "What a Large Language Model Is" (link). More
+    technical than the introduction, but still with analogies first. Outline: (1) the problem: recognize a handwritten "7" from 28x28 =
+    784 gray pixels (MNIST); (2) the forward pass: the network guesses, and it is wrong; (3)
+    backpropagation as assigning blame: after a failed project, responsibility is traced back from
+    the result link by link and everyone corrects in proportion to their share; then the same idea
+    in numbers on a single neuron; (4) the training loop in Python (NumPy, or PyTorch for brevity)
+    with real output: loss going down, accuracy going up (a one-hidden-layer network reaches about
+    97-98% in minutes on a laptop); (5) what the network learned: images of the hidden neurons'
+    weights and the digits it gets wrong. Sidebar: list it between Part 2 and Part 3 as an
+    optional article, without renumbering (the heroes of Parts 1-4 say "Part N of 4"). On
+    publish, link it from the backpropagation paragraph of Part 2 ("if you want to see it at
+    work..."). Reference: 3Blue1Brown neural network series.
+  distributed:
+    medium: false
+    substack: false
+    twitter: false
+    linkedin: false
+    instagram: false
+    facebook: false
 - id: what-a-large-language-model-is
   title: "What a Large Language Model Is: Foundation Models in Plain English"
   status: published
@@ -1559,15 +1588,23 @@
     instagram: false
     facebook: false
 - id: dont-fear-intelligent-machines-work-with-them
-  title: "Don't Fear Intelligent Machines: Work with Them"
-  status: idea
+  title: "What You Call AI Isn't That Intelligent: How a Language Model Picks the Next Word"
+  status: draft
   category: Artificial Intelligence
   series: generative-and-agentic-ai
+  scheduled: 2026-12-13
+  slug: what-you-call-ai-isnt-that-intelligent
   notes: >
-    Comes after the four-part AI introduction. Also covers the topics of the intro deck
-    (~/AI/AI-Intro-v9-1202025.pdf) left out of Parts 1-4: AI vs human intelligence and how they
-    collaborate, preparing for the future, and the new professions (prompt engineer, AI trainer,
-    data curator, AI application developer, generative AI engineer...).
+    Imported from Medium ("What You Call AI Isn't That Intelligent", Oct 20, 2025, published at
+    medium.com/generative-ai/dont-fear-intelligent-machines-work-with-them-1cf3f41d1558) and
+    shortened: the parts covered by the four-part introduction now link to it. Part 5 of
+    generative-and-agentic-ai, the closer look after the introduction. Fixed from the Medium
+    version: temperature direction (low = predictable), the position of "dog" (P5, sixth token),
+    vocabulary and embedding sizes, the IBM product mention in greedy decoding. Rewritten as a step-by-step walk-through with real data from Llama 3.1 8B Instruct (tokenizer.json and config.json from Hugging Face) and GPT-4o (tiktoken o200k_base). Original Medium images could not be downloaded (Cloudflare); redrawn as SVG. On publish: sidebar Part 5, move
+    chatbot to 6-9, MCP to 10, A2A to 11; update the last paragraph of Part 4
+    (choosing-and-using-an-ai-model) to link this article instead of describing "Don't Fear
+    Intelligent Machines" as the human-side article. The topics of the intro deck not covered
+    anywhere yet (AI vs human intelligence, new professions) remain open for a future article.
   distributed:
     medium: true
     substack: false

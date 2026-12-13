@@ -16,11 +16,9 @@ categories:
 
 ## Introduction
 
-"The machine learns" is one of the most repeated phrases about AI, and one of the least explained. It sounds like the computer studies, understands, and remembers, the way a student does. What really happens is less mysterious and, I think, more interesting: the machine adjusts a set of numbers, a little at a time, until its answers stop being wrong.
+"The machine learns" is one of the most repeated phrases about AI, and one of the least explained. What really happens is less mysterious and more interesting: the machine adjusts a set of numbers, a little at a time, until its answers stop being wrong.
 
-In the [previous article]({{ site.baseurl }}/what-ai-really-is/) I traced seventy years of AI history and drew the map of the field: AI contains machine learning, which contains deep learning, which contains generative AI. This article walks into the second circle, machine learning, and explains how learning works. It starts with the simplest possible example, a straight line, and builds up step by step to the neural networks behind today's language models.
-
-There is only one formula in this article, the equation of a line you met at school, and a few multiplications. Everything else is examples.
+The [previous article]({{ site.baseurl }}/what-ai-really-is/) drew the map of the field. This one walks into machine learning, starting from a straight line and building up, one example at a time, to the neural networks behind today's language models.
 
 You should read this article if:
 
@@ -30,16 +28,9 @@ You should read this article if:
 
 ## Programming vs Learning
 
-In traditional programming, a developer writes the rules. To decide whether an email is spam, you would write something like: "if the subject contains *winner* and the sender is unknown, then it is spam". You think of the rules, the computer applies them.
+In traditional programming, a developer writes the rules: "if the subject contains *winner* and the sender is unknown, then it is spam". Machine learning turns this around: you give the computer thousands of emails already marked as spam or not spam, and it finds the rules by itself. It is the difference between handing a child a manual on dogs and showing them a hundred dogs.
 
-Machine learning turns this around. You give the computer many examples, thousands of emails already marked as spam or not spam, and the computer finds the rules by itself. It is the difference between handing a child a manual on how to recognize a dog and showing them a hundred dogs.
-
-This approach is called *supervised learning*, because every example comes with the right answer, as if a teacher supervised the learning. The examples are split into two groups:
-
-- the **training set**, the examples the machine learns from;
-- the **test set**, examples kept aside and shown only at the end, to check whether the machine learned something general or only memorized the training examples.
-
-A student who memorizes the answers to last year's exam and fails this year's has the same problem. The test set is this year's exam.
+This is called *supervised learning*, because every example comes with the right answer. The examples are split into a **training set**, which the machine learns from, and a **test set**, kept aside to check at the end that it learned something general instead of memorizing the examples, like a student tested on this year's exam rather than last year's.
 
 ## Regression: Learning a Line from House Prices
 
@@ -86,39 +77,27 @@ Here is what happens when I run it on the six apartments above:
 ![The line after 0, 100, and 500 steps of gradient descent, rotating down toward the data points]({{ site.baseurl }}/assets/img/how-machines-learn-regression-steps.svg){:width="760" height="400" loading="lazy" .responsive_img}
 *Each step moves the line closer to the points*
 
-After about a thousand small steps, the line settles: every kilometer away from the center costs about 34 thousand euros, and an apartment in the very center would cost about 882 thousand. The error stops decreasing because a straight line cannot do better on these points; real prices are never perfectly on a line.
+After about a thousand steps the line settles at `a = -34.4` and `b = 882`: every kilometer from the center costs about 34 thousand euros. It cannot get closer, because real prices are never perfectly on a line. And now the model is useful: for an apartment 8 km from the center, which was not in the data, it predicts about 607 thousand euros. That is the point of learning, answering about cases the machine has never seen.
 
-Now the model is useful. For an apartment 8 km from the center, which was not in the training data, it predicts 882 − 34.4 × 8, about 607 thousand euros. That is the whole point of learning: answering questions about cases the machine has never seen.
-
-Two terms you will meet everywhere:
-
-- an **epoch** is one pass over the whole training set;
-- an **iteration** is one step on a small group of examples, called a *batch*, used when the data set is too large to process all at once.
+Each pass over the whole training set is called an *epoch*. When the data set is too large, every step uses a small group of examples, a *batch*, and is called an *iteration*.
 
 > Training a model means adjusting its numbers, step by step, until the error on the examples is as small as possible.
 
-Every model in this series, including the ones behind ChatGPT, learns exactly this way. The difference is that our line has two numbers to adjust, and a large language model has billions.
+Every model in this series, including the ones behind ChatGPT, learns this way. Our line has two numbers to adjust; a large language model has billions.
 
 ![The final line through the six apartments, with a = -34.4 and b = 882, predicting about 607 thousand euros for an apartment 8 km from the center]({{ site.baseurl }}/assets/img/how-machines-learn-regression-final.svg){:width="760" height="400" loading="lazy" .responsive_img}
 *The trained model: one line that prices apartments it has never seen*
 
 ## Classification: Dogs or Muffins?
 
-Regression predicts a number. Many problems need a category instead: spam or not spam, fraud or not fraud, dog or muffin. This is called *classification*.
-
-In 2016, the artist Karen Zack posted a famous set of photos that puts chihuahuas next to blueberry muffins, and the two are surprisingly hard to tell apart: round, brown, with three dark spots that could be eyes and a nose, or blueberries.
+Regression predicts a number. Many problems need a category instead, such as spam or not spam, or dog or muffin: this is called *classification*. In 2016, the artist Karen Zack posted a famous set of photos that shows how hard the second one can be.
 
 ![A grid of sixteen photos mixing chihuahua faces and blueberry muffins that look surprisingly alike]({{ site.baseurl }}/assets/img/how-machines-learn-chihuahua-or-muffin.webp){:width="554" height="558" loading="lazy" .responsive_img}
-
 *Chihuahua or muffin? Photo grid by Karen Zack (@teenybiscuit), 2016*
 
-Let's simplify. Suppose for each object we measure two things: its height and its width, in centimeters. Muffins are all small, about 5 to 8 cm. Most dogs are much bigger.
+Let's simplify and measure only height and width. Muffins are small, about 5 to 8 cm, and most dogs are much bigger, so on a chart the muffins form a cluster near the corner and a line separates them from the dogs. The machine learns where to draw that line as it did with house prices, moving it step by step to reduce the wrong answers.
 
-If you put every example on a chart, with height on one axis and width on the other, the muffins form a small cluster near the corner and the dogs spread out far away from it. A line between the two groups separates them: everything on one side is a muffin, everything on the other side is a dog. The machine learns where to draw that line in the same way it learned the house price line, by moving it step by step to reduce the number of wrong answers.
-
-Then a chihuahua puppy shows up. It is about 9 cm tall, the size of a large muffin, and it lands on the wrong side of the line. Two measurements are not enough. You need more *features*: the shape of the edges, the texture, whether there is a nose.
-
-And this is the real difficulty of classifying images. A photo is a grid of colored dots, a small one has tens of thousands of them, and nobody can write by hand which combinations of dots mean "dog". We need a model that finds its own features. That model is the neural network.
+Then a chihuahua puppy, about 9 cm tall, lands on the muffin side. Two measurements are not enough: you need more *features*, such as edges, texture, or a nose. And a photo is tens of thousands of colored dots: nobody can write by hand which combinations mean "dog". We need a model that finds its own features, and that model is the neural network.
 
 ![Scatter chart of height and width separating muffins from dogs with a learned boundary, and a chihuahua puppy that falls on the muffin side]({{ site.baseurl }}/assets/img/how-machines-learn-classification.svg){:width="760" height="420" loading="lazy" .responsive_img}
 *Two features separate most examples, but not the hard ones*
@@ -157,7 +136,7 @@ Put the four cases on a chart, and the two "on" cases sit on opposite corners. N
 ![Three charts with four points each: one straight line separates the on and off cases for AND and for OR, while XOR needs two lines because its on cases sit on opposite corners]({{ site.baseurl }}/assets/img/how-machines-learn-xor.svg){:width="760" height="340" loading="lazy" .responsive_img}
 *One line is enough for AND and OR; XOR needs two, and so two neurons*
 
-The way out is to use more than one neuron. A first neuron learns "at least one switch is up" (OR). A second one learns "both switches are up" (AND). A third neuron combines them: the light is on when the first says yes and the second says no. Two lines instead of one, and the problem is solved. Stacking neurons this way, and training them with the backpropagation method published in 1986, is what turned the dead end of the 1960s into deep learning.
+The way out is to use more than one neuron. A first neuron learns "at least one switch is up" (OR). A second one learns "both switches are up" (AND). A third neuron combines them: the light is on when the first says yes and the second says no. Two lines instead of one, and the problem is solved. Stacking neurons this way, and training them with the backpropagation method published in 1986, got neural networks out of the dead end of the 1960s. The networks of the 1980s had only a few layers, though: really deep networks arrived in the 2010s, when large data sets and GPUs made them trainable.
 
 ## From One Neuron to a Network
 
@@ -194,25 +173,24 @@ And what a layer computes is a very regular operation. Suppose a layer has two n
 | **Neuron 1** | 0.5 | -1.0 | 0.1 | 0.5 × 0.8 − 1.0 × 0.3 + 0.1 = **0.2** |
 | **Neuron 2** | 1.2 | 0.4 | -0.2 | 1.2 × 0.8 + 0.4 × 0.3 − 0.2 = **0.88** |
 
-That table of weights is what mathematicians call a *matrix*, and computing a whole layer at once is a *matrix multiplication*, a topic of linear algebra. A large model does the same thing with tables of thousands of rows and columns, layer after layer. There is no hidden understanding at the bottom of it: only multiplications and additions, repeated billions of times. This is also why AI runs on graphics cards: they were built to do exactly this kind of calculation, in parallel, for video games.
+That table of weights is a *matrix*, and computing a whole layer at once is a *matrix multiplication*. A large model does the same with tables of thousands of rows and columns: no hidden understanding, only multiplications and additions, repeated billions of times. This is also why AI runs on graphics cards, built to do this kind of calculation in parallel for video games.
 
-Training a network works like training our line, on a larger scale. The network makes a prediction, the error is measured, and the 1986 [*backpropagation*](https://www.nature.com/articles/323533a0) method computes how much each weight contributed to the error, from the last layer back to the first. Then every weight moves a small step in the direction that reduces the error. Libraries such as PyTorch and TensorFlow do all of this for you; a developer describes the layers, and the library handles the calculations. If you want to see it in motion, the 3Blue1Brown video series on [neural networks](https://www.3blue1brown.com/lessons/neural-networks) is the best visual explanation I know.
+Training works like training our line, on a larger scale: the network makes a prediction, the error is measured, and the 1986 [*backpropagation*](https://www.nature.com/articles/323533a0) method computes how much each weight contributed to it, from the last layer back to the first, so that every weight can move a small step in the right direction. Libraries such as PyTorch and TensorFlow do all of this for you. To see it in motion, watch the 3Blue1Brown series on [neural networks](https://www.3blue1brown.com/lessons/neural-networks).
 
 ## Text Is Numbers Too
 
-If a network only understands numbers, how can it work with text? By converting the text into numbers before the network sees it, and converting its answer back into text afterwards.
-
-In the simplest version, every word of the vocabulary gets an index, like the entries of a numbered dictionary. Take the opening of *Robinson Crusoe*, which is [free on Project Gutenberg](https://www.gutenberg.org/ebooks/521):
+If a network only understands numbers, how can it work with text? By turning the text into numbers first. In the simplest version, every word gets an index, like the entries of a numbered dictionary. Take the opening of *Robinson Crusoe*, [free on Project Gutenberg](https://www.gutenberg.org/ebooks/521):
 
 > I was born in the year 1632, in the city of York, of a good family…
 
-With a vocabulary where *I* is 12, *was* is 57, *born* is 803, *in* is 9, *the* is 4, and *year* is 911, the beginning of that sentence reaches the network as:
+If *I* is 12, *was* is 57, *born* is 803, *in* is 9, *the* is 4, and *year* is 911, the network receives:
 
 > I was born in the year → 12, 57, 803, 9, 4, 911
 
-The network multiplies and adds these numbers through its layers, as in the table above, and produces numbers at the output too: one score for every word in the vocabulary. The program around the network picks the word with the highest score and looks it up in the same dictionary. The network never sees a letter, and never writes one.
+![The words I was born in the year become the numbers 12, 57, 803, 9, 4, 911 through a dictionary; the network produces one score per word, and the highest, 1632, is turned back into a word]({{ site.baseurl }}/assets/img/how-machines-learn-text-to-numbers.svg){:width="760" height="336" loading="lazy" .responsive_img}
+*Words become numbers on the way in, and numbers become words on the way out*
 
-Modern systems are more refined: as the next article shows, they cut words into smaller pieces and represent each piece with a long list of numbers that captures its meaning. The principle does not change. Text goes in as numbers, and numbers come out.
+It multiplies and adds these numbers through its layers and produces one score for every word in the vocabulary; the program picks the highest and looks it up in the same dictionary. The network never sees a letter, and never writes one. Modern systems cut words into smaller pieces, as the [next article]({{ site.baseurl }}/what-a-large-language-model-is/) shows, but the principle is the same.
 
 ## Every Book Is a Training Set
 
@@ -240,6 +218,9 @@ Predicting the next word sounds simple, but the networks of the 1990s and 2000s 
 
 The first answer was the **recurrent neural network** (RNN). It reads a sentence one word at a time and keeps a small internal memory that it updates after each word, like a person reading through a keyhole and taking notes. The problem is that the notes fade: by the end of a long sentence, the beginning is mostly forgotten. In 1997, Sepp Hochreiter and Jürgen Schmidhuber introduced the **LSTM** (Long Short-Term Memory), an RNN with a better note-taking system that decides what to keep and what to forget. LSTMs powered machine translation and speech recognition for years.
 
+![A recurrent network reads The animal didn't cross the street because it one word at a time, passing a memory from step to step in which the word animal slowly fades, so that at it the network no longer knows what it refers to]({{ site.baseurl }}/assets/img/how-machines-learn-rnn.svg){:width="760" height="330" loading="lazy" .responsive_img}
+*A recurrent network reads through a keyhole, and its notes fade*
+
 In the 2010s, the deep learning boom brought more data and GPUs, and each kind of data found its network. Images went to **convolutional networks** (CNNs), which look at small patches of the picture and combine them, and those are the networks that won ImageNet in 2012. Speech and text went to LSTMs.
 
 But LSTMs still had two limits. They read one word at a time, so they could not take advantage of a GPU's ability to do thousands of calculations in parallel, and training them on very large amounts of text was too slow. And their memory, while better, still faded over long passages.
@@ -266,18 +247,14 @@ The 2017 paper, *Attention Is All You Need*, built a complete network out of att
 
 ## Conclusion
 
-Machine learning is less magical than it sounds and more powerful than it looks. A machine learns by adjusting numbers to reduce its error on examples, whether those numbers describe a line through house prices or billions of connections in a network. Everything a neural network sees and produces is numbers, and everything it computes is multiplication and addition. Attention, in 2017, gave networks a way to read a whole text at once, and that unlocked the scale behind today's AI.
+A machine learns by adjusting numbers to reduce its error on examples, whether they describe a line through house prices or billions of connections in a network. Everything a network sees and computes is numbers, and attention, in 2017, let it read a whole text at once.
 
 In this article we covered:
 
-- the difference between programming rules by hand and learning them from examples, and the role of training and test sets;
-- regression, with a line that starts random and converges on house prices one small step at a time;
-- classification, with dogs and muffins, and why images need features that nobody can write by hand;
-- the artificial neuron, its weights and bias, what "parameters" means, and why a single neuron cannot learn XOR;
-- how neurons form layers and networks, and why everything is numbers and matrix calculations;
-- why text must become numbers before a network can read it;
-- how predicting the next word turns any book into training data, with no labels needed;
-- the road from recurrent networks and LSTMs to the attention mechanism and the Transformer.
+- how learning from examples differs from programming rules, with regression and classification;
+- the neuron, its parameters, and why one neuron cannot learn XOR while a network of them can;
+- why text must become numbers, and how predicting the next word turns any book into training data;
+- the road from recurrent networks to attention and the Transformer.
 
 The [next article]({{ site.baseurl }}/what-a-large-language-model-is/) takes the last step: what a large language model is, what is inside the files you download, and why a chatbot seems to remember what you told it.
 

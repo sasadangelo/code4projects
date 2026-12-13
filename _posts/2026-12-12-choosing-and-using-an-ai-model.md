@@ -16,9 +16,9 @@ categories:
 
 ## Introduction
 
-After the first conversations with ChatGPT, many people draw the same conclusion: there is now one AI that can do everything, and the only question is how to ask. Then they try to build something real with it, and the conclusion falls apart. The model is slow for one job, too expensive for another, unable to read images for a third, and occasionally sure of an answer that is plainly wrong.
+After the first conversations with ChatGPT, many people conclude that there is now one AI that can do everything. Then they try to build something real, and find a model that is too slow for one job, too expensive for another, and occasionally sure of an answer that is plainly wrong.
 
-In the [previous article]({{ site.baseurl }}/what-a-large-language-model-is/) I explained what a large language model is: a function, stored as a file of billions of numbers, that predicts the next token. This last article of the introduction is about the practical side: which kind of model to use for which task, what you will find written on a model's "label", why an AI application is mostly ordinary software, and what can go wrong.
+The [previous article]({{ site.baseurl }}/what-a-large-language-model-is/) explained what a large language model is. This one closes the introduction with the practical side: which model to use for which task, how to read its "label", why an AI application is mostly ordinary software, and what can go wrong.
 
 You should read this article if:
 
@@ -142,18 +142,16 @@ These are the terms from the whole introduction, in one place:
 
 ## Conclusion
 
-Choosing an AI model is an engineering decision like any other: you match the tool to the task, read its specifications, estimate its cost, and plan for what can go wrong. The model is one part of the application, usually the smallest, and the ordinary code around it decides whether the result is useful and safe.
+Choosing an AI model is an engineering decision like any other: match the tool to the task, read its specifications, estimate its cost, and plan for what can go wrong. The model is usually the smallest part of the application; the ordinary code around it decides whether the result is useful and safe.
 
 In this article we covered:
 
-- why no model does everything, and how tasks map to vision, language, and audio and to encoder and decoder architectures;
-- why an AI application is mostly ordinary deterministic code around one model call;
-- how to read a model card: family, parameters, type, format, quantization, context length, license, and where your data goes;
-- what training and using a model cost, and why the DeepSeek release moved the market in 2025;
-- the main risks: hallucinations, bias, privacy, prompt injection, the AI Act, energy, and dependence;
-- a glossary of the terms used across this introduction.
+- why no model does everything, and how tasks map to models;
+- why an AI application is mostly ordinary code around one model call;
+- how to read a model card, and what a model costs to train and to use;
+- the main risks, and a glossary of the terms used in this introduction.
 
-This closes the four-part introduction. You now know where AI comes from, how machines learn, what is inside a large language model, and how to use one with judgment. The next article, *Don't Fear Intelligent Machines: Work with Them*, looks at the human side: how AI and people complement each other, and the new professions it is creating. If you want to get your hands dirty, the [LangChain chatbot series]({{ site.baseurl }}/build-your-own-llm-chatbot-with-python-and-langchain-part-1/) shows how to build your own assistant in Python.
+This closes the four-part introduction. The next article, *What You Call AI Isn't That Intelligent*, follows a single prompt through a real model, step by step, for readers who want to see what happens inside. If you prefer to get your hands dirty, the [LangChain chatbot series]({{ site.baseurl }}/build-your-own-llm-chatbot-with-python-and-langchain-part-1/) shows how to build your own assistant in Python.
 
 ---
 

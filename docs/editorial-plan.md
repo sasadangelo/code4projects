@@ -235,6 +235,7 @@ Planned sequence:
 |---|---|---|
 | 1 | What AI Really Is: From the 1950s to ChatGPT | ✅ published (2026-12-12) |
 | 2 | How Machines Learn: From a Straight Line to a Neural Network | ✅ published (2026-12-12) |
+| 2b | How a Neural Network Learns: Backpropagation Explained | 💡 idea — optional deep dive after Part 2 |
 | 3 | What a Large Language Model Is: Foundation Models in Plain English | ✅ published (2026-12-12) |
 | 4 | Choosing and Using an AI Model: Tasks, Characteristics, and Risks | ✅ published (2026-12-12) |
 | 5 | Don't Fear Intelligent Machines: Work with Them | 💡 idea |

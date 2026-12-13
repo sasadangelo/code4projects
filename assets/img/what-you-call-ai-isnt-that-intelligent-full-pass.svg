@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 420" width="760" height="420">
+  <defs>
+    <marker id="a-57606a" markerWidth="8" markerHeight="8" refX="7" refY="3.5" orient="auto"><path d="M0,0 L0,7 L8,3.5 Z" fill="#57606a"/></marker>
+    <marker id="a-2563eb" markerWidth="8" markerHeight="8" refX="7" refY="3.5" orient="auto"><path d="M0,0 L0,7 L8,3.5 Z" fill="#2563eb"/></marker>
+    <marker id="a-6d28d9" markerWidth="8" markerHeight="8" refX="7" refY="3.5" orient="auto"><path d="M0,0 L0,7 L8,3.5 Z" fill="#6d28d9"/></marker>
+    <marker id="a-0d9488" markerWidth="8" markerHeight="8" refX="7" refY="3.5" orient="auto"><path d="M0,0 L0,7 L8,3.5 Z" fill="#0d9488"/></marker>
+    <marker id="a-059669" markerWidth="8" markerHeight="8" refX="7" refY="3.5" orient="auto"><path d="M0,0 L0,7 L8,3.5 Z" fill="#059669"/></marker>
+    <marker id="a-d97706" markerWidth="8" markerHeight="8" refX="7" refY="3.5" orient="auto"><path d="M0,0 L0,7 L8,3.5 Z" fill="#d97706"/></marker>
+    <marker id="a-dc2626" markerWidth="8" markerHeight="8" refX="7" refY="3.5" orient="auto"><path d="M0,0 L0,7 L8,3.5 Z" fill="#dc2626"/></marker>
+    <marker id="a-3b4a5e" markerWidth="8" markerHeight="8" refX="7" refY="3.5" orient="auto"><path d="M0,0 L0,7 L8,3.5 Z" fill="#3b4a5e"/></marker>
+    <marker id="a-8b949e" markerWidth="8" markerHeight="8" refX="7" refY="3.5" orient="auto"><path d="M0,0 L0,7 L8,3.5 Z" fill="#8b949e"/></marker>
+    <marker id="a-2dd4bf" markerWidth="8" markerHeight="8" refX="7" refY="3.5" orient="auto"><path d="M0,0 L0,7 L8,3.5 Z" fill="#2dd4bf"/></marker>
+    <marker id="a-58a6ff" markerWidth="8" markerHeight="8" refX="7" refY="3.5" orient="auto"><path d="M0,0 L0,7 L8,3.5 Z" fill="#58a6ff"/></marker>
+    <marker id="a-a78bfa" markerWidth="8" markerHeight="8" refX="7" refY="3.5" orient="auto"><path d="M0,0 L0,7 L8,3.5 Z" fill="#a78bfa"/></marker>
+    <marker id="a-fbbf24" markerWidth="8" markerHeight="8" refX="7" refY="3.5" orient="auto"><path d="M0,0 L0,7 L8,3.5 Z" fill="#fbbf24"/></marker>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#0d1117"/><stop offset="100%" stop-color="#1a2332"/></linearGradient>
+  </defs>
+  <rect width="760" height="420" fill="#ffffff"/>
+  <g font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif">
+  <text x="380.0" y="30.0" text-anchor="middle" font-size="16" fill="#1f2328" font-weight="700">One Prompt Through Llama 3.1 8B</text>
+  <text x="380.0" y="50.0" text-anchor="middle" font-size="12" fill="#57606a">The real sizes at every step, for "Who is bigger, a dog or a cat?"</text>
+  <rect x="24.0" y="66.0" width="712.0" height="30.0" rx="6" fill="#f7f8fa" stroke="#d1d5db" stroke-width="1.2"/>
+  <text x="380.0" y="86.0" text-anchor="middle" font-size="12.5" fill="#1f2328" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-weight="700">Who is bigger, a dog or a cat?</text>
+  <rect x="24.0" y="118.0" width="132.0" height="96.0" rx="10" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+  <circle cx="42.0" cy="136.0" r="11" fill="#2563eb" stroke="none" stroke-width="1.2"/>
+  <text x="42.0" y="140.0" text-anchor="middle" font-size="10.5" fill="#ffffff" font-weight="700">1</text>
+  <text x="59.0" y="141.0" text-anchor="start" font-size="12.5" fill="#2563eb" font-weight="700">Tokenizer</text>
+  <text x="90.0" y="168.0" text-anchor="middle" font-size="10" fill="#57606a" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace">text → tokens</text>
+  <rect x="34.0" y="182.0" width="112.0" height="22.0" rx="11" fill="#ffffff" stroke="#2563eb" stroke-width="1"/>
+  <text x="90.0" y="197.0" text-anchor="middle" font-size="10.5" fill="#1f2328" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-weight="700">10 tokens</text>
+  <line x1="157.0" y1="166.0" x2="167.0" y2="166.0" stroke="#57606a" stroke-width="1.4" marker-end="url(#a-57606a)"/>
+  <line x1="90.0" y1="98.0" x2="90.0" y2="116.0" stroke="#57606a" stroke-width="1.3" marker-end="url(#a-57606a)"/>
+  <rect x="169.0" y="118.0" width="132.0" height="96.0" rx="10" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+  <circle cx="187.0" cy="136.0" r="11" fill="#2563eb" stroke="none" stroke-width="1.2"/>
+  <text x="187.0" y="140.0" text-anchor="middle" font-size="10.5" fill="#ffffff" font-weight="700">2</text>
+  <text x="204.0" y="141.0" text-anchor="start" font-size="12.5" fill="#2563eb" font-weight="700">Vocabulary</text>
+  <text x="235.0" y="168.0" text-anchor="middle" font-size="10" fill="#57606a" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace">tokens → IDs</text>
+  <rect x="179.0" y="182.0" width="112.0" height="22.0" rx="11" fill="#ffffff" stroke="#2563eb" stroke-width="1"/>
+  <text x="235.0" y="197.0" text-anchor="middle" font-size="10.5" fill="#1f2328" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-weight="700">10 integers</text>
+  <line x1="302.0" y1="166.0" x2="312.0" y2="166.0" stroke="#57606a" stroke-width="1.4" marker-end="url(#a-57606a)"/>
+  <rect x="314.0" y="118.0" width="132.0" height="96.0" rx="10" fill="#ccfbf1" stroke="#0d9488" stroke-width="1.5"/>
+  <circle cx="332.0" cy="136.0" r="11" fill="#0d9488" stroke="none" stroke-width="1.2"/>
+  <text x="332.0" y="140.0" text-anchor="middle" font-size="9" fill="#ffffff" font-weight="700">3a</text>
+  <text x="349.0" y="141.0" text-anchor="start" font-size="12.5" fill="#0d9488" font-weight="700">Embedding</text>
+  <text x="380.0" y="168.0" text-anchor="middle" font-size="10" fill="#57606a" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace">128,256 × 4,096</text>
+  <rect x="324.0" y="182.0" width="112.0" height="22.0" rx="11" fill="#ffffff" stroke="#0d9488" stroke-width="1"/>
+  <text x="380.0" y="197.0" text-anchor="middle" font-size="10.5" fill="#1f2328" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-weight="700">10 × 4,096</text>
+  <line x1="447.0" y1="166.0" x2="457.0" y2="166.0" stroke="#57606a" stroke-width="1.4" marker-end="url(#a-57606a)"/>
+  <rect x="459.0" y="118.0" width="132.0" height="96.0" rx="10" fill="#ccfbf1" stroke="#0d9488" stroke-width="1.5"/>
+  <circle cx="477.0" cy="136.0" r="11" fill="#0d9488" stroke="none" stroke-width="1.2"/>
+  <text x="477.0" y="140.0" text-anchor="middle" font-size="9" fill="#ffffff" font-weight="700">3b</text>
+  <text x="494.0" y="141.0" text-anchor="start" font-size="12.5" fill="#0d9488" font-weight="700">Positions</text>
+  <text x="525.0" y="168.0" text-anchor="middle" font-size="10" fill="#57606a" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace">RoPE</text>
+  <rect x="469.0" y="182.0" width="112.0" height="22.0" rx="11" fill="#ffffff" stroke="#0d9488" stroke-width="1"/>
+  <text x="525.0" y="197.0" text-anchor="middle" font-size="10.5" fill="#1f2328" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-weight="700">10 × 4,096</text>
+  <line x1="592.0" y1="166.0" x2="602.0" y2="166.0" stroke="#57606a" stroke-width="1.4" marker-end="url(#a-57606a)"/>
+  <rect x="604.0" y="118.0" width="132.0" height="96.0" rx="10" fill="#ede9fe" stroke="#6d28d9" stroke-width="1.5"/>
+  <circle cx="622.0" cy="136.0" r="11" fill="#6d28d9" stroke="none" stroke-width="1.2"/>
+  <text x="622.0" y="140.0" text-anchor="middle" font-size="10.5" fill="#ffffff" font-weight="700">4</text>
+  <text x="639.0" y="141.0" text-anchor="start" font-size="12.5" fill="#6d28d9" font-weight="700">Decoder</text>
+  <text x="670.0" y="168.0" text-anchor="middle" font-size="10" fill="#57606a" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace">32 layers</text>
+  <rect x="614.0" y="182.0" width="112.0" height="22.0" rx="11" fill="#ffffff" stroke="#6d28d9" stroke-width="1"/>
+  <text x="670.0" y="197.0" text-anchor="middle" font-size="10.5" fill="#1f2328" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-weight="700">1 × 4,096</text>
+  <path d="M670 216 V246 H604 V258" fill="none" stroke="#57606a" stroke-width="1.4" marker-end="url(#a-57606a)"/>
+  <rect x="538.0" y="260.0" width="132.0" height="96.0" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/>
+  <circle cx="556.0" cy="278.0" r="11" fill="#d97706" stroke="none" stroke-width="1.2"/>
+  <text x="556.0" y="282.0" text-anchor="middle" font-size="10.5" fill="#ffffff" font-weight="700">5</text>
+  <text x="573.0" y="283.0" text-anchor="start" font-size="12.5" fill="#d97706" font-weight="700">Unembedding</text>
+  <text x="604.0" y="310.0" text-anchor="middle" font-size="10" fill="#57606a" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace">4,096 → 128,256</text>
+  <rect x="548.0" y="324.0" width="112.0" height="22.0" rx="11" fill="#ffffff" stroke="#d97706" stroke-width="1"/>
+  <text x="604.0" y="339.0" text-anchor="middle" font-size="10.5" fill="#1f2328" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-weight="700">128,256 logits</text>
+  <line x1="536.0" y1="308.0" x2="526.0" y2="308.0" stroke="#57606a" stroke-width="1.4" marker-end="url(#a-57606a)"/>
+  <rect x="393.0" y="260.0" width="132.0" height="96.0" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/>
+  <circle cx="411.0" cy="278.0" r="11" fill="#d97706" stroke="none" stroke-width="1.2"/>
+  <text x="411.0" y="282.0" text-anchor="middle" font-size="9" fill="#ffffff" font-weight="700">6a</text>
+  <text x="428.0" y="283.0" text-anchor="start" font-size="12.5" fill="#d97706" font-weight="700">Softmax</text>
+  <text x="459.0" y="310.0" text-anchor="middle" font-size="10" fill="#57606a" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace">temperature T</text>
+  <rect x="403.0" y="324.0" width="112.0" height="22.0" rx="11" fill="#ffffff" stroke="#d97706" stroke-width="1"/>
+  <text x="459.0" y="339.0" text-anchor="middle" font-size="10.5" fill="#1f2328" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-weight="700">128,256 probs</text>
+  <line x1="391.0" y1="308.0" x2="381.0" y2="308.0" stroke="#57606a" stroke-width="1.4" marker-end="url(#a-57606a)"/>
+  <rect x="248.0" y="260.0" width="132.0" height="96.0" rx="10" fill="#dcfce7" stroke="#059669" stroke-width="1.5"/>
+  <circle cx="266.0" cy="278.0" r="11" fill="#059669" stroke="none" stroke-width="1.2"/>
+  <text x="266.0" y="282.0" text-anchor="middle" font-size="9" fill="#ffffff" font-weight="700">6b</text>
+  <text x="283.0" y="283.0" text-anchor="start" font-size="12.5" fill="#059669" font-weight="700">Sampling</text>
+  <text x="314.0" y="310.0" text-anchor="middle" font-size="10" fill="#57606a" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace">top-k, top-p</text>
+  <rect x="258.0" y="324.0" width="112.0" height="22.0" rx="11" fill="#ffffff" stroke="#059669" stroke-width="1"/>
+  <text x="314.0" y="339.0" text-anchor="middle" font-size="10.5" fill="#1f2328" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-weight="700">1 token: "A"</text>
+  <line x1="246.0" y1="308.0" x2="214.0" y2="308.0" stroke="#6d28d9" stroke-width="1.6" marker-end="url(#a-6d28d9)"/>
+  <line x1="90.0" y1="268.0" x2="90.0" y2="218.0" stroke="#6d28d9" stroke-width="1.6" marker-end="url(#a-6d28d9)"/>
+  <rect x="30.0" y="270.0" width="180.0" height="76.0" rx="10" fill="#ffffff" stroke="#6d28d9" stroke-width="1.2" stroke-dasharray="5 3"/>
+  <text x="120.0" y="296.0" text-anchor="middle" font-size="11.5" fill="#6d28d9" font-weight="700">append the token</text>
+  <text x="120.0" y="314.0" text-anchor="middle" font-size="11.5" fill="#6d28d9" font-weight="700">and start again</text>
+  <text x="120.0" y="334.0" text-anchor="middle" font-size="10.5" fill="#57606a" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace">until &lt;|eot_id|&gt;</text>
+  <text x="380.0" y="392.0" text-anchor="middle" font-size="11" fill="#57606a">Two matrices of 128,256 × 4,096 = 525 million numbers each, plus 32 layers: about 8 billion parameters in all.</text>
+  </g>
+</svg>

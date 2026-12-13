@@ -16,9 +16,9 @@ categories:
 
 ## Introduction
 
-When you chat with ChatGPT, it is easy to imagine someone on the other side: a mind that listens, remembers what you said ten minutes ago, and thinks before answering. The reality is stranger and, once you see it, much easier to reason about. On the other side there is a file full of numbers and a program that multiplies them.
+When you chat with ChatGPT, it is easy to imagine a mind on the other side that listens, remembers, and thinks. What is really there is a file full of numbers and a program that multiplies them.
 
-In the [previous article]({{ site.baseurl }}/how-machines-learn/) I showed how a machine learns by adjusting numbers to reduce its error, how neurons form networks, and how the 2017 attention mechanism let networks read a whole text at once. I closed with a book, *Robinson Crusoe*, turned into training data by asking a network to predict the next word. This article picks up from there and explains what you get when you take that idea to an enormous scale: a large language model, or LLM.
+The [previous article]({{ site.baseurl }}/how-machines-learn/) closed with a book turned into training data by asking a network to predict the next word. This one shows what you get when you take that idea to an enormous scale: a large language model, or LLM.
 
 You should read this article if:
 
@@ -28,19 +28,14 @@ You should read this article if:
 
 ## From One Model per Problem to a Common Base
 
-Until a few years ago, every language problem needed its own model. A company that wanted to detect angry customer emails collected thousands of emails, labeled each one as angry or calm, and trained a model for that task. If it then wanted to translate the emails, it needed another data set and another model.
+Until a few years ago, every language problem needed its own model: one to detect angry customer emails, another to translate them, a third to extract dates from contracts. Each was a separate project, with its own labeled data, its own training, and its own team.
 
-Extracting names and dates from contracts? A third one. Each model was a separate project, with its own data, its own training, and its own team, and none of them could help with anything else.
+Large language models changed this. In 2021, researchers at Stanford named the new approach in a [long report](https://arxiv.org/abs/2108.07258): *foundation models*, trained once, at enormous cost, on a huge amount of general data, and then adapted to many tasks at a fraction of that cost.
 
-Large language models changed this. In 2021, researchers at Stanford gave the new approach a name in a [long report](https://arxiv.org/abs/2108.07258): *foundation models*. A foundation model is trained once, at enormous cost, on a huge amount of general data, and then adapted to many different tasks. The adaptation is the cheap part.
+![Before foundation models, three tasks each need a full pipeline of data curation, labeling, model design, training, validation, and deployment; after, one foundation model trained once with self-supervision is adapted to each task with a small labeled set and fine-tuning]({{ site.baseurl }}/assets/img/what-a-large-language-model-is-foundation.svg){:width="760" height="440" loading="lazy" .responsive_img}
+*Before: one pipeline per task. After: one base, many light adaptations*
 
-Think of how a doctor is trained. Six years of medical school give every doctor the same broad foundation: anatomy, physiology, pharmacology. Only then does each one specialize, as a cardiologist or a pediatrician, in a few more years. Nobody starts cardiology from zero.
-
-Building an AI application today works the same way. You start from a foundation model that already knows language, and you add only the *delta* of your domain:
-
-- with a well-written **prompt**, the instructions you give the model;
-- with **retrieval-augmented generation** (RAG), which retrieves your documents and gives them to the model together with the question;
-- with **fine-tuning**, which continues the training on a small set of your own examples.
+It works like medical school: every doctor gets the same broad foundation, and only then specializes. Building an AI application today starts from a model that already knows language, and adds only the *delta* of your domain: a well-written **prompt**, **retrieval-augmented generation** (RAG), which gives the model your documents together with the question, or **fine-tuning**, which continues its training on a small set of your examples.
 
 > A foundation model gives you the common base; your application adds only what is specific to your domain.
 
@@ -89,7 +84,7 @@ If you are a developer, this is exactly what you build by hand in [the second pa
 
 In the previous article I said that a network only understands numbers, and that the simplest way to turn text into numbers is to give every word an index. Real models do it in two steps.
 
-**The tokenizer** cuts the text into pieces called *tokens*. Tokens are often whole words, but long or rare words are split into parts: *unbelievable* might become *un*, *believ*, *able*. This keeps the vocabulary manageable, from tens of thousands to over a hundred thousand tokens depending on the model, and lets the model handle words it has never seen. As a rule of thumb, in English a token is about three quarters of a word. You can watch a real tokenizer at work on [OpenAI's tokenizer page](https://platform.openai.com/tokenizer). Every limit and every price of a language model is measured in tokens, not in words.
+**The tokenizer** cuts the text into pieces called *tokens*. Tokens are often whole words, but longer or rarer words are split into parts: *tokenization* becomes *token* and *ization*. This keeps the vocabulary manageable, from tens of thousands to over a hundred thousand tokens depending on the model, and lets the model handle words it has never seen. As a rule of thumb, in English a token is about three quarters of a word. You can watch a real tokenizer at work on [OpenAI's tokenizer page](https://platform.openai.com/tokenizer). Every limit and every price of a language model is measured in tokens, not in words.
 
 **The embedding** turns each token into a list of numbers, a *vector*, often with thousands of numbers. These vectors are learned during training, and they end up capturing meaning: tokens used in similar ways get similar vectors. *King* and *queen* end up close to each other, and far from *bicycle*. Attention then works on these vectors, letting each token look at the others and adjust its own numbers based on the context. That is how *bank* ends up with different numbers in "river bank" and in "bank account".
 
