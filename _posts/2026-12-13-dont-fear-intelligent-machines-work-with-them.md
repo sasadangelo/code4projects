@@ -1,28 +1,24 @@
 ---
 layout: post
-title: "What You Call AI Isn't That Intelligent: How a Language Model Picks the Next Word"
-seo_title: "What You Call AI Isn't That Intelligent"
+title: "Don't Fear Intelligent Machines, Work with Them"
+seo_title: "Don't Fear Intelligent Machines: How a Language Model Picks the Next Word"
 post_series_id: generative-and-agentic-ai
 date: 2026-12-13
 author: sasadangelo
-slug: what-you-call-ai-isnt-that-intelligent
+slug: dont-fear-intelligent-machines-work-with-them
 image: /assets/img/what-you-call-ai-isnt-that-intelligent-hero.svg
 excerpt: "Follow one prompt through a real language model, step by step: tokens, vocabulary, embedding matrix, decoder, logits, softmax, and sampling."
 categories:
   - "Artificial Intelligence"
 ---
 
-![What You Call AI Isn't That Intelligent: How a Language Model Picks the Next Word]({{ site.baseurl }}/assets/img/what-you-call-ai-isnt-that-intelligent-hero.svg){:width="760" height="400" .responsive_img}
+![Don't Fear Intelligent Machines, Work with Them]({{ site.baseurl }}/assets/img/what-you-call-ai-isnt-that-intelligent-hero.svg){:width="760" height="400" .responsive_img}
 
 ## Introduction
 
 When people talk about Artificial Intelligence, they often imagine machines that can think, reason, or truly understand. In reality, ChatGPT, Perplexity, and similar tools aren't intelligent at all — they predict the next word in a sequence. That's all Generative AI really does.
 
-If that sounds hard to believe, let's break it down to its core, in the simplest terms, to see why this is the case.
-
-The [four-part introduction]({{ site.baseurl }}/what-ai-really-is/) to this series explained where AI comes from and why Generative AI is only the tip of the AI iceberg, [how machines learn]({{ site.baseurl }}/how-machines-learn/), [what a large language model is]({{ site.baseurl }}/what-a-large-language-model-is/), and [how to choose and use one]({{ site.baseurl }}/choosing-and-using-an-ai-model/). Those articles give you the intuition. This one opens the box: I take a single prompt and follow it through a real model, step by step, with the real token numbers and the real sizes of the matrices.
-
-By the end of this article, I hope you'll see that today's AI isn't here to steal your job (not intentionally at least), dominate humanity, or kill us all — and that there's no reason to fear it. Instead, you can start working with AI to augment your skills, creativity, and possibilities.
+The [previous articles]({{ site.baseurl }}/what-ai-really-is/) of this series gave you the intuition; this one opens the box. I follow a single prompt through a real model, step by step, with the real token numbers and the real sizes of the matrices. By the end, I hope you'll see that today's AI isn't here to steal your job or dominate humanity, and that you can start working with it to augment your skills and creativity.
 
 You should read this article if:
 
@@ -81,7 +77,7 @@ Common words are usually one token. Rarer words are split into pieces: *tokeniza
 
 ## Step 2: Tokens Become Numbers: The Vocabulary
 
-On Hugging Face models like Llama 3.1 Instruct, the `tokenizer.json` file shows exactly how words are linked to numbers (the vocabulary). The vocabulary is built once, before the model is trained, and among its 128,000 regular entries you find:
+On Hugging Face models like Llama 3.1 Instruct, the [`tokenizer.json`](https://huggingface.co/meta-llama/Llama-3.1-8B-Instruct/blob/main/tokenizer.json) file shows exactly how words are linked to numbers (the vocabulary). The vocabulary is built once, before the model is trained, and among its 128,000 regular entries you find:
 
 ```json
 {
@@ -110,35 +106,39 @@ These tokens are the input of the next LLM component, the Embedding. The number 
 
 A single number representing a word doesn't tell the model much without context. This is where embeddings come in. For example, in Llama 3.1 Instruct the token for "Queen" is 53106 (16657 when it follows a space), and in GPT-4o it is 70405. But what that token represents depends entirely on context: it could mean the monarch in a historical or political setting, or the band in a musical one.
 
-To capture this, each token is converted into a vector of dimension N, typically hundreds or thousands of dimensions: 768 in small models, 4,096 in Llama 3.1 8B, more than 10,000 in the largest ones. Hard to imagine thousands of dimensions? Picture a space where every word is a point — that's roughly how embeddings work.
+To capture this, each token is converted into a vector of dimension N, typically hundreds or thousands of dimensions: 768 in small models, 4,096 in Llama 3.1 8B, more than 10,000 in the largest ones. Hard to imagine thousands of dimensions? Picture a 3D space where every word is a point — that's roughly how embeddings work.
 
-![A two-dimensional map of an embedding space with a royalty cluster (king, crown, throne, princess) and a music cluster (band, concert, guitar, Freddie), with Queen sitting in both depending on its meaning]({{ site.baseurl }}/assets/img/what-you-call-ai-isnt-that-intelligent-embedding-space.svg){:width="760" height="400" loading="lazy" .responsive_img}
-*Words in the embedding space (two dimensions for simplicity)*
+![An animated three-dimensional space rotating around the word Queen, shown as a single point]({{ site.baseurl }}/assets/img/what-you-call-ai-isnt-that-intelligent-queen-3d.gif){:width="854" height="480" loading="lazy" .responsive_img}
+*The word "Queen" in the embedding space (3D for simplicity)*
 
 In reality, this high-dimensional space allows the model to encode semantic meaning. As the neural network processes large amounts of text, words become points in this space, and words with similar meanings cluster together. For instance, historical terms form one cluster, musical terms another, and so on. This is how context and meaning emerge from sequences of numbers. Common words used across every context, such as "the", "a", or "therefore", do not belong to a single cluster: each has one vector, shaped by all the contexts in which it appears.
 
 The larger the model's embedding dimension, the better it can capture subtle nuances of language — but higher dimensions also require significantly more computational power.
 
+![Thousands of words in an embedding space, colored by topic: history, music, science, literature, and more form separate clusters, and the word Queen appears both in the history cluster and in the music cluster]({{ site.baseurl }}/assets/img/what-you-call-ai-isnt-that-intelligent-word-clusters.webp){:width="450" height="450" loading="lazy" .responsive_img}
+
+*Words in the embedding space: topics form clusters, and Queen sits in two of them*
+
 Turning a token into the vector the model processes takes two sub-steps: a lookup in the embedding matrix, which gives the token's meaning, and the addition of its position.
 
 ### From Token Numbers to Vectors: The Embedding Matrix
 
-Once the model has split your text into tokens, the next step is to convert those tokens into vectors using the **embedding matrix**, built during training. This matrix has one row for each token of the vocabulary and one column for each dimension, so its size is K × N, where:
+Once the model has split your text into tokens, the next step is to convert those tokens into vectors using the **embedding matrix**, built during training. This matrix has one column for each token of the vocabulary and one row for each dimension, so its size is N × K, where:
 
-- K is the size of the vocabulary (the total number of possible tokens): 128,256 for Llama 3.1;
-- N is the embedding dimension: 4,096 for Llama 3.1 8B.
+- N is the embedding dimension: 4,096 for Llama 3.1 8B;
+- K is the size of the vocabulary (the total number of possible tokens): 128,256 for Llama 3.1.
 
-| **Token ID** | **Token** | **Dimension 1** | **Dimension 2** | **Dimension 3** | **…** | **Dimension 4,096** |
-|---|---|---|---|---|---|---|
-| 0 | `!` | 0.004 | -0.012 | 0.031 | … | -0.008 |
-| … | … | … | … | … | … | … |
-| 5679 | `Ġdog` | 0.012 | -0.080 | 0.033 | … | 0.051 |
-| … | … | … | … | … | … | … |
-| 128,255 | a reserved special token | 0.000 | 0.001 | -0.002 | … | 0.003 |
+| | **Token 0 `!`** | **…** | **Token 5679 `Ġdog`** | **…** | **Token 128,255** |
+|---|---|---|---|---|---|
+| **Dimension 1** | 0.004 | … | 0.012 | … | 0.000 |
+| **Dimension 2** | -0.012 | … | -0.080 | … | 0.001 |
+| **Dimension 3** | 0.031 | … | 0.033 | … | -0.002 |
+| **…** | … | … | … | … | … |
+| **Dimension 4,096** | -0.008 | … | 0.051 | … | 0.003 |
 
 *The values are illustrative; the real ones are learned during training.*
 
-That is 128,256 × 4,096 = 525,336,576 numbers, more than half a billion of the model's 8 billion parameters, spent only on turning token numbers into vectors. During training, the model learns a static mapping between each token in the vocabulary and a corresponding vector in this matrix. So, every token always starts with the same base vector: token 5679 always becomes row 5679.
+That is 4,096 × 128,256 = 525,336,576 numbers, more than half a billion of the model's 8 billion parameters, spent only on turning token numbers into vectors. During training, the model learns a static mapping between each token in the vocabulary and a corresponding vector in this matrix. So, every token always starts with the same base vector: token 5679 always becomes column 5679.
 
 ### Adding the Position
 
@@ -152,12 +152,15 @@ For our prompt, "Who is bigger, a dog or a cat?", by the time the model reaches 
 
 The resulting sum — the base embedding plus its positional vector — is what the model actually processes. This enriched vector captures both what the word means and where it occurs in the prompt (its position).
 
-![The word dog becomes token 5679, its row in the embedding matrix becomes a vector, and the position P5 is added to produce the vector the model processes]({{ site.baseurl }}/assets/img/what-you-call-ai-isnt-that-intelligent-token-to-vector.svg){:width="760" height="360" loading="lazy" .responsive_img}
-*How a token is converted into the vector the model processes*
+![The prompt goes through the tokenizer, dog becomes token 5679, column 5679 of the embedding matrix becomes a vector, and the positional vector P5 is added to obtain the vector V the model processes]({{ site.baseurl }}/assets/img/what-you-call-ai-isnt-that-intelligent-token-to-vector.webp){:width="790" height="345" loading="lazy" .responsive_img}
+*How tokens are converted into embedding vectors*
 
 In practice, if you feed the model N tokens, the embedding layer will output N vectors, each encoding both the token's meaning and its position in the prompt. Our ten tokens become a table of 10 rows and 4,096 columns.
 
 When the vector representation of a token is added to its positional vector, its semantic meaning doesn't change much — the word still belongs to the same general cluster (semantic context) in the embedding space. However, each vector is slightly shifted in a direction that depends on its position in the sequence.
+
+![The embedding layer receives the tokens Who, is, bigger, a, dog, up to the context size, and outputs one vector per token, each the sum of the token embedding and its positional vector, such as V5 = E(dog) + P4]({{ site.baseurl }}/assets/img/what-you-call-ai-isnt-that-intelligent-embedding-layer.webp){:width="1020" height="418" loading="lazy" .responsive_img}
+*Transformation of tokens into embedding vectors, up to the context size*
 
 This is how the original Transformer and the early GPT models work. Llama and most recent models use a more refined technique called *rotary position embeddings* (RoPE): instead of adding a vector at the start, they rotate the vectors inside every attention calculation, by an angle that depends on the position. The goal is the same: the model must know what each token is and where it is.
 
@@ -165,9 +168,15 @@ This is how the original Transformer and the early GPT models work. Llama and mo
 
 Before a model like GPT can generate a single word, it needs a starting point — the prompt. The prompt is the text you type, which is converted into tokens by the Tokenizer and then into vectors by the Embedding component. These vectors feed into the next major component of the architecture: the **Decoder**.
 
+![The vectors V1 to V9, one for each token of the prompt Who is bigger a dog or a cat?, enter the Decoder, which can receive up to the context size; above it, the answer dog is bigger than cat]({{ site.baseurl }}/assets/img/what-you-call-ai-isnt-that-intelligent-decoder-input.webp){:width="748" height="547" loading="lazy" .responsive_img}
+*The Decoder receives the vectors from the Embedding component*
+
 In a Transformer-based model, the architecture includes two main components — an Encoder and a Decoder. However, as [the third article]({{ site.baseurl }}/what-a-large-language-model-is/) explained, generative models like ChatGPT or Llama only use the Decoder. The Decoder produces new tokens one step at a time, taking into account all the tokens it has seen so far.
 
-If a model has a context window of 128,000 tokens, the Decoder can accept up to 128,000 input vectors at once — each representing one token in the current prompt or conversation. Together, these vectors form a high-dimensional snapshot of the entire prompt, capturing both what was said and in what order.
+If a model has a context window of 128,000 tokens, the Decoder can accept up to 128,000 input vectors at once — each representing one token in the current prompt or conversation. Together, these vectors form a high-dimensional snapshot of the entire prompt, capturing both what was said and in what order. In the figure, notice how the same word "a" occupies different positions, depending on where it appears in the prompt.
+
+![The words of the prompt Who is bigger a dog or a cat as points in a three-dimensional space, with the title Prompt is the Map to navigate N dimensional space; the word a appears in different positions]({{ site.baseurl }}/assets/img/what-you-call-ai-isnt-that-intelligent-prompt-map.webp){:width="722" height="411" loading="lazy" .responsive_img}
+*The prompt as a map to navigate the N-dimensional space (3D here for simplicity)*
 
 Inside the Decoder, attention mechanisms analyze how these vectors relate to each other. Each layer refines these relationships, deciding which parts of the prompt matter most for the next token. The Decoder of Llama 3.1 8B is a stack of 32 identical layers, and every layer does two things:
 
@@ -182,9 +191,15 @@ The car's sensors and GPS represent the attention mechanisms: they help the driv
 
 In essence, the driver does not "understand" the meaning of the streets or locations; they follow the map and sensor signals to navigate mathematically through the vector space.
 
+![Illustration of a driver pointing at a navigator screen whose map shows the words bigger, dog, and cat connected by a route]({{ site.baseurl }}/assets/img/what-you-call-ai-isnt-that-intelligent-driver.webp){:width="1000" height="666" loading="lazy" .responsive_img}
+*Navigating the N-dimensional space using the prompt as a map (AI generated)*
+
 ## Step 5: The Unembedding Matrix and the Logits
 
 Once the car — in the Decoder — has reached a point in the N-dimensional landscape defined by your prompt, it faces a new challenge: which token should come next? Remember, a model's vocabulary contains a very large number of tokens, 128,256 for Llama 3.1. These tokens are discrete points in the continuous high-dimensional space, and most points the car reaches won't have a token exactly at that location.
+
+![Illustration of a puzzled driver next to a map pin marking the final destination, followed by a row of candidate points labeled Next Token?]({{ site.baseurl }}/assets/img/what-you-call-ai-isnt-that-intelligent-next-token-choice.webp){:width="1000" height="666" loading="lazy" .responsive_img}
+*Choose the next token (AI generated)*
 
 Instead, the car finds itself near a cluster of candidate tokens. The task is to choose the "best" one, the token that makes the most sense given the context.
 
@@ -202,6 +217,9 @@ Conceptually, you can think of this comparison as measuring cosine similarity �
 
 The Unembedding Matrix plays the opposite role of the Embedding Matrix: one maps tokens into the model's space, the other maps the model's output back to the vocabulary. Many models even tie their weights, making the unembedding the transpose of the embedding matrix — so the same geometric space is used for both encoding and decoding. GPT-2 does this; Llama 3.1 8B keeps two separate matrices, so its unembedding adds another 525 million numbers.
 
+![The Linear component multiplies the unembedding matrix, with one row per vocabulary token and one column per model dimension, by the decoder output vector, producing one logit per token; the highest, token 5679 (dog), is highlighted]({{ site.baseurl }}/assets/img/what-you-call-ai-isnt-that-intelligent-unembedding.webp){:width="1000" height="558" loading="lazy" .responsive_img}
+*The unembedding matrix multiplied by the destination vector gives one logit for every token of the vocabulary*
+
 Finally, the logits are passed to the next step, which turns them into probabilities and chooses the token.
 
 ## Step 6: Choosing the Next Token
@@ -214,12 +232,13 @@ Once the Linear layer has calculated the logits — the "cosine similarity" of t
 
 Don't be scared by the formula — it turns similarities into probabilities, showing which tokens are most likely next. Mathematically, it's written as:
 
-```text
-probability(i) = e^(logit(i) / T) / sum over j = 1..K of e^(logit(j) / T)
-```
+![The softmax formula with temperature: P of i equals e to the power of logit i divided by T, divided by the sum over j from 1 to K of e to the power of logit j divided by T]({{ site.baseurl }}/assets/img/what-you-call-ai-isnt-that-intelligent-softmax-formula.webp){:width="464" height="238" loading="lazy" .responsive_img}
+
+*The softmax formula with temperature*
 
 Where:
 
+- P(i) is the probability of token i,
 - logit(i) is the logit of token i,
 - K is the size of the vocabulary,
 - T is the temperature.
@@ -230,10 +249,15 @@ Here's the intuition:
 - **Temperature T = 1** → the probabilities are the ones the model learned.
 - **Temperature T above 1** → all probabilities become more similar. The car sees many candidates as almost equally likely, which adds randomness and creativity.
 
-You can see the effect on the same five logits at three temperatures:
+You can see the effect in an interactive softmax example with four values a, b, c, d. In the charts below, the parameter m multiplies the logits, so it works as the inverse of the temperature (m = 1/T): a small m flattens the probabilities, a large m makes the differences between likely and unlikely tokens grow.
 
-![Bar charts of the probabilities of planet, galaxy, world, dimension, and star at temperature 0.3, 1, and 2: at 0.3 planet takes 99 percent, at 1 it takes 71 percent, at 2 only 45 percent]({{ site.baseurl }}/assets/img/what-you-call-ai-isnt-that-intelligent-temperature.svg){:width="760" height="360" loading="lazy" .responsive_img}
-*Softmax with low, normal, and high temperature*
+![Softmax of four values with a small multiplier m, that is a high temperature: the four bars on the right have almost the same height]({{ site.baseurl }}/assets/img/what-you-call-ai-isnt-that-intelligent-softmax-high-temperature.webp){:width="400" height="309" loading="lazy" .responsive_img}
+
+*Softmax with high temperature (small m): the probabilities are almost equal*
+
+![Softmax of the same four values with a larger multiplier m, that is a low temperature: one bar is clearly taller than the others]({{ site.baseurl }}/assets/img/what-you-call-ai-isnt-that-intelligent-softmax-low-temperature.webp){:width="400" height="270" loading="lazy" .responsive_img}
+
+*Softmax with low temperature (large m): the most likely token stands out*
 
 In short, the softmax function turns the car's position in the N-dimensional space into a probability map, and the temperature controls how bold or conservative the car will be in choosing its next move.
 
@@ -258,7 +282,7 @@ The chosen token, say `A`, is not the answer: it is the first token of the answe
 
 An answer of a hundred words takes about 130 passes through the 32 layers, each one producing a single token. Each pass does billions of multiplications, and none of them knows what a dog is.
 
-## Don't Fear Intelligent Machines
+## Conclusion: Don't Fear Intelligent Machines, Work with Them
 
 By now, it should be clear that the inner workings of a Large Language Model are nothing more than linear algebra in motion. What we call "intelligence" in these systems is, in fact, a vast sequence of mathematical transformations — matrix multiplications, projections, and probability distributions.
 
@@ -274,21 +298,7 @@ As Garry Kasparov beautifully puts it in his [TED Talk](https://www.ted.com/talk
 
 > "Don't fear intelligent machines — work with them."
 
-## Conclusion
-
-A language model writes every word with the same procedure: the tokenizer splits the text into tokens, the vocabulary turns them into numbers, the embedding turns the numbers into vectors with a meaning and a position, the decoder refines them, the unembedding matrix compares the result with every token, and softmax and sampling choose the next one. Then it starts again.
-
-In this article we covered:
-
-- how the tokenizer splits a prompt into tokens, and why `Ġdog` and `dog` are different tokens;
-- how the vocabulary in `tokenizer.json` maps every token to a number;
-- how the embedding matrix, 128,256 × 4,096 in Llama 3.1 8B, and the positional encoding turn numbers into vectors;
-- what the 32 layers of the decoder do, and the driver who navigates the space without understanding it;
-- how the unembedding matrix produces the logits;
-- how softmax, temperature, top_k, top_p, and sampling choose the next token, and how the loop writes a whole answer;
-- why all of this is linear algebra in motion, and why the right answer to AI is to work with it.
-
-This closes the introduction to AI. If you are a developer, the [next article]({{ site.baseurl }}/build-your-own-llm-chatbot-with-python-and-langchain-part-1/) moves from theory to practice: building your own chatbot with Python and LangChain, where you will set the temperature yourself.
+The next article is an introduction to chatbots: the first step from how a model works to how an application is built around it.
 
 ---
 

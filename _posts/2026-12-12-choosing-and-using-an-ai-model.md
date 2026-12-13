@@ -151,7 +151,7 @@ In this article we covered:
 - how to read a model card, and what a model costs to train and to use;
 - the main risks, and a glossary of the terms used in this introduction.
 
-This closes the four-part introduction. The next article, *What You Call AI Isn't That Intelligent*, follows a single prompt through a real model, step by step, for readers who want to see what happens inside. If you prefer to get your hands dirty, the [LangChain chatbot series]({{ site.baseurl }}/build-your-own-llm-chatbot-with-python-and-langchain-part-1/) shows how to build your own assistant in Python.
+This closes the four-part introduction. The [next article]({{ site.baseurl }}/dont-fear-intelligent-machines-work-with-them/), *Don't Fear Intelligent Machines, Work with Them*, follows a single prompt through a real model, step by step, for readers who want to see what happens inside. If you prefer to get your hands dirty, the [LangChain chatbot series]({{ site.baseurl }}/build-your-own-llm-chatbot-with-python-and-langchain-part-1/) shows how to build your own assistant in Python.
 
 ---
 
