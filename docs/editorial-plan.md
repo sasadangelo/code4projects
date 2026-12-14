@@ -235,13 +235,13 @@ Planned sequence:
 |---|---|---|
 | 1 | What AI Really Is: From the 1950s to ChatGPT | ✅ published (2026-12-12) |
 | 2 | How Machines Learn: From a Straight Line to a Neural Network | ✅ published (2026-12-12) |
-| 3 | How a Neural Network Learns: Backpropagation Explained | 💡 idea — optional deep dive after Part 2 |
-| 3 | What a Large Language Model Is: Foundation Models in Plain English | ✅ published (2026-12-12) |
-| 4 | Choosing and Using an AI Model: Tasks, Characteristics, and Risks | ✅ published (2026-12-12) |
-| 5 | Don't Fear Intelligent Machines, Work with Them | ✅ published (2026-12-13) — imported from Medium and rewritten step by step |
-| 6 | What Is an AI Agent? Building Autonomous Workflows with LangChain and LangGraph | 💡 idea |
-| 7 | Multi-Agent Design Patterns: Supervisor, Pipeline, and Fan-Out/Fan-In | 💡 idea |
-| 8 | Architecting an Agentic Platform: File-Based Agents, SKILL.md, and Golem | 💡 idea |
+| 3 | How a Neural Network Learns: Backpropagation Explained | ✅ published (2026-12-12) — optional deep dive after Part 2 |
+| 4 | What a Large Language Model Is: Foundation Models in Plain English | ✅ published (2026-12-12) |
+| 5 | Choosing and Using an AI Model: Tasks, Characteristics, and Risks | ✅ published (2026-12-12) |
+| 6 | Don't Fear Intelligent Machines, Work with Them | ✅ published (2026-12-13) — imported from Medium and rewritten step by step |
+| 7 | What Is an AI Agent? Building Autonomous Workflows with LangChain and LangGraph | 💡 idea |
+| 8 | Multi-Agent Design Patterns: Supervisor, Pipeline, and Fan-Out/Fan-In | 💡 idea |
+| 9 | Architecting an Agentic Platform: File-Based Agents, SKILL.md, and Golem | 💡 idea |
 
 Priority: **Q2 2027**.
 

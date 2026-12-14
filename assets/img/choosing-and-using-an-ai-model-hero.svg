@@ -35,6 +35,6 @@
   <rect x="585.0" y="270.0" width="86.0" height="30.0" rx="15" fill="#161f2c" stroke="#f87171" stroke-width="1.6"/>
   <text x="628.0" y="290.0" text-anchor="middle" font-size="13" fill="#f87171" font-weight="700">risks</text>
   <line x1="60.0" y1="350.0" x2="700.0" y2="350.0" stroke="#fbbf24" stroke-width="2" opacity="0.4"/>
-  <text x="60.0" y="376.0" text-anchor="start" font-size="13" fill="#8b949e">Generative &amp; Agentic AI · Introduction to AI, Part 4 of 4</text>
+  <text x="60.0" y="376.0" text-anchor="start" font-size="13" fill="#8b949e">Generative &amp; Agentic AI · Introduction to AI</text>
   </g>
 </svg>

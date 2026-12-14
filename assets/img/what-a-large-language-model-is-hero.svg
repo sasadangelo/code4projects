@@ -38,6 +38,6 @@
   <rect x="573.6" y="240.0" width="128.0" height="40.0" rx="6" fill="#161f2c" stroke="#58a6ff" stroke-width="2"/>
   <text x="637.6" y="266.0" text-anchor="middle" font-size="14" fill="#e6edf3" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-weight="700">planet 97%</text>
   <line x1="60.0" y1="350.0" x2="700.0" y2="350.0" stroke="#58a6ff" stroke-width="2" opacity="0.4"/>
-  <text x="60.0" y="376.0" text-anchor="start" font-size="13" fill="#8b949e">Generative &amp; Agentic AI · Introduction to AI, Part 3 of 4</text>
+  <text x="60.0" y="376.0" text-anchor="start" font-size="13" fill="#8b949e">Generative &amp; Agentic AI · Introduction to AI</text>
   </g>
 </svg>

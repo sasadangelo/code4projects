@@ -156,10 +156,11 @@ When you read that "AI will soon be general" or "AI already understands emotions
 
 ## How This Series Is Structured
 
-This article is the first of a four-part introduction to AI. Each part answers one question, and each one prepares the next:
+This article is the first of a four-part introduction to AI, with one optional deep dive. Each part answers one question, and each one prepares the next:
 
 - **What AI Really Is: From the 1950s to ChatGPT** — this article: the history, the 2017 turning point, and the map of the field.
 - **[How Machines Learn: From a Straight Line to a Neural Network]({{ site.baseurl }}/how-machines-learn/)** — how a program learns from examples, what a neuron and a neural network are, why everything becomes numbers, and how we got from simple networks to attention.
+- *Optional:* **[How a Neural Network Learns: Backpropagation Explained]({{ site.baseurl }}/how-a-neural-network-learns/)** — for readers who want to see how a network really learns, with pictures and real numbers instead of formulas.
 - **[What a Large Language Model Is: Foundation Models in Plain English]({{ site.baseurl }}/what-a-large-language-model-is/)** — what is inside a model like the one behind ChatGPT, what "7 billion parameters" means, and why a chatbot seems to remember your conversation.
 - **[Choosing and Using an AI Model: Tasks, Characteristics, and Risks]({{ site.baseurl }}/choosing-and-using-an-ai-model/)** — which model to use for which task, why an AI application is mostly ordinary software, and what can go wrong.
 

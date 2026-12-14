@@ -1504,7 +1504,9 @@
     facebook: false
 - id: backpropagation-handwritten-digits
   title: "How a Neural Network Learns: Backpropagation Explained"
-  status: idea
+  status: published
+  slug: how-a-neural-network-learns
+  scheduled: 2026-12-12
   category: Artificial Intelligence
   series: generative-and-agentic-ai
   notes: >
@@ -1517,9 +1519,8 @@
     784 gray pixels (MNIST); (2) the forward pass: the network guesses, and it is wrong; (3)
     backpropagation as assigning blame: after a failed project, responsibility is traced back from
     the result link by link and everyone corrects in proportion to their share; then the same idea
-    in numbers on a single neuron; (4) the training loop in Python (NumPy, or PyTorch for brevity)
-    with real output: loss going down, accuracy going up (a one-hidden-layer network reaches about
-    97-98% in minutes on a laptop); (5) what the network learned: images of the hidden neurons'
+    in numbers on a single neuron; (4) a real training run shown only through figures, no code in the article
+    (784-16-16-10 network, 9.8% -> 94.9% test accuracy in 30 epochs); (5) what the network learned: images of the hidden neurons'
     weights and the digits it gets wrong. Sidebar: Part 3; on publish renumber the following
     articles (LLM 4, Choosing 5, What You Call AI 6) and update the hero footers that say "Part N of 4". On
     publish, link it from the backpropagation paragraph of Part 2 ("if you want to see it at

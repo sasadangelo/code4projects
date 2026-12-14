@@ -41,6 +41,6 @@
   <text x="660.0" y="236.0" text-anchor="middle" font-size="12" fill="#c9d1d9">ChatGPT</text>
   <text x="660.0" y="292.0" text-anchor="middle" font-size="13" fill="#8b949e" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-weight="700">2022</text>
   <line x1="60.0" y1="350.0" x2="700.0" y2="350.0" stroke="#a78bfa" stroke-width="2" opacity="0.4"/>
-  <text x="60.0" y="376.0" text-anchor="start" font-size="13" fill="#8b949e">Generative &amp; Agentic AI · Introduction to AI, Part 1 of 4</text>
+  <text x="60.0" y="376.0" text-anchor="start" font-size="13" fill="#8b949e">Generative &amp; Agentic AI · Introduction to AI</text>
   </g>
 </svg>

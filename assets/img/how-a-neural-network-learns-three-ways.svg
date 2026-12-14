@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 390" width="760" height="390">
+  <defs>
+    <marker id="a-57606a" markerWidth="8" markerHeight="8" refX="7" refY="3.5" orient="auto"><path d="M0,0 L0,7 L8,3.5 Z" fill="#57606a"/></marker>
+    <marker id="a-2563eb" markerWidth="8" markerHeight="8" refX="7" refY="3.5" orient="auto"><path d="M0,0 L0,7 L8,3.5 Z" fill="#2563eb"/></marker>
+    <marker id="a-059669" markerWidth="8" markerHeight="8" refX="7" refY="3.5" orient="auto"><path d="M0,0 L0,7 L8,3.5 Z" fill="#059669"/></marker>
+    <marker id="a-d97706" markerWidth="8" markerHeight="8" refX="7" refY="3.5" orient="auto"><path d="M0,0 L0,7 L8,3.5 Z" fill="#d97706"/></marker>
+    <marker id="a-dc2626" markerWidth="8" markerHeight="8" refX="7" refY="3.5" orient="auto"><path d="M0,0 L0,7 L8,3.5 Z" fill="#dc2626"/></marker>
+    <marker id="a-3b4a5e" markerWidth="8" markerHeight="8" refX="7" refY="3.5" orient="auto"><path d="M0,0 L0,7 L8,3.5 Z" fill="#3b4a5e"/></marker>
+    <marker id="a-8b949e" markerWidth="8" markerHeight="8" refX="7" refY="3.5" orient="auto"><path d="M0,0 L0,7 L8,3.5 Z" fill="#8b949e"/></marker>
+    <marker id="a-fbbf24" markerWidth="8" markerHeight="8" refX="7" refY="3.5" orient="auto"><path d="M0,0 L0,7 L8,3.5 Z" fill="#fbbf24"/></marker>
+    <marker id="a-58a6ff" markerWidth="8" markerHeight="8" refX="7" refY="3.5" orient="auto"><path d="M0,0 L0,7 L8,3.5 Z" fill="#58a6ff"/></marker>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#0d1117"/><stop offset="100%" stop-color="#1a2332"/></linearGradient>
+  </defs>
+  <rect width="760" height="390" fill="#ffffff"/>
+  <g font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif">
+  <text x="380.0" y="30.0" text-anchor="middle" font-size="16" fill="#1f2328" font-weight="700">Three ways to make the “3” neuron brighter</text>
+  <text x="380.0" y="50.0" text-anchor="middle" font-size="12" fill="#57606a">Each one is a small change; backpropagation computes how much of each to apply</text>
+  <rect x="20.0" y="66.0" width="230.0" height="300.0" rx="10" fill="#f7f8fa" stroke="#d1d5db" stroke-width="1.2"/>
+  <circle cx="42.0" cy="90.0" r="12" fill="#d97706" stroke="none" stroke-width="1.2"/>
+  <text x="42.0" y="95.0" text-anchor="middle" font-size="13" fill="#ffffff" font-weight="700">1</text>
+  <text x="62.0" y="95.0" text-anchor="start" font-size="13" fill="#1f2328" font-weight="700">Raise its bias</text>
+  <line x1="70.0" y1="130.0" x2="180.0" y2="198.0" stroke="#9ca3af" stroke-width="1.2"/>
+  <circle cx="70.0" cy="130.0" r="10" fill="#444444" stroke="#57606a" stroke-width="1.2"/>
+  <line x1="70.0" y1="164.0" x2="180.0" y2="198.0" stroke="#9ca3af" stroke-width="1.2"/>
+  <circle cx="70.0" cy="164.0" r="10" fill="#3e3e3e" stroke="#57606a" stroke-width="1.2"/>
+  <line x1="70.0" y1="198.0" x2="180.0" y2="198.0" stroke="#9ca3af" stroke-width="1.2"/>
+  <circle cx="70.0" cy="198.0" r="10" fill="#b6b6b6" stroke="#57606a" stroke-width="1.2"/>
+  <line x1="70.0" y1="232.0" x2="180.0" y2="198.0" stroke="#9ca3af" stroke-width="1.2"/>
+  <circle cx="70.0" cy="232.0" r="10" fill="#d9d9d9" stroke="#57606a" stroke-width="1.2"/>
+  <line x1="70.0" y1="266.0" x2="180.0" y2="198.0" stroke="#9ca3af" stroke-width="1.2"/>
+  <circle cx="70.0" cy="266.0" r="10" fill="#717171" stroke="#57606a" stroke-width="1.2"/>
+  <circle cx="195.0" cy="198.0" r="15" fill="#e2e2e2" stroke="#57606a" stroke-width="1.4"/>
+  <text x="195.0" y="203.0" text-anchor="middle" font-size="13" fill="#1f2328" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-weight="700">3</text>
+  <rect x="173.0" y="220.0" width="44.0" height="22.0" rx="5" fill="#ffffff" stroke="#d97706" stroke-width="1.6"/>
+  <text x="195.0" y="235.0" text-anchor="middle" font-size="11" fill="#d97706" font-weight="700">bias ↑</text>
+  <text x="135.0" y="324.0" text-anchor="middle" font-size="11" fill="#57606a">The bias is the neuron's own</text>
+  <text x="135.0" y="339.0" text-anchor="middle" font-size="11" fill="#57606a">starting level: push it up</text>
+  <text x="135.0" y="354.0" text-anchor="middle" font-size="11" fill="#57606a">and the neuron lights more.</text>
+  <rect x="265.0" y="66.0" width="230.0" height="300.0" rx="10" fill="#f7f8fa" stroke="#d1d5db" stroke-width="1.2"/>
+  <circle cx="287.0" cy="90.0" r="12" fill="#d97706" stroke="none" stroke-width="1.2"/>
+  <text x="287.0" y="95.0" text-anchor="middle" font-size="13" fill="#ffffff" font-weight="700">2</text>
+  <text x="307.0" y="95.0" text-anchor="start" font-size="13" fill="#1f2328" font-weight="700">Change the weights</text>
+  <line x1="315.0" y1="130.0" x2="425.0" y2="198.0" stroke="#d97706" stroke-width="5.3826"/>
+  <circle cx="315.0" cy="130.0" r="10" fill="#444444" stroke="#57606a" stroke-width="1.2"/>
+  <line x1="315.0" y1="164.0" x2="425.0" y2="198.0" stroke="#d97706" stroke-width="5.5146"/>
+  <circle cx="315.0" cy="164.0" r="10" fill="#3e3e3e" stroke="#57606a" stroke-width="1.2"/>
+  <line x1="315.0" y1="198.0" x2="425.0" y2="198.0" stroke="#d97706" stroke-width="2.5842"/>
+  <circle cx="315.0" cy="198.0" r="10" fill="#b6b6b6" stroke="#57606a" stroke-width="1.2"/>
+  <line x1="315.0" y1="232.0" x2="425.0" y2="198.0" stroke="#d97706" stroke-width="1.7218"/>
+  <circle cx="315.0" cy="232.0" r="10" fill="#d9d9d9" stroke="#57606a" stroke-width="1.2"/>
+  <line x1="315.0" y1="266.0" x2="425.0" y2="198.0" stroke="#d97706" stroke-width="4.279850000000001"/>
+  <circle cx="315.0" cy="266.0" r="10" fill="#717171" stroke="#57606a" stroke-width="1.2"/>
+  <circle cx="440.0" cy="198.0" r="15" fill="#e2e2e2" stroke="#57606a" stroke-width="1.4"/>
+  <text x="440.0" y="203.0" text-anchor="middle" font-size="13" fill="#1f2328" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-weight="700">3</text>
+  <text x="380.0" y="308.0" text-anchor="middle" font-size="10" fill="#d97706" font-weight="700">thicker line = bigger change</text>
+  <text x="380.0" y="324.0" text-anchor="middle" font-size="11" fill="#57606a">Links from bright neurons get</text>
+  <text x="380.0" y="339.0" text-anchor="middle" font-size="11" fill="#57606a">the biggest change: they have</text>
+  <text x="380.0" y="354.0" text-anchor="middle" font-size="11" fill="#57606a">the most effect on the result.</text>
+  <rect x="510.0" y="66.0" width="230.0" height="300.0" rx="10" fill="#f7f8fa" stroke="#d1d5db" stroke-width="1.2"/>
+  <circle cx="532.0" cy="90.0" r="12" fill="#d97706" stroke="none" stroke-width="1.2"/>
+  <text x="532.0" y="95.0" text-anchor="middle" font-size="13" fill="#ffffff" font-weight="700">3</text>
+  <text x="552.0" y="95.0" text-anchor="start" font-size="13" fill="#1f2328" font-weight="700">Change the previous layer</text>
+  <line x1="560.0" y1="130.0" x2="670.0" y2="198.0" stroke="#9ca3af" stroke-width="1.2"/>
+  <circle cx="560.0" cy="130.0" r="10" fill="#444444" stroke="#57606a" stroke-width="1.2"/>
+  <path d="M 530.8 136.0 L 545.2 136.0 L 538.0 124.0 Z" fill="#059669"/>
+  <line x1="560.0" y1="164.0" x2="670.0" y2="198.0" stroke="#9ca3af" stroke-width="1.2"/>
+  <circle cx="560.0" cy="164.0" r="10" fill="#3e3e3e" stroke="#57606a" stroke-width="1.2"/>
+  <path d="M 530.8 158.0 L 545.2 158.0 L 538.0 170.0 Z" fill="#dc2626"/>
+  <line x1="560.0" y1="198.0" x2="670.0" y2="198.0" stroke="#9ca3af" stroke-width="1.2"/>
+  <circle cx="560.0" cy="198.0" r="10" fill="#b6b6b6" stroke="#57606a" stroke-width="1.2"/>
+  <path d="M 530.8 204.0 L 545.2 204.0 L 538.0 192.0 Z" fill="#059669"/>
+  <line x1="560.0" y1="232.0" x2="670.0" y2="198.0" stroke="#9ca3af" stroke-width="1.2"/>
+  <circle cx="560.0" cy="232.0" r="10" fill="#d9d9d9" stroke="#57606a" stroke-width="1.2"/>
+  <path d="M 530.8 226.0 L 545.2 226.0 L 538.0 238.0 Z" fill="#dc2626"/>
+  <line x1="560.0" y1="266.0" x2="670.0" y2="198.0" stroke="#9ca3af" stroke-width="1.2"/>
+  <circle cx="560.0" cy="266.0" r="10" fill="#717171" stroke="#57606a" stroke-width="1.2"/>
+  <path d="M 530.8 272.0 L 545.2 272.0 L 538.0 260.0 Z" fill="#059669"/>
+  <circle cx="685.0" cy="198.0" r="15" fill="#e2e2e2" stroke="#57606a" stroke-width="1.4"/>
+  <text x="685.0" y="203.0" text-anchor="middle" font-size="13" fill="#1f2328" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-weight="700">3</text>
+  <text x="625.0" y="324.0" text-anchor="middle" font-size="11" fill="#57606a">Positive link: that neuron should</text>
+  <text x="625.0" y="339.0" text-anchor="middle" font-size="11" fill="#57606a">be brighter. Negative: dimmer.</text>
+  <text x="625.0" y="354.0" text-anchor="middle" font-size="11" fill="#57606a">This wish is passed back ←</text>
+  </g>
+</svg>

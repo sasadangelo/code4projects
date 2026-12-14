@@ -175,7 +175,7 @@ And what a layer computes is a very regular operation. Suppose a layer has two n
 
 That table of weights is a *matrix*, and computing a whole layer at once is a *matrix multiplication*. A large model does the same with tables of thousands of rows and columns: no hidden understanding, only multiplications and additions, repeated billions of times. This is also why AI runs on graphics cards, built to do this kind of calculation in parallel for video games.
 
-Training works like training our line, on a larger scale: the network makes a prediction, the error is measured, and the 1986 [*backpropagation*](https://www.nature.com/articles/323533a0) method computes how much each weight contributed to it, from the last layer back to the first, so that every weight can move a small step in the right direction. Libraries such as PyTorch and TensorFlow do all of this for you. To see it in motion, watch the 3Blue1Brown series on [neural networks](https://www.3blue1brown.com/lessons/neural-networks).
+Training works like training our line, on a larger scale: the network makes a prediction, the error is measured, and the 1986 [*backpropagation*](https://www.nature.com/articles/323533a0) method computes how much each weight contributed to it, from the last layer back to the first, so that every weight can move a small step in the right direction. Libraries such as PyTorch and TensorFlow do all of this for you. To see how it works, step by step, read the optional [How a Neural Network Learns: Backpropagation Explained]({{ site.baseurl }}/how-a-neural-network-learns/).
 
 ## Text Is Numbers Too
 
@@ -190,7 +190,7 @@ If *I* is 12, *was* is 57, *born* is 803, *in* is 9, *the* is 4, and *year* is 9
 ![The words I was born in the year become the numbers 12, 57, 803, 9, 4, 911 through a dictionary; the network produces one score per word, and the highest, 1632, is turned back into a word]({{ site.baseurl }}/assets/img/how-machines-learn-text-to-numbers.svg){:width="760" height="336" loading="lazy" .responsive_img}
 *Words become numbers on the way in, and numbers become words on the way out*
 
-It multiplies and adds these numbers through its layers and produces one score for every word in the vocabulary; the program picks the highest and looks it up in the same dictionary. The network never sees a letter, and never writes one. Modern systems cut words into smaller pieces, as the [next article]({{ site.baseurl }}/what-a-large-language-model-is/) shows, but the principle is the same.
+It multiplies and adds these numbers through its layers and produces one score for every word in the vocabulary; the program picks the highest and looks it up in the same dictionary. The network never sees a letter, and never writes one. Modern systems cut words into smaller pieces, as [What a Large Language Model Is]({{ site.baseurl }}/what-a-large-language-model-is/) shows, but the principle is the same.
 
 ## Every Book Is a Training Set
 
@@ -256,7 +256,7 @@ In this article we covered:
 - why text must become numbers, and how predicting the next word turns any book into training data;
 - the road from recurrent networks to attention and the Transformer.
 
-The [next article]({{ site.baseurl }}/what-a-large-language-model-is/) takes the last step: what a large language model is, what is inside the files you download, and why a chatbot seems to remember what you told it.
+If you want to see how a network learns in detail, the optional [How a Neural Network Learns: Backpropagation Explained]({{ site.baseurl }}/how-a-neural-network-learns/) follows a real network while it learns to read handwritten digits. Otherwise, [What a Large Language Model Is]({{ site.baseurl }}/what-a-large-language-model-is/) takes the last step: what a large language model is, what is inside the files you download, and why a chatbot seems to remember what you told it.
 
 ---
 

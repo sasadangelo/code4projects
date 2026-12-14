@@ -1,0 +1,142 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 450" width="760" height="450">
+  <defs>
+    <marker id="a-57606a" markerWidth="8" markerHeight="8" refX="7" refY="3.5" orient="auto"><path d="M0,0 L0,7 L8,3.5 Z" fill="#57606a"/></marker>
+    <marker id="a-2563eb" markerWidth="8" markerHeight="8" refX="7" refY="3.5" orient="auto"><path d="M0,0 L0,7 L8,3.5 Z" fill="#2563eb"/></marker>
+    <marker id="a-059669" markerWidth="8" markerHeight="8" refX="7" refY="3.5" orient="auto"><path d="M0,0 L0,7 L8,3.5 Z" fill="#059669"/></marker>
+    <marker id="a-d97706" markerWidth="8" markerHeight="8" refX="7" refY="3.5" orient="auto"><path d="M0,0 L0,7 L8,3.5 Z" fill="#d97706"/></marker>
+    <marker id="a-dc2626" markerWidth="8" markerHeight="8" refX="7" refY="3.5" orient="auto"><path d="M0,0 L0,7 L8,3.5 Z" fill="#dc2626"/></marker>
+    <marker id="a-3b4a5e" markerWidth="8" markerHeight="8" refX="7" refY="3.5" orient="auto"><path d="M0,0 L0,7 L8,3.5 Z" fill="#3b4a5e"/></marker>
+    <marker id="a-8b949e" markerWidth="8" markerHeight="8" refX="7" refY="3.5" orient="auto"><path d="M0,0 L0,7 L8,3.5 Z" fill="#8b949e"/></marker>
+    <marker id="a-fbbf24" markerWidth="8" markerHeight="8" refX="7" refY="3.5" orient="auto"><path d="M0,0 L0,7 L8,3.5 Z" fill="#fbbf24"/></marker>
+    <marker id="a-58a6ff" markerWidth="8" markerHeight="8" refX="7" refY="3.5" orient="auto"><path d="M0,0 L0,7 L8,3.5 Z" fill="#58a6ff"/></marker>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#0d1117"/><stop offset="100%" stop-color="#1a2332"/></linearGradient>
+  </defs>
+  <rect width="760" height="450" fill="#ffffff"/>
+  <g font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif">
+  <text x="380.0" y="30.0" text-anchor="middle" font-size="16" fill="#1f2328" font-weight="700">Backpropagation: the wishes travel backwards</text>
+  <text x="380.0" y="50.0" text-anchor="middle" font-size="12" fill="#57606a">Forward, the image becomes a guess. Backwards, each layer turns the error into wishes for the layer before it</text>
+  <line x1="70.0" y1="80.0" x2="680.0" y2="80.0" stroke="#2563eb" stroke-width="2.2" marker-end="url(#a-2563eb)"/>
+  <text x="380.0" y="72.0" text-anchor="middle" font-size="12" fill="#2563eb" font-weight="700">1 · forward pass: compute the guess</text>
+  <rect x="25.0" y="96.0" width="140.0" height="250.0" rx="10" fill="#f7f8fa" stroke="#d1d5db" stroke-width="1.2"/>
+  <text x="95.0" y="116.0" text-anchor="middle" font-size="12" fill="#1f2328" font-weight="700">Input</text>
+  <text x="95.0" y="131.0" text-anchor="middle" font-size="11" fill="#57606a">784 pixels</text>
+  <rect x="205.0" y="96.0" width="140.0" height="250.0" rx="10" fill="#f7f8fa" stroke="#d1d5db" stroke-width="1.2"/>
+  <text x="275.0" y="116.0" text-anchor="middle" font-size="12" fill="#1f2328" font-weight="700">Hidden layer 1</text>
+  <text x="275.0" y="131.0" text-anchor="middle" font-size="11" fill="#57606a">16 neurons</text>
+  <rect x="385.0" y="96.0" width="140.0" height="250.0" rx="10" fill="#f7f8fa" stroke="#d1d5db" stroke-width="1.2"/>
+  <text x="455.0" y="116.0" text-anchor="middle" font-size="12" fill="#1f2328" font-weight="700">Hidden layer 2</text>
+  <text x="455.0" y="131.0" text-anchor="middle" font-size="11" fill="#57606a">16 neurons</text>
+  <rect x="565.0" y="96.0" width="140.0" height="250.0" rx="10" fill="#f7f8fa" stroke="#d1d5db" stroke-width="1.2"/>
+  <text x="635.0" y="116.0" text-anchor="middle" font-size="12" fill="#1f2328" font-weight="700">Output</text>
+  <text x="635.0" y="131.0" text-anchor="middle" font-size="11" fill="#57606a">10 neurons</text>
+  <text x="600.0" y="154.0" text-anchor="middle" font-size="10" fill="#57606a" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace">0</text>
+  <circle cx="620.0" cy="150.0" r="5.5" fill="#e9e9e9" stroke="#57606a" stroke-width="1"/>
+  <path d="M 647.1 147.6 L 652.9 147.6 L 650.0 152.4 Z" fill="#dc2626"/>
+  <text x="600.0" y="169.0" text-anchor="middle" font-size="10" fill="#57606a" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace">1</text>
+  <circle cx="620.0" cy="165.0" r="5.5" fill="#b4b4b4" stroke="#57606a" stroke-width="1"/>
+  <path d="M 645.8 161.5 L 654.2 161.5 L 650.0 168.5 Z" fill="#dc2626"/>
+  <text x="600.0" y="184.0" text-anchor="middle" font-size="10" fill="#57606a" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace">2</text>
+  <circle cx="620.0" cy="180.0" r="5.5" fill="#9a9a9a" stroke="#57606a" stroke-width="1"/>
+  <path d="M 645.2 176.0 L 654.8 176.0 L 650.0 184.0 Z" fill="#dc2626"/>
+  <text x="600.0" y="199.0" text-anchor="middle" font-size="10" fill="#57606a" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace">3</text>
+  <circle cx="620.0" cy="195.0" r="5.5" fill="#e2e2e2" stroke="#57606a" stroke-width="1"/>
+  <path d="M 642.9 200.9 L 657.1 200.9 L 650.0 189.1 Z" fill="#059669"/>
+  <text x="600.0" y="214.0" text-anchor="middle" font-size="10" fill="#57606a" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace">4</text>
+  <circle cx="620.0" cy="210.0" r="5.5" fill="#454545" stroke="#57606a" stroke-width="1"/>
+  <path d="M 643.1 204.3 L 656.9 204.3 L 650.0 215.7 Z" fill="#dc2626"/>
+  <text x="600.0" y="229.0" text-anchor="middle" font-size="10" fill="#57606a" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace">5</text>
+  <circle cx="620.0" cy="225.0" r="5.5" fill="#aeaeae" stroke="#57606a" stroke-width="1"/>
+  <path d="M 645.7 221.4 L 654.3 221.4 L 650.0 228.6 Z" fill="#dc2626"/>
+  <text x="600.0" y="244.0" text-anchor="middle" font-size="10" fill="#57606a" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace">6</text>
+  <circle cx="620.0" cy="240.0" r="5.5" fill="#dadada" stroke="#57606a" stroke-width="1"/>
+  <path d="M 646.7 237.3 L 653.3 237.3 L 650.0 242.7 Z" fill="#dc2626"/>
+  <text x="600.0" y="259.0" text-anchor="middle" font-size="10" fill="#57606a" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace">7</text>
+  <circle cx="620.0" cy="255.0" r="5.5" fill="#7f7f7f" stroke="#57606a" stroke-width="1"/>
+  <path d="M 644.5 250.4 L 655.5 250.4 L 650.0 259.6 Z" fill="#dc2626"/>
+  <text x="600.0" y="274.0" text-anchor="middle" font-size="10" fill="#57606a" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace">8</text>
+  <circle cx="620.0" cy="270.0" r="5.5" fill="#a8a8a8" stroke="#57606a" stroke-width="1"/>
+  <path d="M 645.5 266.3 L 654.5 266.3 L 650.0 273.7 Z" fill="#dc2626"/>
+  <text x="600.0" y="289.0" text-anchor="middle" font-size="10" fill="#57606a" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace">9</text>
+  <circle cx="620.0" cy="285.0" r="5.5" fill="#575757" stroke="#57606a" stroke-width="1"/>
+  <path d="M 643.6 279.6 L 656.4 279.6 L 650.0 290.4 Z" fill="#dc2626"/>
+  <circle cx="420.0" cy="150.0" r="5.5" fill="#ffffff" stroke="#2563eb" stroke-width="1"/>
+  <path d="M 433.9 146.6 L 442.1 146.6 L 438.0 153.4 Z" fill="#dc2626"/>
+  <circle cx="420.0" cy="169.0" r="5.5" fill="#ffffff" stroke="#2563eb" stroke-width="1"/>
+  <path d="M 433.2 165.0 L 442.8 165.0 L 438.0 173.0 Z" fill="#dc2626"/>
+  <circle cx="420.0" cy="188.0" r="5.5" fill="#ffffff" stroke="#2563eb" stroke-width="1"/>
+  <path d="M 434.2 184.8 L 441.8 184.8 L 438.0 191.2 Z" fill="#dc2626"/>
+  <circle cx="420.0" cy="207.0" r="5.5" fill="#ffffff" stroke="#2563eb" stroke-width="1"/>
+  <path d="M 431.5 212.4 L 444.5 212.4 L 438.0 201.6 Z" fill="#059669"/>
+  <circle cx="420.0" cy="226.0" r="5.5" fill="#ffffff" stroke="#2563eb" stroke-width="1"/>
+  <path d="M 429.6 233.0 L 446.4 233.0 L 438.0 219.0 Z" fill="#059669"/>
+  <circle cx="420.0" cy="245.0" r="5.5" fill="#ffffff" stroke="#2563eb" stroke-width="1"/>
+  <path d="M 434.4 242.0 L 441.6 242.0 L 438.0 248.0 Z" fill="#dc2626"/>
+  <circle cx="420.0" cy="264.0" r="5.5" fill="#ffffff" stroke="#2563eb" stroke-width="1"/>
+  <path d="M 433.7 267.6 L 442.3 267.6 L 438.0 260.4 Z" fill="#059669"/>
+  <circle cx="420.0" cy="283.0" r="5.5" fill="#ffffff" stroke="#2563eb" stroke-width="1"/>
+  <path d="M 433.7 286.6 L 442.3 286.6 L 438.0 279.4 Z" fill="#059669"/>
+  <circle cx="482.0" cy="150.0" r="5.5" fill="#ffffff" stroke="#2563eb" stroke-width="1"/>
+  <path d="M 496.2 153.2 L 503.8 153.2 L 500.0 146.8 Z" fill="#059669"/>
+  <circle cx="482.0" cy="169.0" r="5.5" fill="#ffffff" stroke="#2563eb" stroke-width="1"/>
+  <path d="M 493.5 163.6 L 506.5 163.6 L 500.0 174.4 Z" fill="#dc2626"/>
+  <circle cx="482.0" cy="188.0" r="5.5" fill="#ffffff" stroke="#2563eb" stroke-width="1"/>
+  <path d="M 495.8 184.5 L 504.2 184.5 L 500.0 191.5 Z" fill="#dc2626"/>
+  <circle cx="482.0" cy="207.0" r="5.5" fill="#ffffff" stroke="#2563eb" stroke-width="1"/>
+  <path d="M 495.0 202.8 L 505.0 202.8 L 500.0 211.2 Z" fill="#dc2626"/>
+  <circle cx="482.0" cy="226.0" r="5.5" fill="#ffffff" stroke="#2563eb" stroke-width="1"/>
+  <path d="M 496.4 223.0 L 503.6 223.0 L 500.0 229.0 Z" fill="#dc2626"/>
+  <circle cx="482.0" cy="245.0" r="5.5" fill="#ffffff" stroke="#2563eb" stroke-width="1"/>
+  <path d="M 496.0 241.7 L 504.0 241.7 L 500.0 248.3 Z" fill="#dc2626"/>
+  <circle cx="482.0" cy="264.0" r="5.5" fill="#ffffff" stroke="#2563eb" stroke-width="1"/>
+  <path d="M 494.7 259.5 L 505.3 259.5 L 500.0 268.5 Z" fill="#dc2626"/>
+  <circle cx="482.0" cy="283.0" r="5.5" fill="#ffffff" stroke="#2563eb" stroke-width="1"/>
+  <path d="M 496.7 285.7 L 503.3 285.7 L 500.0 280.3 Z" fill="#059669"/>
+  <circle cx="240.0" cy="150.0" r="5.5" fill="#ffffff" stroke="#2563eb" stroke-width="1"/>
+  <path d="M 250.2 156.5 L 265.8 156.5 L 258.0 143.5 Z" fill="#059669"/>
+  <circle cx="240.0" cy="169.0" r="5.5" fill="#ffffff" stroke="#2563eb" stroke-width="1"/>
+  <path d="M 252.6 164.5 L 263.4 164.5 L 258.0 173.5 Z" fill="#dc2626"/>
+  <circle cx="240.0" cy="188.0" r="5.5" fill="#ffffff" stroke="#2563eb" stroke-width="1"/>
+  <path d="M 251.4 182.5 L 264.6 182.5 L 258.0 193.5 Z" fill="#dc2626"/>
+  <circle cx="240.0" cy="207.0" r="5.5" fill="#ffffff" stroke="#2563eb" stroke-width="1"/>
+  <path d="M 253.2 211.0 L 262.8 211.0 L 258.0 203.0 Z" fill="#059669"/>
+  <circle cx="240.0" cy="226.0" r="5.5" fill="#ffffff" stroke="#2563eb" stroke-width="1"/>
+  <path d="M 249.6 233.0 L 266.4 233.0 L 258.0 219.0 Z" fill="#059669"/>
+  <circle cx="240.0" cy="245.0" r="5.5" fill="#ffffff" stroke="#2563eb" stroke-width="1"/>
+  <path d="M 252.0 240.0 L 264.0 240.0 L 258.0 250.0 Z" fill="#dc2626"/>
+  <circle cx="240.0" cy="264.0" r="5.5" fill="#ffffff" stroke="#2563eb" stroke-width="1"/>
+  <path d="M 253.8 267.5 L 262.2 267.5 L 258.0 260.5 Z" fill="#059669"/>
+  <circle cx="240.0" cy="283.0" r="5.5" fill="#ffffff" stroke="#2563eb" stroke-width="1"/>
+  <path d="M 250.8 277.0 L 265.2 277.0 L 258.0 289.0 Z" fill="#dc2626"/>
+  <circle cx="302.0" cy="150.0" r="5.5" fill="#ffffff" stroke="#2563eb" stroke-width="1"/>
+  <path d="M 314.6 145.5 L 325.4 145.5 L 320.0 154.5 Z" fill="#dc2626"/>
+  <circle cx="302.0" cy="169.0" r="5.5" fill="#ffffff" stroke="#2563eb" stroke-width="1"/>
+  <path d="M 313.4 174.5 L 326.6 174.5 L 320.0 163.5 Z" fill="#059669"/>
+  <circle cx="302.0" cy="188.0" r="5.5" fill="#ffffff" stroke="#2563eb" stroke-width="1"/>
+  <path d="M 315.2 184.0 L 324.8 184.0 L 320.0 192.0 Z" fill="#dc2626"/>
+  <circle cx="302.0" cy="207.0" r="5.5" fill="#ffffff" stroke="#2563eb" stroke-width="1"/>
+  <path d="M 312.2 213.5 L 327.8 213.5 L 320.0 200.5 Z" fill="#059669"/>
+  <circle cx="302.0" cy="226.0" r="5.5" fill="#ffffff" stroke="#2563eb" stroke-width="1"/>
+  <path d="M 314.0 231.0 L 326.0 231.0 L 320.0 221.0 Z" fill="#059669"/>
+  <circle cx="302.0" cy="245.0" r="5.5" fill="#ffffff" stroke="#2563eb" stroke-width="1"/>
+  <path d="M 315.8 241.5 L 324.2 241.5 L 320.0 248.5 Z" fill="#dc2626"/>
+  <circle cx="302.0" cy="264.0" r="5.5" fill="#ffffff" stroke="#2563eb" stroke-width="1"/>
+  <path d="M 312.8 270.0 L 327.2 270.0 L 320.0 258.0 Z" fill="#059669"/>
+  <circle cx="302.0" cy="283.0" r="5.5" fill="#ffffff" stroke="#2563eb" stroke-width="1"/>
+  <path d="M 314.6 278.5 L 325.4 278.5 L 320.0 287.5 Z" fill="#dc2626"/>
+  <image x="67.0" y="165.0" width="56" height="56" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAHAAAABwCAAAAADji6uXAAAB2klEQVRo3u3ZL2wUQRTH8c82FbVQFJbiaqmspQhAtwZLUgwWgeIkwbS2AgMYCMHwxyEJDhwFRSWH41A9xLtLjzTc3rZJmXuZMZvcbvK9334zM+/tNENnOxbOmFeBFViBFViBFViBFViBcwFcnHazjxd4gw9oMJy4XsNNbJScMD+wmdZb3MJ7x91NXpfwCpdKTZgf2DoPD3EBq7iKJ6N7B/iJX9hDr9SE+YFTHd4R83BTOIQt7OMePo5+Wyk5YX5g0/U7zQA38EWspatiLS02YX7gYpeHd/ASX4W/RszVohPmB87s8BMe+rum2cKV0hPmB868lv7GdbEXjh0ui7p0U9Sls/QY+V9puQ7HYwdP8d3xXuMx1ktLmB/Y2SHRUxyI3v+12B+HWMOz0hLmB57I4eTo4wGei/nYE/tkMQnzAzvVpf8a4z6jweXSEuYHntrhHj6LtfSR9jo1/yudH4d97AqHDc6L/bC4hPmBJ3K4j9uOapkVvCs1YX5gZ4d3RT06EPNvQ6yhxSbMD2x1OBDeCHeHo395EffFWUbRCfMDWx3u4q2jXn5BnP32cG4eEuYHtjr8IfwtiX1vW7dz+/+eMD+w1eEavolvaNvzmDA/8NTfaYpPWIEVWD7wDwC2VBaA7atcAAAAAElFTkSuQmCC"/>
+  <rect x="67.0" y="165.0" width="56.0" height="56.0" rx="2" fill="none" stroke="#d1d5db" stroke-width="1"/>
+  <text x="95.0" y="245.0" text-anchor="middle" font-size="10" fill="#57606a">pixels cannot</text>
+  <text x="95.0" y="258.0" text-anchor="middle" font-size="10" fill="#57606a">change: the</text>
+  <text x="95.0" y="271.0" text-anchor="middle" font-size="10" fill="#57606a">wishes stop here</text>
+  <text x="635.0" y="314.0" text-anchor="middle" font-size="10" fill="#d97706" font-weight="700">2 · compare with the</text>
+  <text x="635.0" y="327.0" text-anchor="middle" font-size="10" fill="#d97706" font-weight="700">right answer</text>
+  <text x="455.0" y="314.0" text-anchor="middle" font-size="10" fill="#d97706" font-weight="700">3 · add up the wishes</text>
+  <text x="455.0" y="327.0" text-anchor="middle" font-size="10" fill="#d97706" font-weight="700">of all 10 outputs</text>
+  <text x="275.0" y="314.0" text-anchor="middle" font-size="10" fill="#d97706" font-weight="700">4 · same again with</text>
+  <text x="275.0" y="327.0" text-anchor="middle" font-size="10" fill="#d97706" font-weight="700">layer 2's wishes</text>
+  <line x1="680.0" y1="366.0" x2="70.0" y2="366.0" stroke="#d97706" stroke-width="2.2" marker-end="url(#a-d97706)"/>
+  <text x="380.0" y="386.0" text-anchor="middle" font-size="12" fill="#d97706" font-weight="700">backward pass: at every layer, adjust weights and biases a small step in the wished direction</text>
+  <text x="380.0" y="416.0" text-anchor="middle" font-size="11" fill="#57606a">Layer 2 triangles: the real wishes computed for this 3. Up (green): be brighter. Down (red): be dimmer.</text>
+  <text x="380.0" y="434.0" text-anchor="middle" font-size="11" fill="#57606a">A neuron that feeds many outputs collects many wishes, and they are added together.</text>
+  </g>
+</svg>
