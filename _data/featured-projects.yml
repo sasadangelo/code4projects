@@ -31,10 +31,10 @@
   type: project
   image: /assets/img/llm-chatbot-part1.png
   github: https://github.com/sasadangelo/langchain-tutorials
-  series_link: /build-your-own-llm-chatbot-with-python-and-langchain-part-1/
+  series_link: /how-a-chatbot-works/
   description: >
-    Four articles building a conversational AI chatbot from scratch: architecture, memory, RAG,
-    and a web UI with Streamlit.
+    An introduction to how a chatbot works, then four articles building one from scratch:
+    architecture, memory, RAG, and a web UI with Streamlit.
 
 - id: agentic-ai
   title: "Generative & Agentic AI: From Foundations to Autonomous Platforms"

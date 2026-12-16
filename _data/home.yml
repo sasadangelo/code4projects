@@ -64,11 +64,11 @@ feature-area:
       This is the <b>Build Your Own Chatbot with Python and LangChain</b> article series. In an introduction and four tutorials I will show you how to
       build a conversational AI chatbot from scratch: its architecture, conversation memory, Retrieval-Augmented Generation (RAG),
       and a web UI with Streamlit.
-      <a href="build-your-own-llm-chatbot-with-python-and-langchain-part-1/" aria-label="Check out the Build Your Own Chatbot article series">Check out the Chatbot series here</a>.
+      <a href="how-a-chatbot-works/" aria-label="Check out the Build Your Own Chatbot article series">Check out the Chatbot series here</a>.
     feature-image: assets/img/llm-chatbot-part1.png
     feature-image-width: 180
     feature-image-height: 270
-    feature-link: build-your-own-llm-chatbot-with-python-and-langchain-part-1/
+    feature-link: how-a-chatbot-works/
   - feature-title: FastURL — A TinyURL Clone in Python
     feature-text: >
       <b>FastURL</b> is a production-ready URL shortener built with FastAPI, SQLAlchemy, async workers, and a layered architecture.
