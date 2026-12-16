@@ -1588,6 +1588,36 @@
     linkedin: false
     instagram: false
     facebook: false
+- id: inside-the-decoder-attention
+  title: "Inside the Decoder: How Attention Works"
+  status: published
+  slug: how-attention-works
+  category: Artificial Intelligence
+  series: generative-and-agentic-ai
+  scheduled: 2026-12-16
+  notes: >
+    Optional deep dive right after "Don't Fear Intelligent Machines, Work with Them" (Part 6), same
+    approach as the backpropagation article: no formulas, images, real data. Focus on two questions
+    only: what problem attention solves, and how it solves it. One sentence carries the whole article:
+    "The dog didn't cross the street because it was too tired / too wide" (who is "it"?). Outline:
+    (1) the problem: the embedding gives "it" the same vector in both sentences, but the meaning changes;
+    (2) how a word looks at the others: library analogy (question, label, content = query, key, value,
+    named once), softmax (already known from Part 6) turns scores into percentages, the word receives a
+    mix; a word only looks back; (3) real attention maps of "it" from a small open model run locally
+    (verify first that a head links "it" to dog/street clearly), many heads in one paragraph, maybe an
+    animation; (4) inside the decoder: attention + feed-forward repeated 32 times, the last vector
+    becomes the next token (closes the loop with Part 6). Why attention changed everything and why
+    context has a limit (cost grows with the square of the length): two or three sentences in the
+    Conclusion. Left out: normalization, positional encoding, head sizes, matrices. About 2,000-2,500
+    words. On publish: link it from Step 4 "The Decoder" of dont-fear-intelligent-machines-work-with-them
+    and renumber the sidebar.
+  distributed:
+    medium: false
+    substack: false
+    twitter: false
+    linkedin: false
+    instagram: false
+    facebook: false
 - id: introduction-to-chatbots
   title: "An Introduction to Chatbots"
   status: idea

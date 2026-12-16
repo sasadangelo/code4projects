@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 520" width="760" height="520">
+  <defs>
+    <marker id="a-57606a" markerWidth="8" markerHeight="8" refX="7" refY="3.5" orient="auto"><path d="M0,0 L0,7 L8,3.5 Z" fill="#57606a"/></marker>
+    <marker id="a-2563eb" markerWidth="8" markerHeight="8" refX="7" refY="3.5" orient="auto"><path d="M0,0 L0,7 L8,3.5 Z" fill="#2563eb"/></marker>
+    <marker id="a-6d28d9" markerWidth="8" markerHeight="8" refX="7" refY="3.5" orient="auto"><path d="M0,0 L0,7 L8,3.5 Z" fill="#6d28d9"/></marker>
+    <marker id="a-059669" markerWidth="8" markerHeight="8" refX="7" refY="3.5" orient="auto"><path d="M0,0 L0,7 L8,3.5 Z" fill="#059669"/></marker>
+    <marker id="a-d97706" markerWidth="8" markerHeight="8" refX="7" refY="3.5" orient="auto"><path d="M0,0 L0,7 L8,3.5 Z" fill="#d97706"/></marker>
+    <marker id="a-dc2626" markerWidth="8" markerHeight="8" refX="7" refY="3.5" orient="auto"><path d="M0,0 L0,7 L8,3.5 Z" fill="#dc2626"/></marker>
+    <marker id="a-fbbf24" markerWidth="8" markerHeight="8" refX="7" refY="3.5" orient="auto"><path d="M0,0 L0,7 L8,3.5 Z" fill="#fbbf24"/></marker>
+    <marker id="a-58a6ff" markerWidth="8" markerHeight="8" refX="7" refY="3.5" orient="auto"><path d="M0,0 L0,7 L8,3.5 Z" fill="#58a6ff"/></marker>
+    <marker id="a-8b949e" markerWidth="8" markerHeight="8" refX="7" refY="3.5" orient="auto"><path d="M0,0 L0,7 L8,3.5 Z" fill="#8b949e"/></marker>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#0d1117"/><stop offset="100%" stop-color="#1a2332"/></linearGradient>
+    <pattern id="hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="6" height="6" fill="#f3f4f6"/><line x1="0" y1="0" x2="0" y2="6" stroke="#d1d5db" stroke-width="2"/></pattern>
+  </defs>
+  <rect width="760" height="520" fill="#ffffff"/>
+  <g font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif">
+  <text x="380.0" y="30.0" text-anchor="middle" font-size="16" fill="#1f2328" font-weight="700">How “tired” looks at the words before it</text>
+  <text x="380.0" y="50.0" text-anchor="middle" font-size="12" fill="#57606a">An analogy with real percentages from Qwen2.5-1.5B (layer 10, head 4)</text>
+  <rect x="24.0" y="80.0" width="170.0" height="150.0" rx="10" fill="#fff7ed" stroke="#d97706" stroke-width="1.6"/>
+  <text x="109.0" y="104.0" text-anchor="middle" font-size="16" fill="#1f2328" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-weight="700">tired</text>
+  <text x="109.0" y="128.0" text-anchor="middle" font-size="11" fill="#d97706" font-weight="700">1 · its question</text>
+  <text x="109.0" y="150.0" text-anchor="middle" font-size="12" fill="#1f2328" font-style="italic">“Who in this sentence</text>
+  <text x="109.0" y="167.0" text-anchor="middle" font-size="12" fill="#1f2328" font-style="italic">can be tired?”</text>
+  <text x="109.0" y="196.0" text-anchor="middle" font-size="10" fill="#57606a">(query)</text>
+  <text x="330.0" y="76.0" text-anchor="middle" font-size="11" fill="#d97706" font-weight="700">2 · every word's label (key)</text>
+  <text x="560.0" y="76.0" text-anchor="middle" font-size="11" fill="#d97706" font-weight="700">3 · how well it matches</text>
+  <rect x="232.0" y="84.0" width="76.0" height="21.0" rx="4" fill="#ffffff" stroke="#d97706" stroke-width="1.4"/>
+  <text x="270.0" y="98.5" text-anchor="middle" font-size="11" fill="#1f2328" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-weight="700">The</text>
+  <text x="318.0" y="98.5" text-anchor="start" font-size="10.5" fill="#1f2328" font-style="italic">start of the sentence</text>
+  <rect x="480.0" y="88.0" width="160.0" height="13.0" rx="2" fill="#f7f8fa" stroke="none" stroke-width="1.2"/>
+  <rect x="480.0" y="88.0" width="20.8" height="13.0" rx="2" fill="#d97706" stroke="none" stroke-width="1.2"/>
+  <text x="648.0" y="98.5" text-anchor="start" font-size="11" fill="#1f2328" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-weight="700">13%</text>
+  <line x1="196.0" y1="155.0" x2="228.0" y2="95.5" stroke="#f3d9b1" stroke-width="0.8"/>
+  <rect x="232.0" y="111.0" width="76.0" height="21.0" rx="4" fill="#ffffff" stroke="#d97706" stroke-width="1.4"/>
+  <text x="270.0" y="125.5" text-anchor="middle" font-size="11" fill="#1f2328" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-weight="700">dog</text>
+  <text x="318.0" y="125.5" text-anchor="start" font-size="10.5" fill="#1f2328" font-style="italic">an animal, the subject</text>
+  <rect x="480.0" y="115.0" width="160.0" height="13.0" rx="2" fill="#f7f8fa" stroke="none" stroke-width="1.2"/>
+  <rect x="480.0" y="115.0" width="110.9" height="13.0" rx="2" fill="#d97706" stroke="none" stroke-width="1.2"/>
+  <text x="648.0" y="125.5" text-anchor="start" font-size="11" fill="#1f2328" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-weight="700">69%</text>
+  <line x1="196.0" y1="155.0" x2="228.0" y2="122.5" stroke="#f3d9b1" stroke-width="0.8"/>
+  <rect x="232.0" y="138.0" width="76.0" height="21.0" rx="4" fill="#ffffff" stroke="#d1d5db" stroke-width="1"/>
+  <text x="270.0" y="152.5" text-anchor="middle" font-size="11" fill="#1f2328" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace">didn</text>
+  <text x="318.0" y="152.5" text-anchor="start" font-size="10.5" fill="#57606a" font-style="italic">a verb, negative</text>
+  <rect x="480.0" y="142.0" width="160.0" height="13.0" rx="2" fill="#f7f8fa" stroke="none" stroke-width="1.2"/>
+  <rect x="480.0" y="142.0" width="1.7" height="13.0" rx="2" fill="#c4b5a0" stroke="none" stroke-width="1.2"/>
+  <text x="648.0" y="152.5" text-anchor="start" font-size="11" fill="#57606a" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace">1%</text>
+  <line x1="196.0" y1="155.0" x2="228.0" y2="149.5" stroke="#f3d9b1" stroke-width="0.8"/>
+  <rect x="232.0" y="165.0" width="76.0" height="21.0" rx="4" fill="#ffffff" stroke="#d1d5db" stroke-width="1"/>
+  <text x="270.0" y="179.5" text-anchor="middle" font-size="11" fill="#1f2328" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace">&#39;t</text>
+  <text x="318.0" y="179.5" text-anchor="start" font-size="10.5" fill="#57606a" font-style="italic">part of didn't</text>
+  <rect x="480.0" y="169.0" width="160.0" height="13.0" rx="2" fill="#f7f8fa" stroke="none" stroke-width="1.2"/>
+  <rect x="480.0" y="169.0" width="2.1" height="13.0" rx="2" fill="#c4b5a0" stroke="none" stroke-width="1.2"/>
+  <text x="648.0" y="179.5" text-anchor="start" font-size="11" fill="#57606a" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace">1%</text>
+  <line x1="196.0" y1="155.0" x2="228.0" y2="176.5" stroke="#f3d9b1" stroke-width="0.8"/>
+  <rect x="232.0" y="192.0" width="76.0" height="21.0" rx="4" fill="#ffffff" stroke="#d1d5db" stroke-width="1"/>
+  <text x="270.0" y="206.5" text-anchor="middle" font-size="11" fill="#1f2328" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace">cross</text>
+  <text x="318.0" y="206.5" text-anchor="start" font-size="10.5" fill="#57606a" font-style="italic">a movement</text>
+  <rect x="480.0" y="196.0" width="160.0" height="13.0" rx="2" fill="#f7f8fa" stroke="none" stroke-width="1.2"/>
+  <rect x="480.0" y="196.0" width="2.0" height="13.0" rx="2" fill="#c4b5a0" stroke="none" stroke-width="1.2"/>
+  <text x="648.0" y="206.5" text-anchor="start" font-size="11" fill="#57606a" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace">1%</text>
+  <line x1="196.0" y1="155.0" x2="228.0" y2="203.5" stroke="#f3d9b1" stroke-width="0.8"/>
+  <rect x="232.0" y="219.0" width="76.0" height="21.0" rx="4" fill="#ffffff" stroke="#d1d5db" stroke-width="1"/>
+  <text x="270.0" y="233.5" text-anchor="middle" font-size="11" fill="#1f2328" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace">the</text>
+  <text x="318.0" y="233.5" text-anchor="start" font-size="10.5" fill="#57606a" font-style="italic">an article</text>
+  <rect x="480.0" y="223.0" width="160.0" height="13.0" rx="2" fill="#f7f8fa" stroke="none" stroke-width="1.2"/>
+  <rect x="480.0" y="223.0" width="0.5" height="13.0" rx="2" fill="#c4b5a0" stroke="none" stroke-width="1.2"/>
+  <text x="648.0" y="233.5" text-anchor="start" font-size="11" fill="#57606a" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace">&lt;1%</text>
+  <line x1="196.0" y1="155.0" x2="228.0" y2="230.5" stroke="#f3d9b1" stroke-width="0.8"/>
+  <rect x="232.0" y="246.0" width="76.0" height="21.0" rx="4" fill="#ffffff" stroke="#d1d5db" stroke-width="1"/>
+  <text x="270.0" y="260.5" text-anchor="middle" font-size="11" fill="#1f2328" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace">street</text>
+  <text x="318.0" y="260.5" text-anchor="start" font-size="10.5" fill="#57606a" font-style="italic">a place</text>
+  <rect x="480.0" y="250.0" width="160.0" height="13.0" rx="2" fill="#f7f8fa" stroke="none" stroke-width="1.2"/>
+  <rect x="480.0" y="250.0" width="6.7" height="13.0" rx="2" fill="#c4b5a0" stroke="none" stroke-width="1.2"/>
+  <text x="648.0" y="260.5" text-anchor="start" font-size="11" fill="#57606a" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace">4%</text>
+  <line x1="196.0" y1="155.0" x2="228.0" y2="257.5" stroke="#f3d9b1" stroke-width="0.8"/>
+  <rect x="232.0" y="273.0" width="76.0" height="21.0" rx="4" fill="#ffffff" stroke="#d1d5db" stroke-width="1"/>
+  <text x="270.0" y="287.5" text-anchor="middle" font-size="11" fill="#1f2328" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace">because</text>
+  <text x="318.0" y="287.5" text-anchor="start" font-size="10.5" fill="#57606a" font-style="italic">a reason is coming</text>
+  <rect x="480.0" y="277.0" width="160.0" height="13.0" rx="2" fill="#f7f8fa" stroke="none" stroke-width="1.2"/>
+  <rect x="480.0" y="277.0" width="0.4" height="13.0" rx="2" fill="#c4b5a0" stroke="none" stroke-width="1.2"/>
+  <text x="648.0" y="287.5" text-anchor="start" font-size="11" fill="#57606a" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace">&lt;1%</text>
+  <line x1="196.0" y1="155.0" x2="228.0" y2="284.5" stroke="#f3d9b1" stroke-width="0.8"/>
+  <rect x="232.0" y="300.0" width="76.0" height="21.0" rx="4" fill="#ffffff" stroke="#d1d5db" stroke-width="1"/>
+  <text x="270.0" y="314.5" text-anchor="middle" font-size="11" fill="#1f2328" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace">it</text>
+  <text x="318.0" y="314.5" text-anchor="start" font-size="10.5" fill="#57606a" font-style="italic">points to something</text>
+  <rect x="480.0" y="304.0" width="160.0" height="13.0" rx="2" fill="#f7f8fa" stroke="none" stroke-width="1.2"/>
+  <rect x="480.0" y="304.0" width="7.2" height="13.0" rx="2" fill="#c4b5a0" stroke="none" stroke-width="1.2"/>
+  <text x="648.0" y="314.5" text-anchor="start" font-size="11" fill="#57606a" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace">4%</text>
+  <line x1="196.0" y1="155.0" x2="228.0" y2="311.5" stroke="#f3d9b1" stroke-width="0.8"/>
+  <rect x="232.0" y="327.0" width="76.0" height="21.0" rx="4" fill="#ffffff" stroke="#d1d5db" stroke-width="1"/>
+  <text x="270.0" y="341.5" text-anchor="middle" font-size="11" fill="#1f2328" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace">was</text>
+  <text x="318.0" y="341.5" text-anchor="start" font-size="10.5" fill="#57606a" font-style="italic">a state</text>
+  <rect x="480.0" y="331.0" width="160.0" height="13.0" rx="2" fill="#f7f8fa" stroke="none" stroke-width="1.2"/>
+  <rect x="480.0" y="331.0" width="1.5" height="13.0" rx="2" fill="#c4b5a0" stroke="none" stroke-width="1.2"/>
+  <text x="648.0" y="341.5" text-anchor="start" font-size="11" fill="#57606a" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace">1%</text>
+  <line x1="196.0" y1="155.0" x2="228.0" y2="338.5" stroke="#f3d9b1" stroke-width="0.8"/>
+  <rect x="232.0" y="354.0" width="76.0" height="21.0" rx="4" fill="#ffffff" stroke="#d1d5db" stroke-width="1"/>
+  <text x="270.0" y="368.5" text-anchor="middle" font-size="11" fill="#1f2328" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace">too</text>
+  <text x="318.0" y="368.5" text-anchor="start" font-size="10.5" fill="#57606a" font-style="italic">an excess</text>
+  <rect x="480.0" y="358.0" width="160.0" height="13.0" rx="2" fill="#f7f8fa" stroke="none" stroke-width="1.2"/>
+  <rect x="480.0" y="358.0" width="0.2" height="13.0" rx="2" fill="#c4b5a0" stroke="none" stroke-width="1.2"/>
+  <text x="648.0" y="368.5" text-anchor="start" font-size="11" fill="#57606a" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace">&lt;1%</text>
+  <line x1="196.0" y1="155.0" x2="228.0" y2="365.5" stroke="#f3d9b1" stroke-width="0.8"/>
+  <rect x="232.0" y="381.0" width="76.0" height="21.0" rx="4" fill="#ffffff" stroke="#d1d5db" stroke-width="1"/>
+  <text x="270.0" y="395.5" text-anchor="middle" font-size="11" fill="#1f2328" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace">tired</text>
+  <text x="318.0" y="395.5" text-anchor="start" font-size="10.5" fill="#57606a" font-style="italic">itself</text>
+  <rect x="480.0" y="385.0" width="160.0" height="13.0" rx="2" fill="#f7f8fa" stroke="none" stroke-width="1.2"/>
+  <rect x="480.0" y="385.0" width="6.2" height="13.0" rx="2" fill="#c4b5a0" stroke="none" stroke-width="1.2"/>
+  <text x="648.0" y="395.5" text-anchor="start" font-size="11" fill="#57606a" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace">4%</text>
+  <line x1="196.0" y1="155.0" x2="228.0" y2="392.5" stroke="#f3d9b1" stroke-width="0.8"/>
+  <rect x="24.0" y="420.0" width="712.0" height="74.0" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="1.4"/>
+  <text x="40.0" y="442.0" text-anchor="start" font-size="12" fill="#059669" font-weight="700">4 · the result (value)</text>
+  <text x="40.0" y="462.0" text-anchor="start" font-size="12" fill="#1f2328">“tired” takes 69% of what “dog” has to say, 13% from “The”, and a little from the rest.</text>
+  <text x="40.0" y="480.0" text-anchor="start" font-size="12" fill="#1f2328">Its numbers now carry the information “the one who is tired is the dog”.</text>
+  <text x="380.0" y="511.0" text-anchor="middle" font-size="10.5" fill="#57606a">The questions and labels are an analogy: the model uses numbers, not words. The percentages are real.</text>
+  </g>
+</svg>
