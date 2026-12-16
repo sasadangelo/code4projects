@@ -59,12 +59,12 @@ feature-area:
     feature-image-width: 300
     feature-image-height: 169
     feature-link: getting-started-with-html/
-  - feature-title: Build Your Own LLM Chatbot with Python & LangChain
+  - feature-title: Build Your Own Chatbot with Python and LangChain
     feature-text: >
-      This is the <b>Build Your Own LLM Chatbot with Python &amp; LangChain</b> article series. In four articles I will show you how to
+      This is the <b>Build Your Own Chatbot with Python and LangChain</b> article series. In an introduction and four tutorials I will show you how to
       build a conversational AI chatbot from scratch: its architecture, conversation memory, Retrieval-Augmented Generation (RAG),
       and a web UI with Streamlit.
-      <a href="build-your-own-llm-chatbot-with-python-and-langchain-part-1/" aria-label="Check out the Build Your Own LLM Chatbot article series">Check out the LLM Chatbot series here</a>.
+      <a href="build-your-own-llm-chatbot-with-python-and-langchain-part-1/" aria-label="Check out the Build Your Own Chatbot article series">Check out the Chatbot series here</a>.
     feature-image: assets/img/llm-chatbot-part1.png
     feature-image-width: 180
     feature-image-height: 270

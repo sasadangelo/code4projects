@@ -14,7 +14,7 @@ categories:
 
 ![Inside the Decoder: How Attention Works]({{ site.baseurl }}/assets/img/how-attention-works-hero.svg){:width="760" height="400" .responsive_img}
 
-> **This article is optional.** It opens the black box of the [previous article]({{ site.baseurl }}/dont-fear-intelligent-machines-work-with-them/) and explains how attention works. If you prefer to move on to practice, skip to the next part, [Build Your Own LLM Chatbot]({{ site.baseurl }}/build-your-own-llm-chatbot-with-python-and-langchain-part-1/). You will not miss anything you need later.
+> **This article is optional.** It opens the black box of the [previous article]({{ site.baseurl }}/dont-fear-intelligent-machines-work-with-them/) and explains how attention works. If you prefer to move on to practice, skip to the next part, [Build Your Own Chatbot with Python and LangChain: Introduction]({{ site.baseurl }}/how-a-chatbot-works/). You will not miss anything you need later.
 
 ## Introduction
 
@@ -122,7 +122,7 @@ In this article we covered:
 - real attention maps from Qwen2.5-1.5B, and the many heads that look for different things;
 - what is inside each layer of the decoder: attention, then a feed-forward network.
 
-The [next part]({{ site.baseurl }}/build-your-own-llm-chatbot-with-python-and-langchain-part-1/) leaves theory behind: you will build your own chatbot in Python with LangChain.
+The [next part]({{ site.baseurl }}/how-a-chatbot-works/) leaves the inside of the model and looks at the application around it: how a chatbot works, before you build one in Python with LangChain.
 
 ---
 

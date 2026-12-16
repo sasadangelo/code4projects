@@ -27,7 +27,7 @@
     Docker Compose, security, and image best practices. Free ebook available.
 
 - id: llm-chatbot-langchain
-  title: "Build Your Own LLM Chatbot with Python & LangChain"
+  title: "Build Your Own Chatbot with Python and LangChain"
   type: project
   image: /assets/img/llm-chatbot-part1.png
   github: https://github.com/sasadangelo/langchain-tutorials

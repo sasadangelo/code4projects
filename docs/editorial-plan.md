@@ -38,7 +38,7 @@ Docker 2025 is the reference implementation. All new series follow this model.
 |---|---|---|---|
 | `getting-started-with-docker-2025` | Getting Started with Docker 2025 | ✅ Complete | 8 published |
 | `python-cli` | Python CLI (standalone mini-series) | ✅ Complete | 3 published |
-| `llm-chatbot-langchain` | Build Your Own LLM Chatbot with LangChain | ✅ Complete | 4 published |
+| `llm-chatbot-langchain` | Build Your Own Chatbot with Python and LangChain | ✅ Complete | introduction + 4 published |
 | `agentic-ai-protocols` | Agentic AI: Protocols and Patterns | 🔵 In progress | 2 published, 3 planned |
 | `modern-python-application` | Modern Python Application Development | 🔵 In progress | 18 published, 6 planned, 1 idea |
 | `software-architecture-patterns` | Software Architecture Patterns (sub-series of Modern Python Application) | 🔵 In progress | 1 published, 7 planned |
@@ -73,7 +73,7 @@ Docker 2025 is the reference implementation. All new series follow this model.
 ### ✅ COMPLETE — LangChain Chatbot
 `post_series_id: llm-chatbot-langchain`
 4 articles published (Feb 2026). Series complete.
-Ebook title: **"Build Your Own LLM Chatbot with Python & LangChain"**
+Ebook title: **"Build Your Own Chatbot with Python and LangChain"**
 **No further articles needed** unless a Part 5 (Deployment or Agents & Tools) is explicitly approved.
 
 ---
@@ -393,7 +393,7 @@ The pace is **1 productive action per week** — not always 1 article per week. 
 |---|---|---|
 | `getting-started-with-docker-2025` | Getting Started with Docker 2025 | ✅ Complete — DevOps sub-series |
 | `python-cli` | Python CLI | ✅ Complete |
-| `llm-chatbot-langchain` | Build Your Own LLM Chatbot with LangChain | ✅ Complete |
+| `llm-chatbot-langchain` | Build Your Own Chatbot with Python and LangChain | ✅ Complete |
 | `agentic-ai-protocols` | Agentic AI: Protocols and Patterns | 🔵 In progress (2 of 5) |
 | `modern-python-application` | Modern Python Application Development | 🔵 In progress (10 of 11) |
 | `software-architecture-patterns` | Software Architecture Patterns | 🔵 In progress (1 of 8) |

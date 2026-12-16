@@ -1,7 +1,7 @@
 ---
 layout: post
 author: sasadangelo
-title: "Build Your Own LLM Chatbot with Python & LangChain (Part 4)"
+title: "Build Your Own Chatbot with Python and LangChain: Web UI with Streamlit"
 slug: build-your-own-llm-chatbot-with-python-and-langchain-part-4
 post_series_id:
   - llm-chatbot-langchain
@@ -14,7 +14,7 @@ tags:
   - python
 ---
 
-![Build Your Own LLM Chatbot with Python & LangChain (Part 4)]({{ site.baseurl }}/assets/img/llm-chatbot-part4.png)
+![Build Your Own Chatbot with Python and LangChain: Web UI with Streamlit]({{ site.baseurl }}/assets/img/llm-chatbot-part4.png)
 
 ## Introduction
 

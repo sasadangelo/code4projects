@@ -1,7 +1,7 @@
 ---
 layout: post
 author: sasadangelo
-title: "Build Your Own LLM Chatbot with Python & LangChain (Part 1)"
+title: "Build Your Own Chatbot with Python and LangChain: Architecture and Core Setup"
 slug: build-your-own-llm-chatbot-with-python-and-langchain-part-1
 post_series_id:
   - llm-chatbot-langchain
@@ -14,7 +14,7 @@ tags:
   - python
 ---
 
-![Build Your Own LLM Chatbot with Python & LangChain (Part 1)]({{ site.baseurl }}/assets/img/llm-chatbot-part1.png)
+![Build Your Own Chatbot with Python and LangChain: Architecture and Core Setup]({{ site.baseurl }}/assets/img/llm-chatbot-part1.png)
 
 ## Introduction
 
@@ -23,7 +23,7 @@ Just call an API, send a prompt, and get a response.
 
 That illusion lasts exactly until you try to turn it into something real — structured, extensible, configurable, and production-ready.
 
-This article walks you through the process step by step, using Python and LangChain. Instead of jumping directly to advanced patterns, we will progressively build a chatbot from the ground up — understanding each layer as we go.
+This article walks you through the process step by step, using Python and LangChain. Instead of jumping directly to advanced patterns, we will progressively build a chatbot from the ground up — understanding each layer as we go. If you want the concepts before the code, start from [the introduction to this series]({{ site.baseurl }}/how-a-chatbot-works/).
 
 You should read this article if:
 

@@ -848,7 +848,7 @@
     instagram: false
     facebook: false
 - id: build-your-own-llm-chatbot-with-python-and-langchain-part-1
-  title: Build Your Own LLM Chatbot with Python & LangChain (Part 1)
+  title: "Build Your Own Chatbot with Python and LangChain: Architecture and Core Setup"
   status: published
   category: Artificial Intelligence
   series: llm-chatbot-langchain
@@ -862,7 +862,7 @@
     instagram: false
     facebook: false
 - id: build-your-own-llm-chatbot-with-python-and-langchain-part-2
-  title: Build Your Own LLM Chatbot with Python & LangChain (Part 2)
+  title: "Build Your Own Chatbot with Python and LangChain: Memory, Parameters, and Logging"
   status: published
   category: Artificial Intelligence
   series: llm-chatbot-langchain
@@ -876,7 +876,7 @@
     instagram: false
     facebook: false
 - id: build-your-own-llm-chatbot-with-python-and-langchain-part-3
-  title: Build Your Own LLM Chatbot with Python & LangChain (Part 3)
+  title: "Build Your Own Chatbot with Python and LangChain: Retrieval-Augmented Generation (RAG)"
   status: published
   category: Artificial Intelligence
   series: llm-chatbot-langchain
@@ -890,7 +890,7 @@
     instagram: false
     facebook: false
 - id: build-your-own-llm-chatbot-with-python-and-langchain-part-4
-  title: Build Your Own LLM Chatbot with Python & LangChain (Part 4)
+  title: "Build Your Own Chatbot with Python and LangChain: Web UI with Streamlit"
   status: published
   category: Artificial Intelligence
   series: llm-chatbot-langchain
@@ -1619,10 +1619,12 @@
     instagram: false
     facebook: false
 - id: introduction-to-chatbots
-  title: "An Introduction to Chatbots"
-  status: idea
+  title: "Build Your Own Chatbot with Python and LangChain: Introduction"
+  status: published
+  slug: how-a-chatbot-works
   category: Artificial Intelligence
-  series: generative-and-agentic-ai
+  series: llm-chatbot-langchain
+  scheduled: 2026-12-16
   notes: >
     Introductory article on chatbots, right after "Don't Fear Intelligent Machines, Work with Them"
     (slug dont-fear-intelligent-machines-work-with-them) and before the hands-on LangChain chatbot

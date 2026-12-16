@@ -234,15 +234,17 @@
   - name: "Part 3: Building a Python CLI with Typer: The Modern Approach to the Command Pattern"
     link: /building-a-python-cli-with-typer-the-modern-approach-to-the-command-pattern/
 - post_series_id: llm-chatbot-langchain
-  post_series_title: "Build Your Own LLM Chatbot with Python & LangChain"
+  post_series_title: "Build Your Own Chatbot with Python and LangChain"
   post_series:
-  - name: "Part 1: Architecture and Core Setup"
+  - name: "Build Your Own Chatbot with Python and LangChain: Introduction"
+    link: /how-a-chatbot-works/
+  - name: "Build Your Own Chatbot with Python and LangChain: Architecture and Core Setup"
     link: /build-your-own-llm-chatbot-with-python-and-langchain-part-1/
-  - name: "Part 2: Memory, Parameters, and Logging"
+  - name: "Build Your Own Chatbot with Python and LangChain: Memory, Parameters, and Logging"
     link: /build-your-own-llm-chatbot-with-python-and-langchain-part-2/
-  - name: "Part 3: Retrieval-Augmented Generation (RAG)"
+  - name: "Build Your Own Chatbot with Python and LangChain: Retrieval-Augmented Generation (RAG)"
     link: /build-your-own-llm-chatbot-with-python-and-langchain-part-3/
-  - name: "Part 4: Web UI with Streamlit"
+  - name: "Build Your Own Chatbot with Python and LangChain: Web UI with Streamlit"
     link: /build-your-own-llm-chatbot-with-python-and-langchain-part-4/
 - post_series_id: generative-and-agentic-ai
   post_series_title: "Generative & Agentic AI: From Foundations to Autonomous Platforms"
@@ -261,17 +263,19 @@
     link: /dont-fear-intelligent-machines-work-with-them/
   - name: "Part 7: Inside the Decoder: How Attention Works"
     link: /how-attention-works/
-  - name: "Part 8: Build Your Own LLM Chatbot (1) Architecture and Core Setup"
+  - name: "Part 8: Build Your Own Chatbot with Python and LangChain: Introduction"
+    link: /how-a-chatbot-works/
+  - name: "Part 9: Build Your Own Chatbot with Python and LangChain: Architecture and Core Setup"
     link: /build-your-own-llm-chatbot-with-python-and-langchain-part-1/
-  - name: "Part 9: Build Your Own LLM Chatbot (2) Memory, Parameters, and Logging"
+  - name: "Part 10: Build Your Own Chatbot with Python and LangChain: Memory, Parameters, and Logging"
     link: /build-your-own-llm-chatbot-with-python-and-langchain-part-2/
-  - name: "Part 10: Build Your Own LLM Chatbot (3) Retrieval-Augmented Generation (RAG)"
+  - name: "Part 11: Build Your Own Chatbot with Python and LangChain: Retrieval-Augmented Generation (RAG)"
     link: /build-your-own-llm-chatbot-with-python-and-langchain-part-3/
-  - name: "Part 11: Build Your Own LLM Chatbot (4) Web UI with Streamlit"
+  - name: "Part 12: Build Your Own Chatbot with Python and LangChain: Web UI with Streamlit"
     link: /build-your-own-llm-chatbot-with-python-and-langchain-part-4/
-  - name: "Part 12: Understanding MCP — The Protocol for Agent-Tool Communication"
+  - name: "Part 13: Understanding MCP — The Protocol for Agent-Tool Communication"
     link: /understanding-mcp-the-protocol-for-agent-tool-communication/
-  - name: "Part 13: Understanding A2A — The Protocol for Agent Collaboration"
+  - name: "Part 14: Understanding A2A — The Protocol for Agent Collaboration"
     link: /understanding-a2a-the-protocol-for-agent-collaboration/
 
 - post_series_id: getting-started-with-git

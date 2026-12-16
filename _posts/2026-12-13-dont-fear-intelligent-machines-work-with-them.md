@@ -292,7 +292,7 @@ As Garry Kasparov beautifully puts it in his [TED Talk](https://www.ted.com/talk
 
 > "Don't fear intelligent machines — work with them."
 
-The next article is an introduction to chatbots: the first step from how a model works to how an application is built around it.
+The next article is an [introduction to chatbots]({{ site.baseurl }}/how-a-chatbot-works/): the first step from how a model works to how an application is built around it. If you want to see first how the words of a prompt look at each other inside the decoder, the optional [Inside the Decoder: How Attention Works]({{ site.baseurl }}/how-attention-works/) comes before it.
 
 ---
 

@@ -1,7 +1,7 @@
 ---
 layout: post
 author: sasadangelo
-title: "Build Your Own LLM Chatbot with Python & LangChain (Part 2)"
+title: "Build Your Own Chatbot with Python and LangChain: Memory, Parameters, and Logging"
 slug: build-your-own-llm-chatbot-with-python-and-langchain-part-2
 post_series_id:
   - llm-chatbot-langchain
@@ -14,7 +14,7 @@ tags:
   - python
 ---
 
-![Build Your Own LLM Chatbot with Python & LangChain (Part 2)]({{ site.baseurl }}/assets/img/llm-chatbot-part2.png)
+![Build Your Own Chatbot with Python and LangChain: Memory, Parameters, and Logging]({{ site.baseurl }}/assets/img/llm-chatbot-part2.png)
 
 ## Introduction
 

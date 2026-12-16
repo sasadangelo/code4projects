@@ -164,7 +164,7 @@ This article is the first of a four-part introduction to AI, with one optional d
 - **[What a Large Language Model Is: Foundation Models in Plain English]({{ site.baseurl }}/what-a-large-language-model-is/)** — what is inside a model like the one behind ChatGPT, what "7 billion parameters" means, and why a chatbot seems to remember your conversation.
 - **[Choosing and Using an AI Model: Tasks, Characteristics, and Risks]({{ site.baseurl }}/choosing-and-using-an-ai-model/)** — which model to use for which task, why an AI application is mostly ordinary software, and what can go wrong.
 
-After the introduction, the series moves to practice. If you are a developer, you can already follow [Build Your Own LLM Chatbot with Python and LangChain]({{ site.baseurl }}/build-your-own-llm-chatbot-with-python-and-langchain-part-1/), and then the articles on the protocols that let AI agents use tools and collaborate, [MCP]({{ site.baseurl }}/understanding-mcp-the-protocol-for-agent-tool-communication/) and [A2A]({{ site.baseurl }}/understanding-a2a-the-protocol-for-agent-collaboration/).
+After the introduction, the series moves to practice. If you are a developer, you can already follow [Build Your Own Chatbot with Python and LangChain]({{ site.baseurl }}/build-your-own-llm-chatbot-with-python-and-langchain-part-1/), and then the articles on the protocols that let AI agents use tools and collaborate, [MCP]({{ site.baseurl }}/understanding-mcp-the-protocol-for-agent-tool-communication/) and [A2A]({{ site.baseurl }}/understanding-a2a-the-protocol-for-agent-collaboration/).
 
 ## Conclusion
 
