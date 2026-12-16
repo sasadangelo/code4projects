@@ -39,11 +39,11 @@
 - id: agentic-ai
   title: "Generative & Agentic AI: From Foundations to Autonomous Platforms"
   type: tutorial
-  image: /assets/img/a2a-protocol-agent-collaboration.png
-  series_link: /understanding-a2a-the-protocol-for-agent-collaboration/
+  image: /assets/img/what-ai-really-is-hero.svg
+  series_link: /what-ai-really-is/
   description: >
-    Understand MCP and A2A — the two protocols powering the next generation of AI agents.
-    Real architecture diagrams, first-principles explanations.
+    From what AI really is to building your own chatbot: how machines learn, what a language
+    model is and what happens inside it, then chatbots, MCP, and A2A. No math, real data.
 
 - id: getting-started-with-html
   title: "Getting Started with HTML & CSS"

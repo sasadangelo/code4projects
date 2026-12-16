@@ -18,6 +18,17 @@ icon-area:
     icon-subtitle: Check out my favorite Resources
     icon-link: resources-for-developers/
 feature-area:
+  - feature-title: "Generative & Agentic AI: From Foundations to Autonomous Platforms"
+    feature-text: >
+      This is the <b>Generative &amp; Agentic AI</b> article series. It starts from the basics, with no math: what AI really is,
+      how machines and neural networks learn, what a large language model is, and what happens inside one, step by step, with
+      real data from real models. Then it moves to practice: you build your own chatbot with Python and LangChain, and you see
+      how agents use tools and work together through MCP and A2A.
+      <a href="what-ai-really-is/" aria-label="Check out the Generative and Agentic AI article series">Check out the Generative &amp; Agentic AI series here</a>.
+    feature-image: assets/img/what-ai-really-is-hero.svg
+    feature-image-width: 300
+    feature-image-height: 158
+    feature-link: what-ai-really-is/
   - feature-title: How to Write Modern Python Applications
     feature-text: >
       This is the <b>How to Write Modern Python Applications</b> article series. Here I will show you, step by step, how to build
