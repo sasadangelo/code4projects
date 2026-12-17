@@ -143,7 +143,16 @@ module MediumEdition
       %(<img#{attrs}src="#{replacement ? url + replacement : src}")
     end
     html = html.gsub(/(href|src)="\/(?!\/)/) { %(#{Regexp.last_match(1)}="#{url}/) }
-    html
+    # Medium imports images most reliably as <figure><img><figcaption>, the
+    # markup it uses itself: keep only src and alt, and turn the <em> line that
+    # follows an image into its caption.
+    html.gsub(%r{<p>(<img[^>]*>)\s*(?:<em>(.*?)</em>)?</p>}m) do
+      img, caption = Regexp.last_match(1), Regexp.last_match(2)
+      src = img[/src="([^"]*)"/, 1]
+      alt = img[/alt="([^"]*)"/, 1].to_s
+      figcaption = caption ? "<figcaption>#{caption}</figcaption>" : ""
+      %(<figure><img src="#{src}" alt="#{alt}">#{figcaption}</figure>)
+    end
   end
 
   def page(site, post, body)
