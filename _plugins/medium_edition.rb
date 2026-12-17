@@ -6,8 +6,10 @@
 #     (GIF for animated WebP) and served from /medium/img/;
 #   - tables, which Medium does not support, become bullet lists;
 #   - internal links become absolute, so they point back to the blog.
-# The pages carry noindex and a canonical link to the original article, and they
-# are not part of site.pages, so they stay out of the feed and the sitemap.
+# The pages carry noindex and are not part of site.pages, so they stay out of
+# search results, the feed, and the sitemap. They have no canonical link: Medium's
+# importer follows it and takes the images from the original article, which are
+# SVG and get dropped. Set the canonical link in the story's settings on Medium.
 #
 # Image conversion needs rsvg-convert (librsvg) and ImageMagick (magick, or
 # convert/identify for ImageMagick 6). Converted images are cached in
@@ -157,7 +159,6 @@ module MediumEdition
 
   def page(site, post, body)
     title = CGI.escapeHTML(post.data["title"].to_s)
-    canonical = site.config["url"].to_s + site.baseurl.to_s + post.url
     <<~HTML
       <!DOCTYPE html>
       <html lang="en">
@@ -165,7 +166,6 @@ module MediumEdition
       <meta charset="utf-8">
       <meta name="robots" content="noindex, nofollow">
       <title>#{title}</title>
-      <link rel="canonical" href="#{canonical}">
       </head>
       <body>
       <article>
