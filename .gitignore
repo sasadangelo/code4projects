@@ -2,8 +2,6 @@ _site/**
 .jekyll-cache/
 vendor
 .bundle
-.bob/mcp.json
-.bob/tmp
 .env
 **/__pycache__/*
 .claude/settings.local.json
