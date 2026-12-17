@@ -6,6 +6,9 @@ vendor
 .bob/tmp
 .env
 **/__pycache__/*
-.claude
+.claude/settings.local.json
 .claude/mcp.json
 .claude/tmp
+
+# Montaigne research bundles
+.montaigne/research/

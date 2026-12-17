@@ -1,4 +1,4 @@
-# Code4Projects — Style Reference
+# Style Reference — Code4Projects
 
 Annotated excerpts from the post corpus. Use these as the ground truth when generating or reviewing content.
 
