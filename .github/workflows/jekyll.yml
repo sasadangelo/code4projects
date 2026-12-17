@@ -31,6 +31,17 @@ jobs:
         id: pages
         uses: actions/configure-pages@v5
 
+      # Image converters for the Medium edition (_plugins/medium_edition.rb).
+      - name: Install image converters
+        run: sudo apt-get update && sudo apt-get install -y librsvg2-bin imagemagick
+
+      - name: Cache Medium images
+        uses: actions/cache@v4
+        with:
+          path: .jekyll-cache/medium-images
+          key: medium-images-${{ hashFiles('assets/img/**') }}
+          restore-keys: medium-images-
+
       - name: Build with Jekyll
         run: bundle exec jekyll build --baseurl "${{ steps.pages.outputs.base_path }}"
         env:

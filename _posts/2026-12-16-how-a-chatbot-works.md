@@ -7,6 +7,7 @@ post_series_id:
   - generative-and-agentic-ai
 date: 2026-12-16
 author: sasadangelo
+medium: true
 slug: how-a-chatbot-works
 image: /assets/img/how-a-chatbot-works-hero.svg
 excerpt: "A chatbot is a loop around a model that remembers nothing. The ideas behind every chatbot, from roles and memory to RAG and agents."
