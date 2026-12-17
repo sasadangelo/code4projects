@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<title>A — Build Your Own Chatbot with Python and LangChain: Introduction</title>
+</head>
+<body>
+<article>
+<h1>Build Your Own Chatbot with Python and LangChain: Introduction</h1>
+<figure><img src="https://code4projects.org/medium/img/how-a-chatbot-works-hero.png" alt="Build Your Own Chatbot with Python and LangChain: Introduction"></figure>
+
+<h2 id="introduction">Introduction</h2>
+
+<p>The previous articles of this series opened the model. <a href="https://code4projects.org/dont-fear-intelligent-machines-work-with-them/">Don’t Fear Intelligent Machines, Work with Them</a> followed one prompt through Llama, and <a href="https://code4projects.org/how-attention-works/">Inside the Decoder</a> showed how the words of that prompt look at each other. Text goes in, one token comes out, and a loop repeats it until the answer is complete.</p>
+
+<p>But nobody chats with a function. When you type in ChatGPT, an application stands between you and the model, and it does far more than it seems: it remembers for the model, decides what the model sees, and chooses which model to call. As <a href="https://code4projects.org/choosing-and-using-an-ai-model/">Choosing and Using an AI Model</a> put it, an AI application is mostly ordinary code, and a chatbot is the best example.</p>
+
+<p>This article is the map of that application, with no code to install. It opens the series in which I build a chatbot in Python with LangChain: the concepts come here, the code comes in the next four parts.</p>
+
+<p>You should read this article if:</p>
+
+<ul>
+  <li>you want to know what happens when you press Enter in ChatGPT;</li>
+  <li>you are about to build a chatbot and want the concepts before the code;</li>
+  <li>you hear “context window”, “RAG”, or “agent” and want to know where each one fits.</li>
+</ul>
+
+<h2 id="how-this-series-is-structured">How This Series Is Structured</h2>
+
+<p>This article is the introduction to <em>Build Your Own Chatbot with Python and LangChain</em>. Most concepts below are built in one of the four tutorials:</p>
+
+<ul>
+<li><strong>Chat loop, providers, protocols, and models</strong> — where it is built: <a href="https://code4projects.org/build-your-own-llm-chatbot-with-python-and-langchain-part-1/">Architecture and Core Setup</a></li>
+<li><strong>Chat history, system prompt, memory strategies, generation parameters</strong> — where it is built: <a href="https://code4projects.org/build-your-own-llm-chatbot-with-python-and-langchain-part-2/">Memory, Parameters, and Logging</a></li>
+<li><strong>RAG with a vector store</strong> — where it is built: <a href="https://code4projects.org/build-your-own-llm-chatbot-with-python-and-langchain-part-3/">Retrieval-Augmented Generation (RAG)</a></li>
+<li><strong>Web interface with Streamlit</strong> — where it is built: <a href="https://code4projects.org/build-your-own-llm-chatbot-with-python-and-langchain-part-4/">Web UI with Streamlit</a></li>
+</ul>
+
+<p>A few concepts, such as saved sessions, multiple users, an API for many clients, document spaces, and agents, go beyond these four parts. I describe them here so that you know where a chatbot goes next.</p>
+
+<h2 id="the-chat-loop">The Chat Loop</h2>
+
+<p>Think of a ticket counter: you ask, the clerk answers, you ask again, until you leave. A chatbot is the same loop, written in code:</p>
+
+<pre>while True:
+    question = input("You: ")
+    if question == "/bye":
+        break
+    answer = model.invoke(question)
+    print("Assistant:", answer)</pre>
+
+<p>Three steps repeat: read the user’s input, ask the model for an answer, show it. The loop ends when the user closes the conversation. Every chatbot you have used, from ChatGPT to the assistant on your bank’s website, has this loop at its core.</p>
+
+<figure><img src="https://code4projects.org/medium/img/how-a-chatbot-works-loop.png" alt="The chat loop: the user writes a question, the application sends it to the model, the model writes the answer one token at a time in an inner loop, the application shows the answer, and the outer loop starts again until the conversation ends"><figcaption>Two loops: one turn per question outside, one token at a time inside</figcaption></figure>
+
+<p>There are actually two loops. <a href="https://code4projects.org/what-a-large-language-model-is/">What a Large Language Model Is</a> showed the inner one: the model writes an answer one token at a time, until it produces an end marker. The chat loop is the outer one, with one turn for each question. The rest of this article is about what goes into <code class="language-plaintext highlighter-rouge">model.invoke</code> and what happens around it.</p>
+
+<h2 id="messages-and-roles">Messages and Roles</h2>
+
+<p>A conversation is not one long string but a list of messages. Each message has its text and a <em>role</em>, which says who wrote it:</p>
+
+<ul>
+<li><strong>system</strong> — who writes it: the developer of the chatbot, before the conversation starts; example: “You are the assistant of Code4Projects.”</li>
+<li><strong>user</strong> — who writes it: the person typing; example: “Who is Robinson Crusoe?”</li>
+<li><strong>assistant</strong> — who writes it: the model; example: “Robinson Crusoe is the main character of a novel by Daniel Defoe.”</li>
+<li><strong>tool</strong> — who writes it: a program the model asked to use; example: the result of a web search</li>
+</ul>
+
+<p>The format comes from OpenAI’s <a href="https://developers.openai.com/api/reference/resources/chat/subresources/completions/methods/create/">Chat Completions API</a>, which almost every provider now accepts. A short conversation looks like this:</p>
+
+<pre>[
+  {"role": "system", "content": "You are the assistant of Code4Projects."},
+  {"role": "user", "content": "Who is Robinson Crusoe?"},
+  {"role": "assistant", "content": "Robinson Crusoe is the main character of a novel by Daniel Defoe, published in 1719."}
+]</pre>
+
+<p>The model still reads one sequence of tokens, as in <a href="https://code4projects.org/dont-fear-intelligent-machines-work-with-them/">Don’t Fear Intelligent Machines</a>. Before the call, the list becomes that sequence, with special tokens that mark where each message starts and who wrote it. The model learned these markers during training, and that is how it knows when it is its turn to speak. Recent OpenAI models call the system role <em>developer</em>, but the idea is the same. The tool role comes back at the end of this article.</p>
+
+<h2 id="the-model-remembers-nothing">The Model Remembers Nothing</h2>
+
+<p>Here is a typical conversation with the loop above, which sends the model only the last question:</p>
+
+<blockquote>
+  <p><strong>You:</strong> Who is Robinson Crusoe?</p>
+
+  <p><strong>Assistant:</strong> Robinson Crusoe is the main character of a novel by Daniel Defoe, a sailor who survives for 28 years on a desert island.</p>
+
+  <p><strong>You:</strong> How did he get to the desert island?</p>
+
+  <p><strong>Assistant:</strong> Could you tell me who you are referring to? I need more context to answer.</p>
+</blockquote>
+
+<p>The second answer is not a bug. The model received only “How did he get to the desert island?”, and nothing in that sentence says who “he” is. As <a href="https://code4projects.org/what-a-large-language-model-is/">What a Large Language Model Is</a> explained, a model is a function: it keeps nothing from one call to the next.</p>
+
+<p>The fix is in the application. At every turn, it sends the whole conversation so far, not only the new question. The model reads the first question, its own answer, and the new question, and “he” becomes Robinson Crusoe, who reached the island after a shipwreck.</p>
+
+<figure><img src="https://code4projects.org/medium/img/how-a-chatbot-works-history.png" alt="The same second question sent twice: without history the model receives only how did he get to the desert island and asks who he is; with history it receives the first question, the first answer, and the new question, and answers that a shipwreck brought Robinson Crusoe to the island"><figcaption>The model does not remember: the application resends the conversation</figcaption></figure>
+
+<blockquote>
+  <p>The memory you feel when you chat is a longer input.</p>
+</blockquote>
+
+<h2 id="the-context-window">The Context Window</h2>
+
+<p>Think of a desk: the model can only work on the papers that fit on it. The <em>context window</em> is the size of that desk, the maximum number of tokens a model handles in one call. It counts input and output together: the system prompt, the history, the new question, and the answer the model writes.</p>
+
+<p>The limit comes from the model itself. In <a href="https://code4projects.org/dont-fear-intelligent-machines-work-with-them/">Don’t Fear Intelligent Machines</a>, every token entered the decoder as a vector, and the decoder accepts a fixed maximum number of them: 131,072 for Llama 3.1. Anything beyond that does not fit. Size also has a price: as <a href="https://code4projects.org/how-attention-works/">Inside the Decoder</a> showed, attention compares every token with every token before it, so a long conversation is slower and, with paid services, more expensive.</p>
+
+<p>The window you use can be smaller than the one the model allows. A local runtime like Ollama lets you choose it, to save memory on your laptop, and you will meet that setting again among the generation parameters.</p>
+
+<h2 id="managing-the-context-window">Managing the Context Window</h2>
+
+<p>A long meeting does not keep every word: someone writes the minutes. A chatbot faces the same choice. Resending everything makes the conversation grow at every turn, until it no longer fits in the window. Some chatbots warn you that the oldest part of the conversation will be compacted; others start forgetting the beginning without saying anything. Behind either behavior there is a strategy, and three are common:</p>
+
+<ul>
+  <li><strong>Keep everything.</strong> The history goes in full until it reaches the limit. Simple, and fine for short conversations.</li>
+  <li><strong>Sliding window.</strong> Only the last N messages are sent. The model forgets the beginning of the conversation, but the size of each call stays the same.</li>
+  <li><strong>Summary.</strong> The last X messages are sent as they are, and the older ones are replaced by a summary that the model itself writes. The details fade, the main points remain.</li>
+</ul>
+
+<figure><img src="https://code4projects.org/medium/img/how-a-chatbot-works-memory.png" alt="Three strips of the same long conversation: keep everything sends all messages until the limit; the sliding window sends only the last N messages; the summary sends a short summary of the older messages followed by the last X messages"><figcaption>Three ways to make a long conversation fit</figcaption></figure>
+
+<p>Real chatbots often combine them, for example keeping everything until the window is almost full and then switching to a summary. Whatever the strategy, one message is never dropped: the system prompt.</p>
+
+<h2 id="the-system-prompt">The System Prompt</h2>
+
+<p>Before a new employee meets the first customer, someone tells them who they work for and what they may promise. The system prompt is that briefing. Before the conversation starts, the chatbot puts a message with the system role at the top of the list:</p>
+
+<pre>You are Chatty, the assistant of Code4Projects.
+Answer in a friendly, concise way.
+If you do not know something, say so instead of guessing.
+Today's date is 16 December 2026.</pre>
+
+<p>The user does not see it, but it travels with every call. It gives the chatbot its identity, its tone, and its rules, and it supplies facts the model cannot know, such as today’s date. Two chatbots built on the same model can behave very differently, and much of the difference comes from here.</p>
+
+<h2 id="providers-protocols-and-models">Providers, Protocols, and Models</h2>
+
+<p>Three words get mixed up more than any others when people start working with AI systems. Think of a phone call: the phone company connects you, you both speak the same language, and a person answers. In a chatbot, these are the provider, the protocol, and the model.</p>
+
+<ul>
+  <li><strong>Provider.</strong> The company or service that runs the models and gives you access to them. OpenAI, Anthropic, Google, and IBM with <a href="https://www.ibm.com/products/watsonx-ai">watsonx.ai</a> run models in their data centers. <a href="https://ollama.com/">Ollama</a> is an open-source program that runs models on your own computer, so your laptop becomes the provider. Two common mix-ups: ChatGPT is OpenAI’s app, not a provider, and Meta builds the Llama models, while Ollama is an independent project that runs them.</li>
+  <li><strong>Protocol.</strong> How a client talks to the provider: the address, the format of the request, and the format of the answer. OpenAI’s Chat Completions API became the de facto standard, so “the OpenAI protocol” means this format, not the company. Other providers have their own protocol. Ollama has its native API and, since 2024, also an <a href="https://ollama.com/blog/openai-compatibility">OpenAI-compatible endpoint</a>: the same provider speaks two protocols.</li>
+  <li><strong>Model.</strong> The weights that write the answer: GPT, Claude, Gemini, Granite, Llama 3.1, Qwen2.5, Gemma 4. As <a href="https://code4projects.org/choosing-and-using-an-ai-model/">Choosing and Using an AI Model</a> explained, each one has its own size, quantization, context window, and cost.</li>
+</ul>
+
+<ul>
+<li><strong>Provider</strong> — question it answers: Who runs the model? Examples: OpenAI, Anthropic, Google, IBM watsonx.ai, Ollama</li>
+<li><strong>Protocol</strong> — question it answers: How do I talk to it? Examples: OpenAI Chat Completions, Ollama API, Anthropic Messages</li>
+<li><strong>Model</strong> — question it answers: Which weights write the answer? Examples: GPT, Claude, Gemini, Granite, Llama 3.1, Gemma 4</li>
+</ul>
+
+<p>A good chatbot keeps the three separate and configurable, so that moving from a cloud model to a local one is a change in a file, not in the code:</p>
+
+<pre>provider: ollama
+protocol:
+  name: openai
+  api_url: http://localhost:11434/v1
+model:
+  name: llama3.1:8b</pre>
+
+<p>The part of the chatbot that reads this configuration and calls the right provider with the right protocol is often called a <em>model gateway</em>. The rest of the chatbot only knows one thing: send these messages, get an answer.</p>
+
+<figure><img src="https://code4projects.org/medium/img/how-a-chatbot-works-gateway.png" alt="The chatbot sends its messages to a model gateway, which reads the configuration and reaches each provider with its protocol: OpenAI and watsonx.ai in the cloud, Ollama on the laptop through either the Ollama API or the OpenAI-compatible endpoint, and each provider serves its models"><figcaption>One gateway, many providers, protocols, and models</figcaption></figure>
+
+<h2 id="generation-parameters">Generation Parameters</h2>
+
+<p>The gateway also passes the settings that shape each answer. <a href="https://code4projects.org/build-your-own-llm-chatbot-with-python-and-langchain-part-2/">Part 2</a> of the tutorials uses these:</p>
+
+<pre>parameters:
+  temperature: 0.9
+  max_tokens: 500
+  top_k: 40
+  top_p: 0.9
+  repeat_penalty: 1.1
+  context_size: 8192</pre>
+
+<ul>
+  <li><code class="language-plaintext highlighter-rouge">temperature</code>: how bold the choice of each token is. Low values give predictable answers, high values give varied ones.</li>
+  <li><code class="language-plaintext highlighter-rouge">max_tokens</code>: the maximum length of the answer, in tokens.</li>
+  <li><code class="language-plaintext highlighter-rouge">top_k</code>: the model picks only among the k most likely tokens.</li>
+  <li><code class="language-plaintext highlighter-rouge">top_p</code>: the model picks among the most likely tokens until their probabilities add up to p.</li>
+  <li><code class="language-plaintext highlighter-rouge">repeat_penalty</code>: lowers the probability of tokens the model has already used, so that it does not repeat itself. A value of 1.0 turns it off.</li>
+  <li><code class="language-plaintext highlighter-rouge">context_size</code>: the context window to use, in tokens, up to the maximum the model allows.</li>
+</ul>
+
+<p><a href="https://code4projects.org/dont-fear-intelligent-machines-work-with-them/">Don’t Fear Intelligent Machines</a> showed where temperature, top-k, and top-p act inside the model. Not every provider accepts every parameter, and the names change: Ollama, for example, calls the context window <a href="https://docs.ollama.com/modelfile"><code class="language-plaintext highlighter-rouge">num_ctx</code></a>. Translating them is another job of the gateway.</p>
+
+<h2 id="from-a-script-to-a-service">From a Script to a Service</h2>
+
+<p>The loop so far serves one person, in one terminal, and forgets everything when it stops. A chatbot that people use every day needs three more things.</p>
+
+<h3 id="sessions-and-persistence">Sessions and Persistence</h3>
+
+<p>ChatGPT, Claude, and Gemini list your conversations in a sidebar on the left. Each one is a <em>session</em>, with its own ID, its own history, and its own settings. The chatbot saves sessions in a database, so that a restart does not lose them and you can go back to an old conversation and continue it.</p>
+
+<h3 id="many-users">Many Users</h3>
+
+<p>As soon as two people use the same chatbot, each one must see only their own sessions. That takes <em>authentication</em>, to know who is asking, and <em>authorization</em>, to check that a session belongs to the user who asks for it. Knowing a session ID should never be enough to read someone else’s conversation.</p>
+
+<h3 id="one-api-many-clients">One API, Many Clients</h3>
+
+<p>A chatbot often has more than one face: a web page, a command line, a plugin in the code editor, a bot in the company chat. If each client contained the chatbot’s logic, the same code would exist several times. Instead, the chatbot exposes an API to create and list sessions, send messages, and change the configuration, and every client calls it.</p>
+
+<figure><img src="https://code4projects.org/medium/img/how-a-chatbot-works-service.png" alt="Three clients, a web page, a command line, and an editor plugin, call the same chatbot API; behind it the chatbot core holds sessions, memory, and the model gateway, saves sessions in a database, checks users, and calls the providers"><figcaption>Many clients, one API, one place for the logic</figcaption></figure>
+
+<h2 id="teaching-the-chatbot-your-business">Teaching the Chatbot Your Business</h2>
+
+<p>A model knows what was in its training data, up to a cut-off date. It does not know your products, your manuals, or last week’s tickets. There are two ways to give it this knowledge.</p>
+
+<p><strong>Fine-tuning</strong> continues the training on your data, so the weights change, as in <a href="https://code4projects.org/how-a-neural-network-learns/">How a Neural Network Learns</a>. It takes time, data, and computing power, and every change in your information means training again. It works well to teach a style, a format, or a vocabulary. It works poorly for information that changes every week.</p>
+
+<p><strong>RAG</strong>, short for <em>retrieval-augmented generation</em>, does not touch the model. The name comes from a <a href="https://arxiv.org/abs/2005.11401">2020 paper</a> by researchers at Facebook AI. Think of an open-book exam: the student does not memorize the book, but looks up the right page when the question arrives. RAG works in two phases:</p>
+
+<ol>
+  <li><strong>Indexing</strong>, once and again whenever the documents change. The documents are split into chunks, an <em>embedding model</em> turns each chunk into a vector, and the vectors go into a <em>vector store</em>, grouped in collections.</li>
+  <li><strong>Retrieval</strong>, at every question. The question becomes a vector too, the vector store returns the chunks closest to it, and the chatbot adds them to the prompt. The model answers by reading them.</li>
+</ol>
+
+<figure><img src="https://code4projects.org/medium/img/how-a-chatbot-works-rag.png" alt="RAG in two phases: during indexing, documents are split into chunks, turned into vectors by an embedding model, and saved in a collection of the vector store; at query time, the question becomes a vector, the closest chunks come back, and they go into the prompt together with the question before the model answers"><figcaption>Index the documents once, retrieve the right pieces at every question</figcaption></figure>
+
+<ul>
+<li><strong>What changes</strong> — fine-tuning: The weights of the model; RAG: The prompt of each call</li>
+<li><strong>New information</strong> — fine-tuning: Train again; RAG: Index the new documents</li>
+<li><strong>Good for</strong> — fine-tuning: Style, format, vocabulary; RAG: Facts that change, private documents</li>
+<li><strong>Sources</strong> — fine-tuning: Hidden in the weights; RAG: Can be shown next to the answer</li>
+</ul>
+
+<p>In a chatbot with many sessions, documents need boundaries too. Each set of documents lives in its own collection, a <em>space</em> with its own ID, and each session records the spaces it may use. When a question arrives, the chatbot searches only the spaces of that session. A conversation about one contract never sees the documents uploaded for another, and, together with authorization, a user never sees someone else’s files.</p>
+
+<h2 id="from-chatbot-to-agent">From Chatbot to Agent</h2>
+
+<p>So far, the model can only talk. Recent chatbots also let it act. Along with the messages, the chatbot tells the model which tools it can use: search the web, query a database, send an email, run some code. When the model needs one, it does not answer the user. It answers the chatbot with a request, such as “call the search tool with these words”. The chatbot runs the tool, adds the result to the conversation as a message with the tool role, and calls the model again. The model can ask for another tool or write the final answer. OpenAI calls this <a href="https://developers.openai.com/api/docs/guides/function-calling">function calling</a>, and every major provider offers it.</p>
+
+<p>The model stays the brain, which decides what to do; the tools become its hands, which act in the real world. A chatbot with hands is an <em>agent</em>. Later in this series, <a href="https://code4projects.org/understanding-mcp-the-protocol-for-agent-tool-communication/">Understanding MCP</a> shows how agents connect to tools, and <a href="https://code4projects.org/understanding-a2a-the-protocol-for-agent-collaboration/">Understanding A2A</a> how agents work with each other.</p>
+
+<h2 id="conclusion">Conclusion</h2>
+
+<p>A chatbot looks like a conversation with a mind. Underneath, it is a loop around a model that remembers nothing, and most of what makes a chatbot good lives in the ordinary code around that model: what to send, what to forget, which model to call, and which documents to add.</p>
+
+<p>In this article we covered:</p>
+
+<ul>
+  <li>the chat loop, and the messages with their roles;</li>
+  <li>why the model remembers nothing, and how the application resends the conversation;</li>
+  <li>the context window, and three strategies to manage it;</li>
+  <li>the system prompt, which gives the chatbot its identity;</li>
+  <li>providers, protocols, and models, and the generation parameters;</li>
+  <li>sessions, multiple users, and one API for many clients;</li>
+  <li>fine-tuning and RAG, and why RAG fits business data that changes;</li>
+  <li>how tools turn a chatbot into an agent.</li>
+</ul>
+
+<p>The <a href="https://code4projects.org/build-your-own-llm-chatbot-with-python-and-langchain-part-1/">first tutorial</a> starts building this chatbot in Python with LangChain: the loop, and the providers, protocols, and models behind it.</p>
+
+<hr />
+
+<p>If you enjoyed this article, don’t forget to <strong>give it a clap 👏</strong>, <strong>share it with your friends 🔗</strong>, and <strong>follow me for more tips and tutorials on software development 📘</strong>. Your support helps me create more content like this — thank you! 🙌</p>
+
+<p><strong>Note</strong>: English is not my native language, and this article was drafted with the assistance of AI. However, all the ideas, projects, concepts, and content are entirely my own.</p>
+
+</article>
+</body>
+</html>
