@@ -22,7 +22,7 @@ idea → planner → research → writer → illustrator → review → calendar
 | 5 | `/blog illustrator <slug>` | `blog-illustrator` | `assets/img/<slug>-hero.svg` + inline `assets/img/<slug>-<concept>.svg` |
 | 6 | `/blog review <topic>` | `blog-review` | prioritised fix list; fixes applied inline |
 | 7 | `/blog calendar` | `blog-calendar` | roadmap entry updated to `published` |
-| 8 | `/blog social` | `blog-social` | Twitter/X, LinkedIn, Instagram, Facebook, Substack copy |
+| 8 | `/blog social` | `blog-social` | Twitter/X and Substack copy, X composer and Substack editor opened ready to post |
 
 ---
 
@@ -143,13 +143,12 @@ Also updates `docs/EDITORIAL_PLAN.md` series tables when a series article is com
 
 Generates ready-to-post social copy for all active channels:
 
-| Channel | Format |
-|---------|--------|
-| Twitter/X | 1 promotional tweet, ≤280 chars, with link |
-| LinkedIn | Long-form post, central thesis extracted as strong opening |
-| Instagram | Caption with hashtags |
-| Facebook | Short post |
-| Substack | Newsletter intro paragraph |
+| Channel | Format | Publishing |
+|---------|--------|------------|
+| Twitter/X | 1 promotional tweet, ≤280 chars (counted as X counts), with link | `tweet_intent.py` opens the X composer pre-filled; the user clicks Post |
+| Substack | Newsletter intro: title, subtitle, body | `substack_draft.py` copies the body as formatted text and opens the editor; the user pastes and publishes |
+
+Neither channel is posted to through an API: X charges for it and Substack has none. LinkedIn, Instagram and Facebook are paused; their guidelines are kept in the skill.
 
 ---
 

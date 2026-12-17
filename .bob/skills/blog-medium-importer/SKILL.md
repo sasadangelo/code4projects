@@ -70,7 +70,7 @@ Do this reconstruction inline (no tool call needed) before calling the script.
 Once HTML content and metadata are available, call:
 
 ```bash
-python3 .bob/skills/medium-importer/import_medium.py \
+python3 .bob/skills/blog-medium-importer/import_medium.py \
   --html "<paste HTML here>" \
   --title "<title>" \
   --date "YYYY-MM-DD" \
@@ -88,7 +88,7 @@ Use `execute_command` to run this. The `--html` value must be the raw HTML strin
 **Important:** escape the HTML string correctly when passing it as a shell argument. If the HTML is very long (>10 000 chars), write it to a temp file first and modify the script call to read from stdin:
 
 ```bash
-echo '<html>' | python3 .bob/skills/medium-importer/import_medium.py --html "$(cat /tmp/article.html)" ...
+echo '<html>' | python3 .bob/skills/blog-medium-importer/import_medium.py --html "$(cat /tmp/article.html)" ...
 ```
 
 ## Step 4 — Parse the output

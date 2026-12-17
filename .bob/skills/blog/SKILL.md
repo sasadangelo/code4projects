@@ -44,7 +44,7 @@ idea → planner → research → writer → illustrator → review → (calenda
 | 6. Review | `/blog review <topic>` | prioritised fix list; apply fixes |
 | 7. Publish | `/blog calendar` | update roadmap status to `published`; commit, push, deploy |
 | 8. Mirror on Medium | `/blog medium-mirror <slug>` | Medium edition checked, import URL + cleanup checklist, `distributed.medium` |
-| 9. Promote | `/blog social` | Twitter/X, LinkedIn, Substack copy (Instagram, Facebook paused) |
+| 9. Promote | `/blog social` | Twitter/X and Substack copy, X composer and Substack editor opened ready to post (LinkedIn, Instagram, Facebook paused) |
 
 > **Medium note:** posts are always published on code4projects.org first and mirrored on Medium afterwards (step 8), through the Medium edition page `/medium/<slug>/` generated for posts with `medium: true`.
 

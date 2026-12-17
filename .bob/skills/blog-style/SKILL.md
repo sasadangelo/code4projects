@@ -123,7 +123,7 @@ post_series_id: series-slug # links the post into a series
 
 When asked to write or edit a blog post for this project:
 
-1. Read `.bob/skills/style-guide/style-reference.md` with `read_file` for annotated examples.
+1. Read `.bob/skills/blog-style/style-reference.md` with `read_file` for annotated examples.
 2. Apply all guidelines above to the draft.
 3. If reviewing an existing post, flag deviations as a numbered list grouped by guideline section.
 4. If generating a new post, produce the complete front matter + body in one pass.
