@@ -1466,9 +1466,9 @@
     technical background who always wanted to understand AI but never knew where to start.
     Redraw every third-party image as our own SVG; drop every reference to IBM and its products (internal links, courses, Granite, watsonx, Red Hat).
   distributed:
-    medium: false
+    medium: true
     substack: false
-    twitter: false
+    twitter: true
     linkedin: false
     instagram: false
     facebook: false
