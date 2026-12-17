@@ -5,6 +5,7 @@ seo_title: "What AI Really Is: A Beginner's Introduction"
 post_series_id: generative-and-agentic-ai
 date: 2026-12-12
 author: sasadangelo
+medium: true
 slug: what-ai-really-is
 image: /assets/img/what-ai-really-is-hero.svg
 excerpt: "A beginner's introduction to artificial intelligence: seventy years of history, the 2017 turning point, and where ChatGPT fits in the bigger picture."
