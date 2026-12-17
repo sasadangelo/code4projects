@@ -27,6 +27,7 @@ author:
 
 platform:
   name: jekyll                          # supported: jekyll
+  permalink: /:slug/                    # the posts' permalink pattern, copied from _config.yml (see PLATFORM.md, "Post URL")
   posts_dir: _posts                     # published posts
   drafts_dir: _drafts                   # drafts
   images_dir: assets/img                # hero images and diagrams
@@ -60,6 +61,7 @@ style:
 editorial_plan: docs/editorial-plan.md # optional strategy document
 
 illustrations:
+  hero: svg                             # svg: the illustrator draws the hero; photo: the author provides it (a photo, a book cover); none
   width: 760                            # width in px of the blog's content column
   hero_height: 400
   palette: default                      # "default" or a list of hex colours, primary first
