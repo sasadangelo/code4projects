@@ -14,7 +14,7 @@ Before running the checklist, determine whether the draft was:
 - **Written from scratch** (via `post-writer`) — full style guide applies
 - **Imported from Medium** (via `medium-importer`) — run the Medium-specific checklist first (Step 2b), then the standard checklist
 
-Check for Medium origin: if the roadmap entry has `distributed.medium: true`, or if the draft contains Medium CDN image URLs or `python.plainenglish.io` / `stackademic.com` links, it is a Medium import.
+Check for Medium origin: if the draft contains Medium CDN image URLs or `python.plainenglish.io` / `stackademic.com` links, it is a Medium import. Do not rely on `distributed.medium: true` in the roadmap: posts written for the blog get it too once they are mirrored on Medium (`blog-medium-mirror`).
 
 ## Step 1 — Load the draft
 
@@ -212,12 +212,14 @@ Once the review is complete and all CRITICAL and IMPORTANT issues are resolved, 
    mv _drafts/<slug>.md _posts/YYYY-MM-DD-<slug>.md
    ```
 
-3. **Update the roadmap entry** in `_data/roadmap.yml`: change `status: draft` → `status: published`.
+3. **Enable the Medium edition**: unless the post was imported from Medium (Step 0), add `medium: true` to the front matter, after `author:`. Posts are always mirrored on Medium after they are published on the blog, and this flag makes the build generate the page Medium imports (`/medium/<slug>/`).
 
-4. **Confirm** to the user:
-   - Post is now at `_posts/YYYY-MM-DD-<slug>.md`
+4. **Update the roadmap entry** in `_data/roadmap.yml`: change `status: draft` → `status: published`.
+
+5. **Confirm** to the user:
+   - Post is now at `_posts/YYYY-MM-DD-<slug>.md`, with `medium: true`
    - Roadmap entry updated to `published`
-   - Next step: run `/blog social` to generate social media content for the post
+   - Next steps: commit, push, and wait for the deploy; then run `/blog medium-mirror <slug>` to mirror the post on Medium, and `/blog social` to generate social media content
 
 ## Rules
 
