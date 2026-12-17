@@ -1,24 +1,28 @@
 # Medium edition: after the site is built, writes a Medium-friendly copy of each
-# post with `medium: true` in its front matter to /medium/<slug>/. Medium's "Import a story" tool is the only reader of
-# these pages:
-#   - code blocks become plain <pre> (Rouge's <span> markup is dropped);
+# post with `medium: true` in its front matter to /medium/<slug>/. Medium's
+# "Import a story" tool is the only reader of these pages:
+#   - code blocks become plain <pre> with <br> line breaks (Rouge's <span>
+#     markup is dropped, and Medium ignores newlines);
 #   - SVG and WebP images, which Medium does not accept, are converted to PNG
 #     (GIF for animated WebP) and served from /medium/img/;
-#   - tables, which Medium does not support, become bullet lists;
+#   - tables, which Medium does not support, become PNG screenshots taken with
+#     headless Chrome, always complete even when the table is wider than the
+#     blog's column (bullet lists when Chrome is not available);
 #   - internal links become absolute, so they point back to the blog.
 # The pages carry noindex and are not part of site.pages, so they stay out of
 # search results, the feed, and the sitemap. They have no canonical link: Medium's
 # importer follows it and takes the images from the original article, which are
 # SVG and get dropped. Set the canonical link in the story's settings on Medium.
 #
-# Image conversion needs rsvg-convert (librsvg) and ImageMagick (magick, or
-# convert/identify for ImageMagick 6). Converted images are cached in
+# Image conversion needs rsvg-convert (librsvg), ImageMagick (magick, or
+# convert/identify for ImageMagick 6), and Google Chrome or Chromium. Converted images are cached in
 # .jekyll-cache/medium-images/ by content hash, so only new or changed images
 # are converted. A missing tool only produces a warning: the build never fails.
 require "cgi"
 require "digest"
 require "fileutils"
 require "open3"
+require "tmpdir"
 
 module MediumEdition
   CODE_BLOCK = %r{<div class="language-[\w-]+ highlighter-rouge"><div class="highlight"><pre class="highlight"><code>(.*?)</code></pre></div></div>}m
@@ -135,10 +139,96 @@ module MediumEdition
     target
   end
 
-  def transform(site, html)
+  # The blog's table style (_sass/main.scss), in a 760 px column. A table's
+  # width works as a minimum: one that cannot wrap into 760 px grows instead,
+  # as it would scroll on the blog, and the screenshot keeps all of it.
+  TABLE_PAGE = <<~HTML
+    <!DOCTYPE html>
+    <html><head><meta charset="utf-8"><style>
+    html, body { margin: 0; background: #ffffff; }
+    body { padding: 24px; font-family: Georgia, 'Times New Roman', serif; font-size: 16.5px; color: #3d3d3d; }
+    table { border-collapse: collapse; width: 760px; }
+    th, td { border: 1px solid #d0d7de; padding: 8px 12px; text-align: left; vertical-align: top; line-height: 1.45; }
+    th { background-color: #f0f4ff; font-weight: 700; color: #1a3d6e; }
+    tr:nth-child(even) { background-color: #f7f9fc; }
+    a { color: #2a5a9a; text-decoration: none; }
+    code { font-family: ui-monospace, Menlo, Consolas, monospace; font-size: 0.88em; background: #f3f4f6; padding: 1px 4px; border-radius: 3px; }
+    </style></head><body>%s</body></html>
+  HTML
+  TABLE_WINDOW_WIDTH = 2400 # CSS px, far wider than any table
+
+  def chrome
+    candidates = [ENV["CHROME"], "google-chrome", "google-chrome-stable", "chromium", "chromium-browser",
+                  "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome"].compact
+    candidates.find { |c| c.include?("/") ? File.executable?(c) : tool(c) }
+  end
+
+  # Takes a screenshot of the table at 2x, trims the white around it, and keeps
+  # a 24 px margin. The window grows until the table no longer touches its
+  # bottom edge, so long tables are never cut.
+  def render_table(site, table_html)
+    cache = File.join(site.source, ".jekyll-cache", "medium-images")
+    FileUtils.mkdir_p(cache)
+    page = format(TABLE_PAGE, table_html)
+    dst = File.join(cache, "table-#{Digest::SHA1.hexdigest(page)}.png")
+    return dst if File.exist?(dst)
+
+    browser = chrome
+    magick = tool("magick")
+    convert = magick ? [magick] : [tool("convert")].compact
+    return warn_missing("Chrome", "a table") unless browser
+    return warn_missing("ImageMagick", "a table") if convert.empty?
+
+    Dir.mktmpdir do |tmp|
+      html = File.join(tmp, "table.html")
+      shot = File.join(tmp, "shot.png")
+      File.write(html, page)
+      height = 1200
+      loop do
+        ok = run(browser, "--headless", "--disable-gpu", "--no-sandbox", "--hide-scrollbars",
+                 "--force-device-scale-factor=2", "--window-size=#{TABLE_WINDOW_WIDTH},#{height}",
+                 "--screenshot=#{shot}", "file://#{html}")
+        return nil unless ok && File.exist?(shot)
+
+        box, = Open3.capture2(*convert, shot, "-format", "%@", "info:")
+        _w, h, _x, y = box.scan(/\d+/).map(&:to_i)
+        break if y + h < height * 2 - 4 || height >= 12_000
+
+        height *= 2
+      end
+      run(*convert, shot, "-trim", "+repage", "-bordercolor", "white", "-border", "48", dst)
+    end
+    File.exist?(dst) ? dst : nil
+  end
+
+  def table_image(site, slug, index, table_html)
+    cached = render_table(site, table_html)
+    return nil unless cached
+
+    target = "/medium/img/#{slug}-table-#{index}.png"
+    FileUtils.mkdir_p(File.join(site.dest, "medium", "img"))
+    FileUtils.cp(cached, File.join(site.dest, target))
+    target
+  end
+
+  def transform(site, html, slug)
     url = site.config["url"].to_s + site.baseurl.to_s
-    html = html.gsub(CODE_BLOCK) { "<pre>#{strip_tags(Regexp.last_match(1)).chomp}</pre>" }
-    html = html.gsub(TABLE) { table_to_list(Regexp.last_match(1)) }
+    # Medium's importer drops the newlines in a <pre>: break the lines with <br>,
+    # as Medium's own markup does.
+    html = html.gsub(CODE_BLOCK) { "<pre>#{strip_tags(Regexp.last_match(1)).chomp.gsub("\n", '<br>')}</pre>" }
+    index = 0
+    html = html.gsub(TABLE) do
+      inner = Regexp.last_match(1)
+      index += 1
+      image = table_image(site, slug, index, "<table>#{inner}</table>")
+      if image
+        headers = cells(inner[%r{<tr>(.*?)</tr>}m, 1].to_s, "th").map { |h| strip_tags(h) }
+        alt = CGI.escapeHTML("Table: #{headers.join(', ')}")
+        %(<figure><img src="#{url}#{image}" alt="#{alt}"></figure>)
+      else
+        table_to_list(inner)
+      end
+    end
     html = html.gsub(/<img([^>]*?)src="([^"]+)"/) do
       attrs, src = Regexp.last_match(1), Regexp.last_match(2)
       replacement = medium_image(site, src)
@@ -184,7 +274,7 @@ Jekyll::Hooks.register :site, :post_write do |site|
     slug = post.data["slug"] || File.basename(post.url)
     dir = File.join(site.dest, "medium", slug)
     FileUtils.mkdir_p(dir)
-    body = MediumEdition.transform(site, post.content)
+    body = MediumEdition.transform(site, post.content, slug)
     File.write(File.join(dir, "index.html"), MediumEdition.page(site, post, body))
   end
   Jekyll.logger.info "Medium edition:", "#{posts.size} posts in /medium/"
