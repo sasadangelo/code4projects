@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 440" width="760" height="440">
+  <defs>
+    <marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="3.5" orient="auto-start-reverse"><path d="M0,0 L0,7 L8,3.5 Z" fill="#57606a"/></marker>
+  </defs>
+  <rect width="760" height="440" fill="#ffffff"/>
+  <g font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif">
+  <text x="380" y="30" text-anchor="middle" font-size="16" fill="#1f2328" font-weight="700">One hub, many channels</text>
+  <text x="380" y="50" text-anchor="middle" font-size="12" fill="#57606a">Every article is published on the blog first; every channel links back to it</text>
+  <line x1="380.0" y1="182.0" x2="380.0" y2="142.0" stroke="#57606a" stroke-width="1.4" marker-start="url(#a)" marker-end="url(#a)"/>
+  <line x1="448.0" y1="238.0" x2="533.5" y2="223.0" stroke="#57606a" stroke-width="1.4" marker-start="url(#a)" marker-end="url(#a)"/>
+  <line x1="448.0" y1="300.7" x2="489.6" y2="331.6" stroke="#57606a" stroke-width="1.4" marker-start="url(#a)" marker-end="url(#a)"/>
+  <line x1="312.0" y1="300.7" x2="270.4" y2="331.6" stroke="#57606a" stroke-width="1.4" marker-start="url(#a)" marker-end="url(#a)"/>
+  <line x1="312.0" y1="238.0" x2="226.5" y2="223.0" stroke="#57606a" stroke-width="1.4" marker-start="url(#a)" marker-end="url(#a)"/>
+  <circle cx="380" cy="250" r="64" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+  <text x="380" y="246" text-anchor="middle" font-size="13" fill="#2563eb" font-weight="700">code4projects.org</text>
+  <text x="380" y="264" text-anchor="middle" font-size="10.5" fill="#57606a">ideas and projects</text>
+  <rect x="295.0" y="86.0" width="170" height="52" rx="8" fill="#f5f3ff" stroke="#6d28d9" stroke-width="1.2"/>
+  <text x="380.0" y="108.0" text-anchor="middle" font-size="13" fill="#6d28d9" font-weight="700">Medium</text>
+  <text x="380.0" y="125.0" text-anchor="middle" font-size="10.5" fill="#57606a">mirror of every article</text>
+  <rect x="537.5" y="181.4" width="170" height="52" rx="8" fill="#fffbeb" stroke="#d97706" stroke-width="1.2"/>
+  <text x="622.5" y="203.4" text-anchor="middle" font-size="13" fill="#d97706" font-weight="700">Substack</text>
+  <text x="622.5" y="220.4" text-anchor="middle" font-size="10.5" fill="#57606a">a reflective newsletter take</text>
+  <rect x="444.9" y="335.6" width="170" height="52" rx="8" fill="#f7f8fa" stroke="#1f2328" stroke-width="1.2"/>
+  <text x="529.9" y="357.6" text-anchor="middle" font-size="13" fill="#1f2328" font-weight="700">X</text>
+  <text x="529.9" y="374.6" text-anchor="middle" font-size="10.5" fill="#57606a">the message, short and direct</text>
+  <rect x="145.1" y="335.6" width="170" height="52" rx="8" fill="#fef2f2" stroke="#dc2626" stroke-width="1.2"/>
+  <text x="230.1" y="357.6" text-anchor="middle" font-size="13" fill="#dc2626" font-weight="700">YouTube</text>
+  <text x="230.1" y="374.6" text-anchor="middle" font-size="10.5" fill="#57606a">video content</text>
+  <rect x="52.5" y="181.4" width="170" height="52" rx="8" fill="#f0fdfa" stroke="#0d9488" stroke-width="1.2"/>
+  <text x="137.5" y="203.4" text-anchor="middle" font-size="13" fill="#0d9488" font-weight="700">GitHub</text>
+  <text x="137.5" y="220.4" text-anchor="middle" font-size="10.5" fill="#57606a">the code of the projects</text>
+  <text x="380" y="428" text-anchor="middle" font-size="11.5" fill="#57606a">Content goes out to the channels; readers come back to the hub.</text>
+  </g>
+</svg>

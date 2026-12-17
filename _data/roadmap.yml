@@ -2179,3 +2179,25 @@
     linkedin: false
     instagram: false
     facebook: false
+- id: montaigne-ai-agent-blog-workflow
+  title: "Montaigne: The AI Agent That Runs My Blog from Idea to Publishing"
+  status: published
+  category: Artificial Intelligence
+  series: generative-and-agentic-ai
+  scheduled: 2026-12-17
+  slug: montaigne-ai-agent-blog-workflow
+  notes: >
+    ALWAYS THE LAST PART of generative-and-agentic-ai: the series goes on with the chatbot
+    articles, then the agentic ones (Golem), and ends with this one; the series will become a
+    book. When a new part is published, insert it before this one in _data/post_sidebar.yml,
+    renumber this one, and update the "previous article" link in its introduction (now A2A).
+    Presents Montaigne (github.com/sasadangelo/montaigne, site sasadangelo.github.io/montaigne):
+    the author's blogging experience (disegnoepittura.it 2006-2014), why blog today, hub-and-channels
+    strategy, the workflow cycle with the human steps, Jekyll, onboarding, links to the docs.
+  distributed:
+    medium: false
+    substack: false
+    twitter: false
+    linkedin: false
+    instagram: false
+    facebook: false

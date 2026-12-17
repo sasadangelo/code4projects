@@ -277,6 +277,8 @@
     link: /understanding-mcp-the-protocol-for-agent-tool-communication/
   - name: "Part 14: Understanding A2A — The Protocol for Agent Collaboration"
     link: /understanding-a2a-the-protocol-for-agent-collaboration/
+  - name: "Part 15: Montaigne: The AI Agent That Runs My Blog from Idea to Publishing"
+    link: /montaigne-ai-agent-blog-workflow/
 
 - post_series_id: getting-started-with-git
   post_series_title: "Getting Started with Git"
