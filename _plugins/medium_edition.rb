@@ -8,6 +8,7 @@
 #   - tables, which Medium does not support, become PNG screenshots taken with
 #     headless Chrome, always complete even when the table is wider than the
 #     blog's column (bullet lists when Chrome is not available);
+#   - headings shift to <h3>/<h4>, the two levels Medium uses itself;
 #   - internal links become absolute, so they point back to the blog.
 # The pages carry noindex and are not part of site.pages, so they stay out of
 # search results, the feed, and the sitemap. They have no canonical link: Medium's
@@ -235,6 +236,12 @@ module MediumEdition
       %(<img#{attrs}src="#{replacement ? url + replacement : src}")
     end
     html = html.gsub(/(href|src)="\/(?!\/)/) { %(#{Regexp.last_match(1)}="#{url}/) }
+    # Medium has two heading levels, which its own markup writes as <h3> and
+    # <h4>: shift the blog's <h2>/<h3> (and below) to them and drop the ids.
+    html = html.gsub(%r{<(/?)h([2-6])(?:\s[^>]*)?>}) do
+      level = [Regexp.last_match(2).to_i + 1, 4].min
+      "<#{Regexp.last_match(1)}h#{level}>"
+    end
     # Medium imports images most reliably as <figure><img><figcaption>, the
     # markup it uses itself: keep only src and alt, and turn the <em> line that
     # follows an image into its caption.
