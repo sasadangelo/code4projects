@@ -377,7 +377,7 @@ The `~` is the CSS **general sibling combinator**: it selects `nav ul` when `.dr
 
 After all Part 2 lessons, the project structure looks like this:
 
-```
+```text
 lesson-19/
 ├── index.html
 ├── second_page.html

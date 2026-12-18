@@ -139,7 +139,7 @@ services:
 ```
 
 Add to `.gitignore`:
-```
+```text
 .env
 .env.secrets
 *.env

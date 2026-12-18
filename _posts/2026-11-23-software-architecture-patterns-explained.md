@@ -367,7 +367,7 @@ In this article we covered:
 - microservices, their roots in SOA, their real costs, and where serverless fits;
 - hybrid architectures, microkernel and pipeline styles, and how to choose from your requirements.
 
-The [next article]({{ site.baseurl }}/layered-architecture-in-practice/) starts the deep dives with layered architecture in practice: layer rules, strict and relaxed layering, and the trade-offs between packaging by layer, by feature, and by component.
+The next article will start the deep dives with layered architecture in practice: layer rules, strict and relaxed layering, and the trade-offs between packaging by layer, by feature, and by component.
 
 ---
 

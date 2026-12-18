@@ -16,7 +16,7 @@ tags:
 
 In this article, I am going to talk about Amazon Elastic Block Storage (EBS) and Elastic File Storage (EFS). **Storage** is the second most important service category in AWS after Compute. AWS supports three Storage categories: **Block**, **File**, and **Object Storage**. Object Storage will be the subject of a future article.
 
-### Amazon EBS Service
+## Amazon EBS Service
 
 The AWS EBS service allows you to create **network-attached volumes** for your EC2 instance. Since it uses the network to communicate with the Compute node there could be a bit of latency. The word Elastic means that it is possible to **scale up or down the volume size depending on needs**. By default, the EC2 instance uses one EBS volume as a root filesystem. You can decide if it should persist after the EC2 instance termination using the **delete on termination** attribute.
 

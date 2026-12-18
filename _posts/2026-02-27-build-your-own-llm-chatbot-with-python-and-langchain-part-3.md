@@ -2,6 +2,7 @@
 layout: post
 author: sasadangelo
 title: "Build Your Own Chatbot with Python and LangChain: Retrieval-Augmented Generation (RAG)"
+seo_title: "LangChain Chatbot in Python: Retrieval-Augmented Generation"
 slug: build-your-own-llm-chatbot-with-python-and-langchain-part-3
 post_series_id:
   - llm-chatbot-langchain

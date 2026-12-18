@@ -12,9 +12,6 @@ categories:
   - "DevOps"
 ---
 
-# The Hidden Challenges of Git: Lessons from Working in Large Projects
-_Posted on **{{ page.date | date_to_string }}**_
-
 ![The Hidden Challenges of Git: Lessons from Working in Large Projects]({{ site.baseurl }}/assets/img/hidden-challenges-of-git-lessons-from-large-projects-hero.svg){:width="760" height="400" .responsive_img}
 
 ## Introduction

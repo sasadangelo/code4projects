@@ -18,7 +18,7 @@ tags:
 
 This is the seventh article of the [Android Game Programming]({{ site.baseurl }}/android-game-programming/) series. In this article, I will introduce a basic android programming concept: the **activity lifecycle**.
 
-### What is an Activity?
+## What is an Activity?
 
 Activity is one of the Android programming key concepts. It allows the user to interact with an application, such as making a phone call, take a picture, send an email, or view a map.
 

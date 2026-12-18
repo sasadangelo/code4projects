@@ -170,7 +170,7 @@ docker build -t my-nginx:1.0 .
 
 You will see output like:
 
-```
+```text
  => CACHED [1/2] FROM docker.io/library/nginx:alpine
  => CACHED [2/2] COPY html /usr/share/nginx/html
 ```

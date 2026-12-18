@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "Beyond Push and Pull: Understanding Git's Core Concepts to Avoid Common Pitfalls"
+seo_title: "Git Core Concepts: Beyond Push and Pull"
 post_series_id: getting-started-with-git
 date: 2025-09-13
 author: sasadangelo
@@ -11,9 +12,6 @@ categories:
   - "Programming"
   - "DevOps"
 ---
-
-# Beyond Push and Pull: Understanding Git's Core Concepts to Avoid Common Pitfalls
-_Posted on **{{ page.date | date_to_string }}**_
 
 ![Beyond Push and Pull: Understanding Git's Core Concepts to Avoid Common Pitfalls]({{ site.baseurl }}/assets/img/beyond-push-and-pull-understanding-git-core-concepts-hero.svg){:width="760" height="400" .responsive_img}
 

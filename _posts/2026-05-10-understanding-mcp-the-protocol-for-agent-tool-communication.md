@@ -125,7 +125,7 @@ The full source code for this project is available at [github.com/sasadangelo/fi
 
 The project structure follows the conventions described in [How to Set Up Your Next Python Project](https://medium.com/stackademic/how-to-set-up-your-first-python-project-ea05be1f2464). We use `uv` as the package manager and `pyproject.toml` as the single source of truth.
 
-```
+```text
 filesystem-mcp/
 ├── src/
 │   └── filesystem_mcp/
@@ -437,21 +437,21 @@ Let us trace a single `read_file` call end-to-end to make the protocol concrete.
 
 **1. Capability negotiation (at startup)**
 
-```
+```text
 Client → Server:  { "method": "initialize", "params": { "protocolVersion": "2024-11-05", ... } }
 Server → Client:  { "result": { "serverInfo": { "name": "filesystem-mcp" }, "capabilities": { "tools": {} } } }
 ```
 
 **2. Tool discovery**
 
-```
+```text
 Client → Server:  { "method": "tools/list" }
 Server → Client:  { "result": { "tools": [ { "name": "read_file", ... }, ... ] } }
 ```
 
 **3. Tool invocation**
 
-```
+```text
 Client → Server:  { "method": "tools/call", "params": { "name": "read_file", "arguments": { "path": "hello.txt" } } }
 Server → Client:  { "result": { "content": [ { "type": "text", "text": "Hello from MCP" } ] } }
 ```

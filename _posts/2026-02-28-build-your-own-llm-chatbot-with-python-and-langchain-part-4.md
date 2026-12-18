@@ -2,6 +2,7 @@
 layout: post
 author: sasadangelo
 title: "Build Your Own Chatbot with Python and LangChain: Web UI with Streamlit"
+seo_title: "LangChain Chatbot in Python: Web UI with Streamlit"
 slug: build-your-own-llm-chatbot-with-python-and-langchain-part-4
 post_series_id:
   - llm-chatbot-langchain

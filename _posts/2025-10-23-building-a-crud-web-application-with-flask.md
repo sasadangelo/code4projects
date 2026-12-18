@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "Building a CRUD Web Application with Flask: Three-Tier Architecture with SQLAlchemy and Pydantic"
+seo_title: "Flask CRUD App: Three-Tier Architecture with SQLAlchemy"
 post_series_id: modern-python-application
 date: 2025-10-23
 author: sasadangelo

@@ -38,7 +38,9 @@
     <!-- End of the Custom JavaScripts -->
 
     {% feed_meta %}
-    {% seo title=false %}
+    {% comment %} Posts get their BlogPosting from json-ld-post.html: drop the one jekyll-seo-tag writes last {% endcomment %}
+    {% capture seo_tags %}{% seo title=false %}{% endcapture %}
+    {% if page.layout == 'post' %}{{ seo_tags | split: '<script type="application/ld+json">' | first }}{% else %}{{ seo_tags }}{% endif %}
     {% comment %} jekyll-seo-tag doesn't emit these two Twitter tags {% endcomment %}
     {% assign twitter_description = page.description | default: page.excerpt | default: site.description | strip_html | normalize_whitespace | strip %}
     <meta name="twitter:description" content="{{ twitter_description | escape }}" />

@@ -139,7 +139,7 @@ For long-running tasks, the executor uses an **EventQueue** to stream progress u
 
 This allows clients to receive real-time updates like:
 
-```
+```text
 Task created: task_123
 Status: working
 Progress: Analyzing document...
@@ -230,7 +230,7 @@ Let's walk through a concrete example of how agents discover and communicate.
 
 Agent A wants to use Agent B's capabilities. It fetches Agent B's agent card:
 
-```
+```http
 GET https://agent-b.example.com/.well-known/agent.json
 ```
 
@@ -280,7 +280,7 @@ Agent B's Protocol Layer receives the request and passes it to the Agent Executo
 
 The agent processes the request. If it's quick, it responds immediately. If it takes time, it updates the task status to `working` and streams progress:
 
-```
+```text
 Event: task.status
 Data: {"task_id": "task_123", "status": "working"}
 

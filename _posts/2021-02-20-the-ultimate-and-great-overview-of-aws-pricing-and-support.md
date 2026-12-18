@@ -15,7 +15,7 @@ tags:
 
 In this article, I want to show my understanding of AWS Pricing and Support. We will discuss the Amazon policies about pricing and the tool and services that help customers optimize costs and have them under control.
 
-### Introduction to the AWS Pricing
+## Introduction to the AWS Pricing
 
 Amazon Web Services platform uses a **“Pay as You Go”** pricing model. This means you only pay for the AWS resources you use and only for the time period you use them.
 

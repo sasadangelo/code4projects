@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "Testing FastAPI in Practice: Unit and Integration Tests for a Real Feature"
+seo_title: "Testing FastAPI in Practice: Unit and Integration Tests"
 post_series_id:
   - modern-python-application
   - building-rest-apis
@@ -477,7 +478,7 @@ In this article we covered:
 
 This article closes the FastURL implementation arc. The project now has a domain model, a layered architecture, async I/O, background inspection, a consistent error contract, and a test suite that runs offline in a third of a second, on SQLite or PostgreSQL, behind the 85% [coverage gate]({{ site.baseurl }}/testing-python-applications-with-pytest-patterns-for-real-code/).
 
-The [next article]({{ site.baseurl }}/api-design-requests-and-responses/) returns to API design, with the decisions that the first FastURL version left open: when to use path, query, body, or header parameters, how to paginate a collection, and how to version an API without breaking its clients.
+The next article will return to API design, with the decisions that the first FastURL version left open: when to use path, query, body, or header parameters, how to paginate a collection, and how to version an API without breaking its clients.
 
 ---
 

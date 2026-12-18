@@ -2196,6 +2196,30 @@
     strategy, the workflow cycle with the human steps, Jekyll, onboarding, links to the docs.
   distributed:
     medium: false
+    substack: true
+    twitter: true
+    linkedin: false
+    instagram: false
+    facebook: false
+- id: pheidippides-ai-running-coach
+  title: "Pheidippides: Building a Team of AI Running Coaches with Claude Code for a 5K and a 10K"
+  status: idea
+  category: Artificial Intelligence
+  series: generative-and-agentic-ai
+  notes: >
+    Approved by /montaigne:idea on 2026-12-18 (13/15). Engineering angle only, not running advice:
+    Pheidippides (github.com/sasadangelo/running-coach-ai, site sasadangelo.github.io/pheidippides),
+    a running coach agent with a health coach and a strength coach in their own subagents, fed by
+    Garmin Connect data through the platform-sync skill. Design rule "health first, performance
+    second": the guardrails that keep the AI from overtraining. Make it different from the Montaigne
+    post with the multi-agent team (supervisor pattern, a case study for multi-agent-design-patterns),
+    the data pipeline and measured outcomes. Be explicit that the sports science is an N=1 experiment.
+    Possible 3-part arc: (1) architecture of the coach team, (2) Garmin sync and metrics (idempotent
+    ingestion, anti-corruption layer), (3) results after the CorriFregene 10K (2027-02-14) and the
+    Acea 5K (2027-03-13): write part 3 after the races. Place it before the Montaigne article in the
+    series (Montaigne always stays last).
+  distributed:
+    medium: false
     substack: false
     twitter: false
     linkedin: false

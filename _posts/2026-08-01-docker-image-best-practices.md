@@ -73,7 +73,7 @@ Environment variables are the standard way to make an image configurable at runt
 
 ### Add a .dockerignore
 
-```
+```text
 .git
 node_modules
 *.md

@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "From Requirements to Architecture: Lean Requirements with Personas and Scenarios"
+seo_title: "Lean Requirements with Personas and Scenarios"
 post_series_id:
   - modern-python-application
   - software-architecture-patterns

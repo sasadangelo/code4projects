@@ -19,7 +19,7 @@ In Android applications, Java code calls internal project elements such as XML f
 
 In [this article]({{ site.baseurl }}/how-to-create-an-android-application/), we have seen what the subfolders of the **res** directory are and what information they contain. Here we want to understand how to manage the application resources and how to use them in the code. In conclusion, we will see another mechanism of file management: the **assets**. All images and sounds of our video game will be put in an assets folder and loaded into memory using the Android Asset Management mechanisms.
 
-### How to invoke Resources
+## How to invoke Resources
 
 Resources are compiled in a binary format and indexed using a unique ID. These IDs are stored in a Java class, named R, auto-generated at each modification and visible in the folder of the Android project. The code:
 
@@ -40,7 +40,7 @@ For example, the resource of type string and name appname can be retrieved, in 
 <string android:name="appname">Hello world!</string>
     {% endhighlight %}
 
-### Make game multi-devices using the Resources
+## Make game multi-devices using the Resources
 
 The hardware fragmentation in the Android world remains one of the most difficult obstacles to overcome for the programmer. In this, resources play a very important role. Observing a typical Android project we can see that among the internal folders to **res** some appear with “canonical” names (menu, values, layout) and others with “modified” names (drawable-hdpi, drawable-mdpi but also values v14, values-v11, etc.).
 
@@ -52,7 +52,7 @@ This is because to the folder name you can append a suffix that represents the c
 
 The images deserve a special mention. The modifiers applied to drawable folders (ldpi, mdpi, hdpi, and so on) are some of the acronyms that identify the densities of the displays. This density concept represents the number of pixels per physical area of the screen. Programming for Android, it is good to abandon the habit of measuring in pixels, using the dp (Density-Independent Pixel) as a unit of measurement of the graphic elements, a sort of “virtual” pixel independent of the density of the display that keeps intact the proportions between the elements of the layout as the density changes.
 
-### Assets
+## Assets
 
 The official documentation lists all the resources type that can be used. There is also a resource “raw” type that can be placed in the **res/raw** folder. You can place there everything that does not fit in other folders. As an alternative to raw resources, there are the assets. These are outside the resource mechanism and must be stored in the project folder of the same name. They are neither compiled in binary nor labeled with a unique ID. Their use by the application will take place through a stream that can be requested to a Java class named _AssetManager_.
 

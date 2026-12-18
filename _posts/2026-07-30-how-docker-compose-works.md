@@ -51,7 +51,7 @@ We will rebuild the two-container application from the networking article using 
 
 ### Project structure
 
-```
+```text
 my-app/
 ├── docker-compose.yml
 ├── frontend/

@@ -2,6 +2,7 @@
 layout: post
 author: sasadangelo
 title: "Build Your Own Chatbot with Python and LangChain: Architecture and Core Setup"
+seo_title: "LangChain Chatbot in Python: Architecture and Setup"
 slug: build-your-own-llm-chatbot-with-python-and-langchain-part-1
 post_series_id:
   - llm-chatbot-langchain

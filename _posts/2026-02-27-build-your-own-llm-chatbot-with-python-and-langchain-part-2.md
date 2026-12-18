@@ -2,6 +2,7 @@
 layout: post
 author: sasadangelo
 title: "Build Your Own Chatbot with Python and LangChain: Memory, Parameters, and Logging"
+seo_title: "LangChain Chatbot in Python: Memory and Logging"
 slug: build-your-own-llm-chatbot-with-python-and-langchain-part-2
 post_series_id:
   - llm-chatbot-langchain
@@ -370,7 +371,7 @@ The `SummaryMemoryStrategy` works by:
 
 The final message structure is:
 
-```
+```text
 [System Instructions]
 [Summary of Previous Interactions]
 [Latest Human Message]
