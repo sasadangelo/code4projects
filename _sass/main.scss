@@ -702,7 +702,8 @@ header {
   color: #2a5a9a;
 }
 
-#post-content table {
+#post-content table,
+#page-content table {
   border-collapse: collapse;
   width: 100%;
   margin: 1.5em 0;
@@ -712,24 +713,29 @@ header {
 }
 
 #post-content table th,
-#post-content table td {
+#post-content table td,
+#page-content table th,
+#page-content table td {
   border: 1px solid #d0d7de;
   padding: 8px 12px;
   text-align: left;
   vertical-align: top;
 }
 
-#post-content table th {
+#post-content table th,
+#page-content table th {
   background-color: #f0f4ff;
   font-weight: 700;
   color: #1a3d6e;
 }
 
-#post-content table tr:nth-child(even) {
+#post-content table tr:nth-child(even),
+#page-content table tr:nth-child(even) {
   background-color: #f7f9fc;
 }
 
-#post-content table tr:hover {
+#post-content table tr:hover,
+#page-content table tr:hover {
   background-color: #eef2fb;
 }
 
