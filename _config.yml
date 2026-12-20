@@ -104,3 +104,4 @@ plugins:
 exclude:
   - utility
   - resources/
+  - README.md

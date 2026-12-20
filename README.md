@@ -2,7 +2,7 @@
 
 **Code4Projects** is a technical blog by [Salvatore D'Angelo](https://www.linkedin.com/in/salvatore-d-angelo-0321851/) — a software professional with 30+ years of experience. The blog covers Cloud, Virtualization, AI/LLM, DevOps, Programming, and Software Engineering, written from hands-on practice rather than theory.
 
-🌐 **Live site:** [sasadangelo.github.io/code4projects](https://sasadangelo.github.io/code4projects/)
+🌐 **Live site:** [code4projects.org](https://code4projects.org/)
 
 ---
 
