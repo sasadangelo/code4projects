@@ -15,7 +15,7 @@ tags:
   - python
 ---
 
-![Build Your Own Chatbot with Python and LangChain: Retrieval-Augmented Generation (RAG)]({{ site.baseurl }}/assets/img/llm-chatbot-part3.png)
+![Build Your Own Chatbot with Python and LangChain: Retrieval-Augmented Generation (RAG)]({{ site.baseurl }}/assets/img/llm-chatbot-part3.png){:width="600" height="400" .responsive_img}
 
 ## Introduction
 

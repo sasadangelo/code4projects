@@ -13,7 +13,7 @@ post_series_id:
   - generative-and-agentic-ai
 ---
 
-![Understanding A2A: The Protocol for Agent Collaboration]({{ site.baseurl }}/assets/img/a2a-protocol-agent-collaboration.png)
+![Understanding A2A: The Protocol for Agent Collaboration]({{ site.baseurl }}/assets/img/a2a-protocol-agent-collaboration.png){:width="600" height="335" .responsive_img}
 
 ## Introduction
 

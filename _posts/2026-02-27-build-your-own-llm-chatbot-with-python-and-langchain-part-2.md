@@ -15,7 +15,7 @@ tags:
   - python
 ---
 
-![Build Your Own Chatbot with Python and LangChain: Memory, Parameters, and Logging]({{ site.baseurl }}/assets/img/llm-chatbot-part2.png)
+![Build Your Own Chatbot with Python and LangChain: Memory, Parameters, and Logging]({{ site.baseurl }}/assets/img/llm-chatbot-part2.png){:width="600" height="400" .responsive_img}
 
 ## Introduction
 

@@ -15,7 +15,7 @@ tags:
   - python
 ---
 
-![Build Your Own Chatbot with Python and LangChain: Web UI with Streamlit]({{ site.baseurl }}/assets/img/llm-chatbot-part4.png)
+![Build Your Own Chatbot with Python and LangChain: Web UI with Streamlit]({{ site.baseurl }}/assets/img/llm-chatbot-part4.png){:width="600" height="400" .responsive_img}
 
 ## Introduction
 

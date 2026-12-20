@@ -15,7 +15,7 @@ post_series_id:
   - generative-and-agentic-ai
 ---
 
-![Understanding MCP: The Protocol for Agent-Tool Communication]({{ site.baseurl }}/assets/img/understanding-mcp-protocol.png)
+![Understanding MCP: The Protocol for Agent-Tool Communication]({{ site.baseurl }}/assets/img/understanding-mcp-protocol.png){:width="600" height="328" .responsive_img}
 
 ## Introduction
 

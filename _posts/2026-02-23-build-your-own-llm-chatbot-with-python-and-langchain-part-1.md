@@ -15,7 +15,7 @@ tags:
   - python
 ---
 
-![Build Your Own Chatbot with Python and LangChain: Architecture and Core Setup]({{ site.baseurl }}/assets/img/llm-chatbot-part1.png)
+![Build Your Own Chatbot with Python and LangChain: Architecture and Core Setup]({{ site.baseurl }}/assets/img/llm-chatbot-part1.png){:width="600" height="900" .responsive_img}
 
 ## Introduction
 
