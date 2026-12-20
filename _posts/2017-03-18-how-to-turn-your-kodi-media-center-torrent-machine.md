@@ -47,7 +47,7 @@ Configure in your Torrnado app the server to connect to. Enter the server IP add
 
 ## Install apps for Torrent Search on your Android phone
 
-Here I suggest installing a [Torrent Search Revolution](https://play.google.com/store/apps/details?id=torrent.search.revolution). Whenever you search something and you find what you are looking for, these apps allow you to download torrent link or magnet link. If possible, choose the magnet link so that Torrnado will open automatically simplifying the download.
+Here I suggest installing a Torrent Search Revolution. Whenever you search something and you find what you are looking for, these apps allow you to download torrent link or magnet link. If possible, choose the magnet link so that Torrnado will open automatically simplifying the download.
 
 ## Configure Transmission
 

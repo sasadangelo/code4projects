@@ -247,4 +247,4 @@ Setting up a Python project is much more than just installing dependencies and w
 
 A clean environment, a consistent style, meaningful tests, and a solid Git strategy are the cornerstones of professional Python development. Once these foundations are in place, you can focus on what really matters — delivering value through great code.
 
-If you found this article useful, consider using the [python-boilerplate](https://github.com/sasadangelo/python-boilerplate) template as a starting point for your next project and adapting it to your team's workflow.
+If you found this article useful, consider using the [python-blueprint](https://github.com/sasadangelo/python-blueprint) template as a starting point for your next project and adapting it to your team's workflow.

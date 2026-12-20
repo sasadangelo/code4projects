@@ -29,7 +29,7 @@ The Singleton is one of the simplest and most well-known pattern. The goal of th
 
 This [page contains a good introduction](https://www.journaldev.com/1377/java-singleton-design-pattern-best-practices-examples#lazy-initialization) to the pattern that I suggest you read. In my career, I used these patterns a lot of time. I usually used the [lazy singleton version](https://github.com/sasadangelo/designpatterns/blob/master/singleton/src/main/java/org/code4projects/designpatterns/LazySingleton.java) that is considered the default implementation, only when multiple threads access to it I used the [thread safe version](https://github.com/sasadangelo/designpatterns/blob/master/singleton/src/main/java/org/code4projects/designpatterns/ThreadSingleton.java).
 
-In your first video game, Droids a Tetris clone, you will use this pattern for the class [DroidWorld](https://github.com/sasadangelo/Droids/blob/master/app/src/main/java/org/androidforfun/droids/model/DroidsWorld.java) that is the entry point for our video game model (see Model Control View pattern below).
+In your first video game, Droids a Tetris clone, you will use this pattern for the class [DroidWorld](https://github.com/sasadangelo/Droids/blob/4f561b7e09c12140f4053def74e73767135ec49b/app/src/main/java/org/androidforfun/droids/model/DroidsWorld.java) that is the entry point for our video game model (see Model Control View pattern below).
 
 ## State Pattern
 
@@ -61,7 +61,7 @@ When the application on the Android system startup the manifest file will refere
 
 This is an architectural pattern firstly created for web applications. The idea behind this pattern is to separate the classes that represent the data (Model) from those that represent the user interface (View) and the one that controls the behavior of the application(Controller).
 
-To do this in the code you will [find two packages](https://github.com/sasadangelo/Droids/tree/master/app/src/main/java/org/androidforfun): *org.androidforfun.droids.view* and *org.androidforfun.droids.model*. The first contains both the View part and the Controller part (it would make sense to separate these two parts in two different packages in the future), while the second contains the model part. The idea is that a video game can be, in this way, easily implemented on another platform, such as a java swing, by simply changing the View and Controller part and leaving the Model unchanged.
+To do this in the code you will [find two packages](https://github.com/sasadangelo/Droids/tree/4f561b7e09c12140f4053def74e73767135ec49b/app/src/main/java/org/androidforfun): *org.androidforfun.droids.view* and *org.androidforfun.droids.model*. The first contains both the View part and the Controller part (it would make sense to separate these two parts in two different packages in the future), while the second contains the model part. The idea is that a video game can be, in this way, easily implemented on another platform, such as a java swing, by simply changing the View and Controller part and leaving the Model unchanged.
 
 ## Game Loop
 

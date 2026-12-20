@@ -34,7 +34,7 @@ This article is part of the [Modern Python Application]({{ site.baseurl }}/how-t
 
 ## The Project: An Async News Aggregator
 
-The aggregator in this article is based on the `news.py` module from the open-source [Alfred project](https://github.com/sasadangelo/alfred/blob/main/src/alfred/news.py) — a personal assistant that fetches daily news and delivers it via WhatsApp. The article walks through the same patterns the real module uses, introducing them one step at a time. The final section points out where the production code goes further.
+The aggregator in this article is based on the `news.py` module from the open-source [Alfred project](https://github.com/sasadangelo/alfred/blob/1937c1d478aed3986a98ecbbdd4fe7bc8038909e/src/alfred/news.py) — a personal assistant that fetches daily news and delivers it via WhatsApp. The article walks through the same patterns the real module uses, introducing them one step at a time. The final section points out where the production code goes further.
 
 The aggregator fetches headlines from five RSS sources — the same default feeds configured in Alfred:
 
@@ -308,7 +308,7 @@ def format_news(results: dict[str, list[dict]]) -> str:
 
 ## The Complete Aggregator
 
-Putting all the pieces together — this is the full [`news.py`](https://github.com/sasadangelo/alfred/blob/main/src/alfred/news.py) module from Alfred, with `DEFAULT_FEEDS` hardcoded for readability:
+Putting all the pieces together — this is the full [`news.py`](https://github.com/sasadangelo/alfred/blob/1937c1d478aed3986a98ecbbdd4fe7bc8038909e/src/alfred/news.py) module from Alfred, with `DEFAULT_FEEDS` hardcoded for readability:
 
 ```python
 # news.py

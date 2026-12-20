@@ -18,7 +18,7 @@ This is the third article of the [Getting started with Cloud Computing]({{ site.
 
 How explained in the [previous article]({{ site.baseurl }}/introduction-to-the-ibm-cloud-platform/), IBM Cloud allows you to deploy your application written in programming languages like Java, Ruby, Node.js, Javascript, and others.
 
-For this experiment, [I forked a Node.js project](https://github.com/zhongdeliu/multiplayer-tetris) on the Internet and modified it to make it IBM Cloud-ready. To make things funnier I chose a Tetris clone as an example. Here you can download [my version of the game](https://github.com/sasadangelo/multiplayer-tetris).
+For this experiment, [I forked a Node.js project](https://github.com/zhongdeliu/multiplayer-tetris) on the Internet and modified it to make it IBM Cloud-ready. To make things funnier I chose a Tetris clone as an example. Here you can download [my version of the game](https://github.com/zhongdeliu/multiplayer-tetris).
 
 ![Tetris]({{ site.baseurl }}/wp-content/uploads/2019/01/Tetris.png){:width="450" height="395" .responsive_img}
 

@@ -140,7 +140,7 @@ A Security Group is like a built-in firewall for your virtual servers to give yo
 
 ![AWS Security Group Example]({{ site.baseurl }}/wp-content/uploads/2021/03/AWS-Security-Group-Example.png){:width="450" height="99" .responsive_img}
 
-_Photo from [http://progressivecoder.com](http://progressivecoder.com/understanding-aws-security-groups-and-best-practices-to-use-them/)_
+_Photo from progressivecoder.com_
 
 By default, only port 22 is accessible via SSH using keys for authentication. For outgoing traffic, by default, there is one rule that allows all kinds of traffic. You can allow additional incoming traffic by adding new rules in whitelist mode (there are only ALLOW rules). At the same time, you can restrict the outgoing traffic by removing the default rule and allowing only specific traffic. In each rule you can define:
 

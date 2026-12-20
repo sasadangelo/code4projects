@@ -118,6 +118,6 @@ You’ll see your KODI Media Files on Mac:
 
 ## How to view your files from Android devices
 
-To browse files hosted on my KODI Media Center from my Android devices, I use the [File Manager](https://play.google.com/store/apps/details?id=com.asus.filemanager&hl=it) app. To access to remote files you can go to Menu -> Network Storage -> Network Resource and click on your OSMC system. From there you can browse your files as shown in the following photo.
+To browse files hosted on my KODI Media Center from my Android devices, I use the File Manager app. To access to remote files you can go to Menu -> Network Storage -> Network Resource and click on your OSMC system. From there you can browse your files as shown in the following photo.
 
 ![Samba File Manager]({{ site.baseurl }}/wp-content/uploads/2017/10/Samba_File_Manager.png){:width="450" height="456" .responsive_img}

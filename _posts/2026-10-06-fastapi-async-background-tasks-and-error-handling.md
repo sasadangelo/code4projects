@@ -88,7 +88,7 @@ async def create_link(
 
 ### The shared `httpx.AsyncClient`
 
-The background inspection needs an HTTP client, and that client lives in `app.state`. Creating a new `httpx.AsyncClient` per request is the most common mistake in async FastAPI code: each new client opens a fresh connection pool, establishes a TCP handshake, and discards both when the request ends. With any meaningful traffic, you get hundreds of redundant connections per second. The [httpx docs on connection pooling](https://www.python-httpx.org/advanced/connection-pools/) explain the mechanics in detail.
+The background inspection needs an HTTP client, and that client lives in `app.state`. Creating a new `httpx.AsyncClient` per request is the most common mistake in async FastAPI code: each new client opens a fresh connection pool, establishes a TCP handshake, and discards both when the request ends. With any meaningful traffic, you get hundreds of redundant connections per second. The [httpx docs on connection pooling](https://www.python-httpx.org/advanced/clients/) explain the mechanics in detail.
 
 The right pattern is one shared client per application, created at startup and closed at shutdown. FastAPI's `lifespan` context manager is exactly the right place for it:
 
