@@ -123,7 +123,7 @@ The full source code for this project is available at [github.com/sasadangelo/fi
 
 ### Step 1 — Project Setup
 
-The project structure follows the conventions described in [How to Set Up Your Next Python Project](https://medium.com/stackademic/how-to-set-up-your-first-python-project-ea05be1f2464). We use `uv` as the package manager and `pyproject.toml` as the single source of truth.
+The project structure follows the conventions described in [How to Set Up Your Next Python Project]({{ site.baseurl }}/how-to-set-up-your-next-python-project/). We use `uv` as the package manager and `pyproject.toml` as the single source of truth.
 
 ```text
 filesystem-mcp/

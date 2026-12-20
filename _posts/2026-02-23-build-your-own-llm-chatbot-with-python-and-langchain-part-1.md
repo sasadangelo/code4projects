@@ -214,7 +214,7 @@ Dependency management, separation between production and development dependencie
 
 For dependency management, I recommend using `uv`, which provides fast and deterministic environment resolution.
 
-I have already covered proper Python project setup in detail in [this article](https://medium.com/stackademic/how-to-set-up-your-next-python-project-ea05be1f2464). The project used in this tutorial is based on the [following blueprint](https://github.com/sasadangelo/python-blueprint).
+I have already covered proper Python project setup in detail in [this article]({{ site.baseurl }}/how-to-set-up-your-next-python-project/). The project used in this tutorial is based on the [following blueprint](https://github.com/sasadangelo/python-blueprint).
 
 If you want to understand the full setup (dependencies, tooling, configuration, project layout), please refer to that article.
 
@@ -240,7 +240,7 @@ See the [full example here](https://github.com/sasadangelo/langchain-tutorials/b
 - Non-secret configuration → loaded from `config.yaml`
 - Secrets (API keys, etc.) → loaded from `.env`
 
-Configuration loading and validation are handled using Pydantic Settings, which I previously covered in detail [in this article](https://medium.com/python-in-plain-english/managing-application-configuration-in-python-with-pydantic-settings-c8c8694620c8). At application startup:
+Configuration loading and validation are handled using Pydantic Settings, which I previously covered in detail [in this article]({{ site.baseurl }}/managing-application-configuration-in-python-with-pydantic-settings/). At application startup:
 
 - The configuration is loaded
 - Values are validated

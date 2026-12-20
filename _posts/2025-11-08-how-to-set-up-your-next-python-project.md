@@ -221,11 +221,11 @@ However, in medium to large teams, the real challenge isn't choosing Git — it'
 
 The root cause is that Git is used as a list of commands rather than understood as a data model. Knowing how commits, branches, and references actually work makes all the difference. I explored this in detail in this guide:
 
-👉 [Beyond Push and Pull: Understanding Git's Core Concepts to Avoid Common Pitfalls](https://medium.com/stackademic/beyond-push-and-pull-understanding-gits-core-concepts-to-avoid-common-pitfalls-abc123)
+👉 [Beyond Push and Pull: Understanding Git's Core Concepts to Avoid Common Pitfalls]({{ site.baseurl }}/beyond-push-and-pull-understanding-git-core-concepts/)
 
 Once you grasp Git's internals, defining an effective Git workflow becomes much simpler. My recommended approach for structuring branches, managing releases, and improving collaboration is described here:
 
-👉 [The Hidden Challenges of Git: Lessons from Working in Large Projects](https://medium.com/stackademic/the-hidden-challenges-of-git-lessons-from-working-in-large-projects-def456)
+👉 [The Hidden Challenges of Git: Lessons from Working in Large Projects]({{ site.baseurl }}/hidden-challenges-of-git-lessons-from-large-projects/)
 
 ---
 

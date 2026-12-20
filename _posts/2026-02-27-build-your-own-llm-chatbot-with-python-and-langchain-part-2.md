@@ -88,7 +88,7 @@ Now, each response is generated with full awareness of the previous interaction.
 
 To build a production-ready service, logging is not optional. A serious application must include structured and configurable logging to ensure traceability, debugging capability, and operational visibility.
 
-In the [Lesson 5](https://github.com/sasadangelo/langchain-tutorials/tree/main/lesson-5), we introduce logging using **Loguru**, following the [architecture and principles already described in this article](https://medium.com/@sasadangelo/logging-in-a-flask-application-with-loguru-7ab3d79fb4da).
+In the [Lesson 5](https://github.com/sasadangelo/langchain-tutorials/tree/main/lesson-5), we introduce logging using **Loguru**, following the [architecture and principles already described in this article]({{ site.baseurl }}/logging-in-a-flask-application-with-loguru/).
 
 The logging module described there is integrated into our project as **core/log.py**, you can find the source code [here](https://github.com/sasadangelo/langchain-tutorials/blob/main/lesson-5/src/core/log.py).
 

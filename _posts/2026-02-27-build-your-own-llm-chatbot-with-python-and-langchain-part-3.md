@@ -241,8 +241,8 @@ These classes provide a uniform interface so that new data sources can be added 
 
 To populate the vector database, we provide a DataWeave CLI built with argparse. It supports PDF files and Wikipedia pages as data sources. For reference on building Python CLIs, see:
 
-- [Building a Python Command Line Interface (CLI) with the Command Pattern](https://medium.com/stackademic/building-a-python-command-line-interface-cli-with-the-command-pattern-f531b5d2a0fa)
-- [Building a Python CLI with Click: A Cleaner Approach to the Command Pattern](https://medium.com/python-in-plain-english/building-a-python-cli-with-click-a-cleaner-approach-to-the-command-pattern-c6c80c9c8263)
+- [Building a Python Command Line Interface (CLI) with the Command Pattern]({{ site.baseurl }}/building-a-python-cli-with-the-command-pattern/)
+- [Building a Python CLI with Click: A Cleaner Approach to the Command Pattern]({{ site.baseurl }}/building-a-python-cli-with-click-a-cleaner-approach-to-the-command-pattern/)
 
 **CLI Example**:
 
