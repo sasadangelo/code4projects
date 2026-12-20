@@ -1,5 +1,6 @@
 ---
 layout: post
+published: false  # retired 2026-12-20: Bluemix was discontinued, the steps no longer work
 author: sasadangelo
 title: How to deploy your first application on IBM Cloud
 description: "Deploy your first application on IBM Cloud step by step: make a Node.js app cloud-ready, run it locally, and deploy it with the CLI or with Eclipse."

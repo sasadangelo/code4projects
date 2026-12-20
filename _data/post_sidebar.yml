@@ -169,8 +169,6 @@
     link: /getting-started-with-cloud-computing/
   - name: Introduction to the IBM Cloud platform
     link: /introduction-to-the-ibm-cloud-platform/
-  - name: How to deploy your first application on IBM Cloud
-    link: /how-to-deploy-your-first-application-on-ibm-cloud/
 - post_series_id: getting-started-with-amazon-web-services
   post_series_title: Getting started with Amazon Web Services (AWS)
   post_series:

@@ -1,5 +1,6 @@
 ---
 layout: post
+published: false  # retired 2026-12-20: the author no longer covers BOSH
 author: sasadangelo
 title: BOSH for Beginners
 slug: bosh-for-beginners

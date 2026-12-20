@@ -350,7 +350,8 @@
     facebook: false
 - id: how-to-deploy-your-first-application-on-ibm-cloud
   title: How to deploy your first application on IBM Cloud
-  status: published
+  status: retired
+  notes: Unpublished on 2026-12-20, Bluemix was discontinued and the steps no longer work.
   category: Cloud
   series: getting-started-with-cloud-computing
   scheduled: '2019-01-23'
@@ -364,7 +365,8 @@
     facebook: false
 - id: bosh-for-beginners
   title: BOSH for Beginners
-  status: published
+  status: retired
+  notes: Unpublished on 2026-12-20, the author no longer covers BOSH.
   category: Cloud
   scheduled: '2019-06-02'
   slug: bosh-for-beginners
