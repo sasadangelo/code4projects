@@ -2,6 +2,7 @@
 layout: post
 author: sasadangelo
 title: A Step by step Amazon Relational Database Service tutorial
+seo_title: "Amazon RDS Tutorial: Create a MySQL Database Step by Step"
 post_series_id: getting-started-with-amazon-web-services
 slug: a-step-by-step-amazon-relational-database-service-tutorial
 image: /wp-content/uploads/rds-logo.png
