@@ -5,7 +5,7 @@ title: Amazon Well Architected Framework and its 5 Pillars
 post_series_id: getting-started-with-amazon-web-services
 slug: amazon-well-architected-framework
 image: /wp-content/uploads/2021/02/Amazon-Well-Architected-Framework.png
-excerpt: In this article, I would like to give you a brief introduction to Kubernetes and how to deploy applications on it.
+excerpt: "The AWS Well-Architected Framework pillar by pillar: the design principles and areas of security, reliability, performance efficiency, cost optimization and operational excellence."
 categories: Cloud
 tags:
   - aws

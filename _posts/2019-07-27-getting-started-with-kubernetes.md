@@ -5,7 +5,7 @@ title: Getting Started with Kubernetes
 post_series_id: getting-started-with-kubernetes
 slug: getting-started-with-kubernetes
 image: /wp-content/uploads/2019/06/Kubernetes.png
-excerpt: In this article, I would like to give you a brief introduction to Kubernetes and how to deploy applications on it.
+excerpt: "A first look at Kubernetes: how a cluster is built, its components and resources, and how Pods, ReplicaSets, Deployments, Services and ConfigMaps run containerized applications."
 categories:
 - Cloud
 - DevOps

@@ -5,7 +5,7 @@ title: How Amazon Web Services Security and Compliance works
 post_series_id: getting-started-with-amazon-web-services
 slug: how-amazon-web-services-security-and-compliance-works
 image: /wp-content/uploads/2021/02/aws-security-mini.png
-excerpt: In this article, I would like to give you a brief introduction to Kubernetes and how to deploy applications on it.
+excerpt: "How AWS keeps your cloud secure and compliant: the shared responsibility model, network security, IAM, Amazon Inspector, and AWS Shield against DDoS attacks, explained for beginners."
 categories: Cloud
 tags:
   - aws

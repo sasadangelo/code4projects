@@ -5,7 +5,7 @@ title: Amazon Integrated Services (part 2)
 post_series_id: getting-started-with-amazon-web-services
 slug: amazon-integrated-services-3
 image: /wp-content/uploads/2021/01/CloudWatch-CloudFront-SNS-CloudFormation.png
-excerpt: In this article, I would like to give you a brief introduction to Kubernetes and how to deploy applications on it.
+excerpt: "Part two of the tour of Amazon's integrated services: SNS for notifications, CloudWatch metrics, logs and alarms, CloudFront for content delivery, and CloudFormation templates."
 categories: Cloud
 tags:
   - aws

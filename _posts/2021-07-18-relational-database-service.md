@@ -6,7 +6,7 @@ seo_title: "Amazon RDS: What Is It and How Does It Work?"
 post_series_id: getting-started-with-amazon-web-services
 slug: relational-database-service
 image: /wp-content/uploads/Amazon-RDS.png
-excerpt: In this article, I would like to give you a brief introduction to Kubernetes and how to deploy applications on it.
+excerpt: "What Amazon RDS is and how it works: a managed database with Multi-AZ high availability, read replicas, backups and snapshots, storage autoscaling, encryption, and Aurora."
 categories: Cloud
 tags:
   - aws

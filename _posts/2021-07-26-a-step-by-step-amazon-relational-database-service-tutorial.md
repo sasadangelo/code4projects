@@ -5,7 +5,7 @@ title: A Step by step Amazon Relational Database Service tutorial
 post_series_id: getting-started-with-amazon-web-services
 slug: a-step-by-step-amazon-relational-database-service-tutorial
 image: /wp-content/uploads/rds-logo.png
-excerpt: In this article, I would like to give you a brief introduction to Kubernetes and how to deploy applications on it.
+excerpt: "Create your first MySQL database on Amazon RDS step by step: the engine, a free-tier instance, credentials, storage, the security group that guards it, and how to connect to it."
 categories: Cloud
 tags:
   - aws

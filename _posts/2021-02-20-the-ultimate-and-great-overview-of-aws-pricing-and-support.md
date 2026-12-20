@@ -5,7 +5,7 @@ title: The Ultimate and Great Overview of AWS Pricing and Support
 post_series_id: getting-started-with-amazon-web-services
 slug: the-ultimate-and-great-overview-of-aws-pricing-and-support
 image: /wp-content/uploads/2021/02/AWS-Pricing.jpg
-excerpt: In this article, I would like to give you a brief introduction to Kubernetes and how to deploy applications on it.
+excerpt: "How AWS pricing works: pay as you go, on-demand versus reserved resources, the free tier, what EC2, S3, RDS and CloudFront cost, Trusted Advisor, and the support plans."
 categories: Cloud
 tags:
   - aws
