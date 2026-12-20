@@ -73,8 +73,8 @@ research:
 # Monthly KPIs from Google Analytics 4 and Search Console (/montaigne:kpi).
 # The credentials stay outside the repository.
 kpi:
-  ga4_property: ""                      # GA4 property ID, numbers only (kpi.py check lists them)
-  search_console: ""                    # e.g. sc-domain:code4projects.org or https://code4projects.org/
+  ga4_property: "260257957"              # GA4 property ID, numbers only (kpi.py check lists them)
+  search_console: "sc-domain:code4projects.org"  # e.g. sc-domain:code4projects.org or https://code4projects.org/
   credentials: ~/.config/montaigne/google/credentials.json   # OAuth desktop client or service account key
   dir: .montaigne/kpi                   # the monthly figures (in .gitignore)
 
