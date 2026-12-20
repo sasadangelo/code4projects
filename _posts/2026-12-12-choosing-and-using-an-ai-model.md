@@ -80,7 +80,7 @@ Here is what each characteristic means, and why you should care:
 | **Type** | Instruct | Base (continues text) or instruct/chat (follows instructions); for an application you almost always want instruct |
 | **Format** | GGUF | How the file is stored: GGUF for local tools such as llama.cpp and Ollama, safetensors for most Python libraries |
 | **Quantization** | Q4 | How many bits per parameter: Q4 is about a quarter of the original size, with a small loss of accuracy |
-| **Context length** | 8,192 tokens | How much text the model can read at once, including the conversation, your documents, and its own answer |
+| **Context length** | [8,192 tokens](https://github.com/meta-llama/llama3/blob/main/MODEL_CARD.md) | How much text the model can read at once, including the conversation, your documents, and its own answer |
 
 The context length deserves a second look, because it limits what you can build. Everything the model needs to answer has to fit in it: the instructions, the user's question, the documents you retrieved, the earlier messages, and the answer itself. Eight thousand tokens are about six thousand words, a long article; many recent models accept a hundred thousand tokens or more, a whole book. A bigger context is convenient, but filling it is slower and, with paid services, more expensive.
 
@@ -93,7 +93,7 @@ Two more characteristics are not in the file name but matter as much:
 
 Training a foundation model is one of the most expensive things in computing. The [Stanford AI Index 2024](https://hai.stanford.edu/ai-index/2024-ai-index-report) estimated that the computing power used to train OpenAI's GPT-4 was worth about $78 million, and that Google's Gemini Ultra cost about $191 million. And that is only the final training run, without the people, the data, and the failed experiments before it.
 
-That is why only a handful of companies train foundation models, and why everybody else adapts them. It is also why the market reacted so strongly in January 2025, when the Chinese company DeepSeek released a model close to the best ones while claiming a much lower training cost: in a single day, Nvidia, the main maker of AI chips, lost about $590 billion of market value. The claim was debated, but the reaction showed how much of the AI economy depends on the cost of training.
+That is why only a handful of companies train foundation models, and why everybody else adapts them. It is also why the market reacted so strongly in January 2025, when the Chinese company DeepSeek released a model close to the best ones while claiming a much lower training cost: in a single day, Nvidia, the main maker of AI chips, [lost $593 billion of market value](https://finance.yahoo.com/news/chinas-deepseek-sets-off-ai-071458375.html). The claim was debated, but the reaction showed how much of the AI economy depends on the cost of training.
 
 For most projects, though, the cost that matters is *using* the model, not training it. Online services charge per token, both for what you send and for what the model writes. Remember from the previous article that a chatbot resends the whole conversation every time: a long chat costs more with every message. Running a model on your own hardware has no per-token price, but you pay for the hardware and the electricity, and you need people who can operate it.
 

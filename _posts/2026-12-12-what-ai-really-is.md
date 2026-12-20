@@ -59,7 +59,7 @@ The next sixty years were a series of booms and busts, with two long *AI winters
 - **1969–1980, the first winter.** Marvin Minsky and Seymour Papert show that a single layer of neurons cannot even learn XOR, a rule as simple as a staircase light with two switches, and funding is cut.
 - **1980s, expert systems.** Programs encode thousands of hand-written rules from human experts, until they prove too expensive to maintain and a second winter follows.
 - **1986, backpropagation.** David Rumelhart, Geoffrey Hinton, and Ronald Williams publish in *Nature* the [method](https://www.nature.com/articles/323533a0) still used to train every neural network.
-- **1997, Deep Blue.** A chess computer beats the world champion Garry Kasparov 3½–2½, searching about 200 million positions per second without learning anything.
+- **1997, Deep Blue.** A chess computer beats the world champion Garry Kasparov 3½–2½, searching about [200 million positions per second](https://www.ibm.com/history/deep-blue) without learning anything.
 - **2012, deep learning.** [AlexNet](https://papers.nips.cc/paper_files/paper/2012/hash/c399862d3b9d6b76c8436e924a68c45b-Abstract.html) wins the ImageNet competition with an error rate about 40% lower than the runner-up, thanks to large collections of labeled images and graphics cards (GPUs).
 - **2016, AlphaGo.** A [program from DeepMind](https://deepmind.google/research/breakthroughs/alphago/) beats Lee Sedol at Go, a game long considered too intuitive for computers.
 
@@ -67,7 +67,7 @@ By 2016, AI could recognize faces, translate text, and play games at a superhuma
 
 ### What Chess Teaches Us
 
-Chess is the field where people have lived with superhuman AI the longest. Engines such as Stockfish and Leela Chess Zero are rated above 3,500 points, while the best human rating ever reached is 2,882, by Magnus Carlsen in 2014: a world champion would lose almost every game against an engine running on a laptop.
+Chess is the field where people have lived with superhuman AI the longest. Engines such as Stockfish and Leela Chess Zero are [rated above 3,500 points](https://www.computerchess.org/index.html), while the best human rating ever reached is [2,882, by Magnus Carlsen in 2014](https://www.guinnessworldrecords.com/world-records/68289-highest-chess-rating-men): a world champion would lose almost every game against an engine running on a laptop.
 
 And yet, machines did not replace grandmasters. Chess has never been as popular, and the best players use engines every day to prepare openings, check their analysis, and find new ideas. Kasparov himself, a year after losing to Deep Blue, promoted *advanced chess*, where a human and a computer play together as a team.
 
@@ -82,11 +82,11 @@ Almost every AI tool you hear about today descends from that paper:
 | **Year** | **Milestone** |
 |---|---|
 | **2018** | OpenAI releases the first GPT; Google introduces BERT |
-| **2019** | GPT-2 (1.5 billion parameters) writes paragraphs that look human |
-| **2020** | GPT-3 (175 billion parameters) performs tasks it was never trained for |
-| **2022** | ChatGPT is released on 30 November and reaches an estimated 100 million users in two months |
+| **2019** | GPT-2 ([1.5 billion parameters](https://openai.com/index/better-language-models/)) writes paragraphs that look human |
+| **2020** | GPT-3 ([175 billion parameters](https://arxiv.org/abs/2005.14165)) performs tasks it was never trained for |
+| **2022** | ChatGPT is released on 30 November and reaches an [estimated 100 million users](https://finance.yahoo.com/news/1-chatgpt-sets-record-fastest-051929384.html) in two months |
 | **2023** | Meta releases Llama; llama.cpp and Ollama bring language models to laptops |
-| **2025** | DeepSeek releases R1 with open weights; Nvidia loses about $590 billion of market value in one day |
+| **2025** | DeepSeek releases R1 with open weights; Nvidia loses [$593 billion of market value](https://finance.yahoo.com/news/chinas-deepseek-sets-off-ai-071458375.html) in one day |
 
 The names change every month, from Gemini to Claude to Mistral. The direction does not: since 2017, the same architecture has been made larger, trained on more data, and adapted to more tasks.
 
