@@ -326,4 +326,4 @@ The diagram shows a deployment composed of two versions of the same application 
 
 This article is only an introduction to Kubernetes, its goal is to give you the basic knowledge of this technology. If you decide to package your application in Docker images and manage its life cycle with containers, Kubernetes can help you to orchestrate your application across a cluster of nodes keeping it in the desired state you specified in a deployment file.
 
-However, to better learn the technology this article is not enough because it’s important to learn other Kubernetes important concepts like Cluster IP vs NodePort vs LoadBalancer vs Ingress. These items will be the subject of the next article.
+However, to better learn the technology this article is not enough because it’s important to learn other Kubernetes important concepts like [Cluster IP vs NodePort vs LoadBalancer vs Ingress]({{ site.baseurl }}/kubernetes-services-cluster-ip-vs-nodeport-vs-loadbalancer-vs-ingress/). These items will be the subject of the next article.

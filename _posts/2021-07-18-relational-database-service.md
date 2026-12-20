@@ -192,4 +192,4 @@ All of these features come at a cost as Amazon Aurora costs, on average, 20% mor
 
 ## Conclusion
 
-In this article, I explained how to use Amazon RDS to easily deploy a database for your application.  I discussed several typical deployments you could find useful for your scenarios. In the next article, I will show you a step-by-step tutorial to use this service in practice.
+In this article, I explained how to use Amazon RDS to easily deploy a database for your application.  I discussed several typical deployments you could find useful for your scenarios. In the next article, I will show you a [step-by-step tutorial]({{ site.baseurl }}/a-step-by-step-amazon-relational-database-service-tutorial/) to use this service in practice.

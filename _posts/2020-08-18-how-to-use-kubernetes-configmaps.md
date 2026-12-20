@@ -33,7 +33,7 @@ Kubernetes manages configuration with **ConfigMaps**. In the next sections, I wi
 
 ## What is a ConfigMap in Kubernetes?
 
-In [this article]({{ site.baseurl }}/getting-started-with-kubernetes/), I defined a ConfigMap as a key-value dictionary you can create and add to a Kubernetes cluster whose Pods can reference later.
+In [this article]({{ site.baseurl }}/getting-started-with-kubernetes/), I defined a ConfigMap as a key-value dictionary you can create and add to a [Kubernetes cluster]({{ site.baseurl }}/how-to-create-your-own-kubernetes-cluster/) whose Pods can reference later.
 
 ## Why would you use a ConfigMap in Kubernetes?
 

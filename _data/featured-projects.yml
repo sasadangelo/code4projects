@@ -8,6 +8,16 @@
     A production-ready URL shortener built with FastAPI, SQLAlchemy, async workers, and layered architecture.
     A real project that walks through REST API design, domain modelling, background tasks, and error handling.
 
+- id: montaigne
+  title: "Montaigne — An AI Agent That Runs a Blog"
+  type: project
+  image: /assets/img/montaigne-ai-agent-blog-workflow-hero.svg
+  github: https://github.com/sasadangelo/montaigne
+  series_link: /montaigne-ai-agent-blog-workflow/
+  description: >
+    A Claude Code plugin that takes a blog post from idea to publication and promotion:
+    planning, research, writing, review, SEO, KPIs and social channels, with the author in charge.
+
 - id: modern-python-application
   title: "How to Write Modern Python Applications"
   type: tutorial
