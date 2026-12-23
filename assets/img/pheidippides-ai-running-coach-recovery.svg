@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 440" width="760" height="440">
+  <rect width="760" height="440" fill="#ffffff"/>
+  <g font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif">
+  <text x="380" y="30" text-anchor="middle" font-size="16" fill="#1f2328" font-weight="700">Recovery at every level of the plan</text>
+  <text x="380" y="50" text-anchor="middle" font-size="12" fill="#57606a">Load in blue, recovery in green: from the season to the single morning</text>
+
+  <!-- Row: Season -->
+  <rect x="20" y="70" width="720" height="62" rx="8" fill="#f7f8fa" stroke="#e5e7eb"/>
+  <text x="34" y="96" font-size="13" font-weight="700" fill="#1f2328">Season</text>
+  <text x="34" y="114" font-size="11" fill="#57606a">transition</text>
+  <rect x="140" y="86" width="90" height="30" rx="4" fill="#2563eb"/>
+  <text x="185" y="105" text-anchor="middle" font-size="10" fill="#ffffff">macrocycle</text>
+  <rect x="234" y="86" width="26" height="30" rx="4" fill="#059669"/>
+  <text x="247" y="105" text-anchor="middle" font-size="10" fill="#ffffff">T</text>
+  <rect x="264" y="86" width="110" height="30" rx="4" fill="#2563eb"/>
+  <text x="319" y="105" text-anchor="middle" font-size="10" fill="#ffffff">macrocycle</text>
+  <rect x="378" y="86" width="26" height="30" rx="4" fill="#059669"/>
+  <text x="391" y="105" text-anchor="middle" font-size="10" fill="#ffffff">T</text>
+  <text x="430" y="96" font-size="11" fill="#1f2328">1 week after a 5K, 2 after a season-ending 10K,</text>
+  <text x="430" y="113" font-size="11" fill="#1f2328">2-3 after a half, about 3 at the end of the year</text>
+
+  <!-- Row: Mesocycle -->
+  <rect x="20" y="142" width="720" height="62" rx="8" fill="#f7f8fa" stroke="#e5e7eb"/>
+  <text x="34" y="168" font-size="13" font-weight="700" fill="#1f2328">Mesocycle</text>
+  <text x="34" y="186" font-size="11" fill="#57606a">deload week</text>
+  <rect x="140" y="170" width="60" height="26" rx="4" fill="#2563eb"/>
+  <rect x="204" y="162" width="60" height="34" rx="4" fill="#2563eb"/>
+  <rect x="268" y="154" width="60" height="42" rx="4" fill="#2563eb"/>
+  <rect x="332" y="174" width="60" height="22" rx="4" fill="#059669"/>
+  <text x="170" y="187" text-anchor="middle" font-size="10" fill="#ffffff">load</text>
+  <text x="234" y="183" text-anchor="middle" font-size="10" fill="#ffffff">load</text>
+  <text x="298" y="179" text-anchor="middle" font-size="10" fill="#ffffff">load</text>
+  <text x="362" y="189" text-anchor="middle" font-size="10" fill="#ffffff">deload</text>
+  <text x="430" y="168" font-size="11" fill="#1f2328">3 weeks of load + 1 of recovery (2:1 or 1:1</text>
+  <text x="430" y="185" font-size="11" fill="#1f2328">when needed), volume down by 25-30%</text>
+
+  <!-- Row: Week -->
+  <rect x="20" y="214" width="720" height="62" rx="8" fill="#f7f8fa" stroke="#e5e7eb"/>
+  <text x="34" y="240" font-size="13" font-weight="700" fill="#1f2328">Week</text>
+  <text x="34" y="258" font-size="11" fill="#57606a">rest and easy runs</text>
+  <g font-size="10" text-anchor="middle">
+    <rect x="140" y="230" width="34" height="30" rx="4" fill="#059669"/><text x="157" y="249" fill="#ffffff">Mon</text>
+    <rect x="178" y="230" width="34" height="30" rx="4" fill="#2563eb"/><text x="195" y="249" fill="#ffffff">Tue</text>
+    <rect x="216" y="230" width="34" height="30" rx="4" fill="#059669"/><text x="233" y="249" fill="#ffffff">Wed</text>
+    <rect x="254" y="230" width="34" height="30" rx="4" fill="#059669"/><text x="271" y="249" fill="#ffffff">Thu</text>
+    <rect x="292" y="230" width="34" height="30" rx="4" fill="#2563eb"/><text x="309" y="249" fill="#ffffff">Fri</text>
+    <rect x="330" y="230" width="34" height="30" rx="4" fill="#059669"/><text x="347" y="249" fill="#ffffff">Sat</text>
+    <rect x="368" y="230" width="34" height="30" rx="4" fill="#2563eb"/><text x="385" y="249" fill="#ffffff">Sun</text>
+  </g>
+  <text x="430" y="240" font-size="11" fill="#1f2328">3 runs and 4 rest days; a day added later</text>
+  <text x="430" y="257" font-size="11" fill="#1f2328">is an easy run, and easy means easy</text>
+
+  <!-- Row: Session -->
+  <rect x="20" y="286" width="720" height="62" rx="8" fill="#f7f8fa" stroke="#e5e7eb"/>
+  <text x="34" y="312" font-size="13" font-weight="700" fill="#1f2328">Session</text>
+  <text x="34" y="330" font-size="11" fill="#57606a">cool-down</text>
+  <rect x="140" y="302" width="70" height="30" rx="4" fill="#93c5fd"/>
+  <text x="175" y="321" text-anchor="middle" font-size="10" fill="#1f2328">warm-up</text>
+  <rect x="214" y="302" width="110" height="30" rx="4" fill="#2563eb"/>
+  <text x="269" y="321" text-anchor="middle" font-size="10" fill="#ffffff">main set</text>
+  <rect x="328" y="302" width="74" height="30" rx="4" fill="#059669"/>
+  <text x="365" y="321" text-anchor="middle" font-size="10" fill="#ffffff">cool-down</text>
+  <text x="430" y="312" font-size="11" fill="#1f2328">heart rate and blood pressure come down</text>
+  <text x="430" y="329" font-size="11" fill="#1f2328">gradually: never stop dead after hard work</text>
+
+  <!-- Row: Day -->
+  <rect x="20" y="358" width="720" height="62" rx="8" fill="#ecfdf5" stroke="#059669"/>
+  <text x="34" y="384" font-size="13" font-weight="700" fill="#1f2328">Day</text>
+  <text x="34" y="402" font-size="11" fill="#57606a">readiness check</text>
+  <g font-size="10" text-anchor="middle">
+    <rect x="140" y="374" width="80" height="30" rx="15" fill="#ffffff" stroke="#059669"/><text x="180" y="393" fill="#1f2328">resting HR</text>
+    <rect x="228" y="374" width="70" height="30" rx="15" fill="#ffffff" stroke="#059669"/><text x="263" y="393" fill="#1f2328">HRV</text>
+    <rect x="306" y="374" width="96" height="30" rx="15" fill="#ffffff" stroke="#059669"/><text x="354" y="393" fill="#1f2328">sleep, pain, feel</text>
+  </g>
+  <text x="430" y="384" font-size="11" fill="#1f2328">0 signals out of range: as planned · 1: lighter</text>
+  <text x="430" y="401" font-size="11" fill="#1f2328">2 or more: an easy 20-30' run, or rest</text>
+  </g>
+</svg>

@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 420" width="760" height="420">
+  <defs>
+    <marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="3.5" orient="auto"><path d="M0,0 L0,7 L8,3.5 Z" fill="#57606a"/></marker>
+    <marker id="b" markerWidth="8" markerHeight="8" refX="7" refY="3.5" orient="auto"><path d="M0,0 L0,7 L8,3.5 Z" fill="#2563eb"/></marker>
+    <marker id="g" markerWidth="8" markerHeight="8" refX="7" refY="3.5" orient="auto"><path d="M0,0 L0,7 L8,3.5 Z" fill="#059669"/></marker>
+  </defs>
+  <rect width="760" height="420" fill="#ffffff"/>
+  <g font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif">
+  <text x="380" y="30" text-anchor="middle" font-size="16" fill="#1f2328" font-weight="700">A team of coaches</text>
+  <text x="380" y="50" text-anchor="middle" font-size="12" fill="#57606a">The running coach talks to you; each specialist works in its own context window and hands back a short reply</text>
+
+  <!-- Athlete -->
+  <rect x="20" y="160" width="130" height="90" rx="8" fill="#f7f8fa" stroke="#d1d5db"/>
+  <text x="85" y="192" text-anchor="middle" font-size="14" font-weight="700" fill="#1f2328">You</text>
+  <text x="85" y="212" text-anchor="middle" font-size="11" fill="#57606a">chat in your language</text>
+  <text x="85" y="228" text-anchor="middle" font-size="11" fill="#57606a">and your watch</text>
+
+  <!-- chat arrows -->
+  <line x1="152" y1="195" x2="196" y2="195" stroke="#57606a" stroke-width="1.4" marker-end="url(#a)"/>
+  <line x1="196" y1="215" x2="154" y2="215" stroke="#57606a" stroke-width="1.4" marker-end="url(#a)"/>
+
+  <!-- Running coach -->
+  <rect x="200" y="130" width="180" height="150" rx="8" fill="#2563eb"/>
+  <text x="290" y="162" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff">Running coach</text>
+  <text x="290" y="182" text-anchor="middle" font-size="11" fill="#dbeafe">main context window</text>
+  <text x="290" y="208" text-anchor="middle" font-size="11" fill="#ffffff">plans the season</text>
+  <text x="290" y="225" text-anchor="middle" font-size="11" fill="#ffffff">reviews every run and week</text>
+  <text x="290" y="242" text-anchor="middle" font-size="11" fill="#ffffff">adapts the plan</text>
+  <text x="290" y="259" text-anchor="middle" font-size="11" fill="#ffffff">prepares the races</text>
+
+  <!-- Specialists: own context windows -->
+  <rect x="470" y="70" width="270" height="86" rx="8" fill="#ffffff" stroke="#6d28d9" stroke-dasharray="5,4"/>
+  <text x="732" y="84" text-anchor="end" font-size="10" fill="#6d28d9">own context window</text>
+  <rect x="482" y="90" width="246" height="56" rx="6" fill="#f5f3ff" stroke="#6d28d9"/>
+  <text x="494" y="112" font-size="13" font-weight="700" fill="#1f2328">Health coach</text>
+  <text x="494" y="131" font-size="11" fill="#57606a">resting HR, HRV, sleep · pains · nutrition</text>
+
+  <rect x="470" y="166" width="270" height="86" rx="8" fill="#ffffff" stroke="#6d28d9" stroke-dasharray="5,4"/>
+  <text x="732" y="180" text-anchor="end" font-size="10" fill="#6d28d9">own context window</text>
+  <rect x="482" y="186" width="246" height="56" rx="6" fill="#f5f3ff" stroke="#6d28d9"/>
+  <text x="494" y="208" font-size="13" font-weight="700" fill="#1f2328">Strength coach</text>
+  <text x="494" y="227" font-size="11" fill="#57606a">monthly test · strength plan · reviews</text>
+
+  <rect x="470" y="262" width="270" height="86" rx="8" fill="#ffffff" stroke="#6d28d9" stroke-dasharray="5,4"/>
+  <text x="732" y="276" text-anchor="end" font-size="10" fill="#6d28d9">own context window</text>
+  <rect x="482" y="282" width="246" height="56" rx="6" fill="#f5f3ff" stroke="#6d28d9"/>
+  <text x="494" y="304" font-size="13" font-weight="700" fill="#1f2328">Platform sync</text>
+  <text x="494" y="323" font-size="11" fill="#57606a">Garmin data in · metrics · workouts out</text>
+
+  <!-- task / reply arrows -->
+  <path d="M382,165 L466,113" fill="none" stroke="#2563eb" stroke-width="1.4" marker-end="url(#b)"/>
+  <path d="M466,128 L384,178" fill="none" stroke="#059669" stroke-width="1.4" stroke-dasharray="4,3" marker-end="url(#g)"/>
+  <path d="M382,200 L466,200" fill="none" stroke="#2563eb" stroke-width="1.4" marker-end="url(#b)"/>
+  <path d="M466,220 L384,220" fill="none" stroke="#059669" stroke-width="1.4" stroke-dasharray="4,3" marker-end="url(#g)"/>
+  <path d="M382,245 L466,295" fill="none" stroke="#2563eb" stroke-width="1.4" marker-end="url(#b)"/>
+  <path d="M466,310 L384,260" fill="none" stroke="#059669" stroke-width="1.4" stroke-dasharray="4,3" marker-end="url(#g)"/>
+
+  <!-- Legend -->
+  <line x1="200" y1="310" x2="232" y2="310" stroke="#2563eb" stroke-width="1.4" marker-end="url(#b)"/>
+  <text x="240" y="314" font-size="11" fill="#57606a">the task</text>
+  <line x1="300" y1="310" x2="332" y2="310" stroke="#059669" stroke-width="1.4" stroke-dasharray="4,3" marker-end="url(#g)"/>
+  <text x="340" y="314" font-size="11" fill="#57606a">only the summary</text>
+
+  <!-- Repository -->
+  <rect x="20" y="364" width="720" height="42" rx="8" fill="#f7f8fa" stroke="#d1d5db"/>
+  <text x="380" y="382" text-anchor="middle" font-size="12" font-weight="700" fill="#1f2328">Your Git repository: what every coach reads and writes</text>
+  <text x="380" y="398" text-anchor="middle" font-size="11" fill="#57606a" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace">athlete-profile.md · season-plan.md · training-plan.md · training-log/ · health-log/</text>
+  </g>
+</svg>

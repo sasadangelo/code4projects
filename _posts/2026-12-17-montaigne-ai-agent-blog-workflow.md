@@ -21,7 +21,7 @@ Writing a post is only a fraction of the work a blog asks for. Before the first 
 
 I wanted the opposite split: the machine does the repetitive work, and I keep only the part no tool can do for me, which is choosing what to say, giving it my angle, and deciding whether the result says it the way I meant. For this I built **Montaigne**, an AI agent that runs the whole workflow of this blog, from the idea to the social posts that promote it. It is a free, open-source plugin for Claude Code: you can find it on the [Montaigne website](https://sasadangelo.github.io/montaigne/) and in its [GitHub repository](https://github.com/sasadangelo/montaigne).
 
-This is the last article of the series *Generative & Agentic AI: From Foundations to Autonomous Platforms*. The series started from [what AI really is]({{ site.baseurl }}/what-ai-really-is/), went through models, chatbots and agents, and the [previous article]({{ site.baseurl }}/understanding-a2a-the-protocol-for-agent-collaboration/) showed how agents collaborate. This one closes it with an agentic system I use every day: the one behind this blog.
+This article is part of the series *Generative & Agentic AI: From Foundations to Autonomous Platforms*. The series started from [what AI really is]({{ site.baseurl }}/what-ai-really-is/), went through models, chatbots and agents, and the [previous article]({{ site.baseurl }}/understanding-a2a-the-protocol-for-agent-collaboration/) showed how agents collaborate. This one moves to an agentic system I use every day: the one behind this blog.
 
 You should read this article if:
 
@@ -191,7 +191,7 @@ In this article we covered:
 - the workflow from idea to social media, and where the human stays in the loop;
 - why Montaigne supports Jekyll, and how the onboarding adapts it to a blog.
 
-This article closes the series *Generative & Agentic AI*, which I plan to collect into a book: from the history of AI to an agent that runs a real editorial workflow. If you run a Jekyll blog, try the onboarding on it, and let me know how it goes.
+If you run a Jekyll blog, try the onboarding on it, and let me know how it goes. The [next article]({{ site.baseurl }}/pheidippides-ai-running-coach/) closes the series *Generative & Agentic AI* with another agent I use every day: Pheidippides, an AI running coach.
 
 ---
 

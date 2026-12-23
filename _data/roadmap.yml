@@ -2189,10 +2189,9 @@
   scheduled: 2026-12-17
   slug: montaigne-ai-agent-blog-workflow
   notes: >
-    ALWAYS THE LAST PART of generative-and-agentic-ai: the series goes on with the chatbot
-    articles, then the agentic ones (Golem), and ends with this one; the series will become a
-    book. When a new part is published, insert it before this one in _data/post_sidebar.yml,
-    renumber this one, and update the "previous article" link in its introduction (now A2A).
+    Part 15 of generative-and-agentic-ai (since 2026-12-23 no longer the last part: the author
+    chose Pheidippides, published after it, as part 16; its conclusion links to Pheidippides as
+    the next article). The series will become a book.
     Presents Montaigne (github.com/sasadangelo/montaigne, site sasadangelo.github.io/montaigne):
     the author's blogging experience (disegnoepittura.it 2006-2014), why blog today, hub-and-channels
     strategy, the workflow cycle with the human steps, Jekyll, onboarding, links to the docs.
@@ -2204,10 +2203,12 @@
     instagram: false
     facebook: false
 - id: pheidippides-ai-running-coach
-  title: "Pheidippides: Building a Team of AI Running Coaches with Claude Code for a 5K and a 10K"
-  status: idea
+  title: "Pheidippides: An AI Running Coach from 5K to Marathon"
+  status: published
   category: Artificial Intelligence
   series: generative-and-agentic-ai
+  scheduled: 2026-12-23
+  slug: pheidippides-ai-running-coach
   notes: >
     Approved by /montaigne:idea on 2026-12-18 (13/15). Engineering angle only, not running advice:
     Pheidippides (github.com/sasadangelo/running-coach-ai, site sasadangelo.github.io/pheidippides),
@@ -2218,8 +2219,9 @@
     the data pipeline and measured outcomes. Be explicit that the sports science is an N=1 experiment.
     Possible 3-part arc: (1) architecture of the coach team, (2) Garmin sync and metrics (idempotent
     ingestion, anti-corruption layer), (3) results after the CorriFregene 10K (2027-02-14) and the
-    Acea 5K (2027-03-13): write part 3 after the races. Place it before the Montaigne article in the
-    series (Montaigne always stays last).
+    Acea 5K (2027-03-13): write part 3 after the races. Published 2026-12-23 as a presentation of the
+    plugin (the author's outline, not the engineering-only angle above): part 16, the last part of the
+    series, after Montaigne (decided by the author on 2026-12-23).
   distributed:
     medium: false
     substack: false

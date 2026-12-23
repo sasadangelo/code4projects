@@ -277,6 +277,8 @@
     link: /understanding-a2a-the-protocol-for-agent-collaboration/
   - name: "Part 15: Montaigne: The AI Agent That Runs My Blog from Idea to Publishing"
     link: /montaigne-ai-agent-blog-workflow/
+  - name: "Part 16: Pheidippides: An AI Running Coach from 5K to Marathon"
+    link: /pheidippides-ai-running-coach/
 
 - post_series_id: getting-started-with-git
   post_series_title: "Getting Started with Git"
