@@ -7,7 +7,7 @@ date: 2026-12-23
 author: sasadangelo
 medium: true
 slug: pheidippides-ai-running-coach
-image: /assets/img/pheidippides-ai-running-coach-hero.webp
+image: /assets/img/pheidippides-ai-running-coach-hero.jpg
 excerpt: "Pheidippides is an AI running coach for Claude Code: it plans your season from 5K to marathon, reviews every run with Garmin data and puts recovery first."
 categories:
   - "Artificial Intelligence"
