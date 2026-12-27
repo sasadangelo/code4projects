@@ -13,3 +13,8 @@ vendor
 
 # Montaigne monthly KPIs from Google Analytics and Search Console
 .montaigne/kpi/
+
+# Montaigne videos: clips, cache and the finished files (the script and the scenes stay versioned)
+.montaigne/video/*/audio/
+.montaigne/video/*/cache/
+videos/

@@ -1474,6 +1474,8 @@
     linkedin: false
     instagram: false
     facebook: false
+    youtube: true
+    shorts: true
 - id: how-machines-learn-from-a-line-to-a-neural-network
   title: "How Machines Learn: From a Straight Line to a Neural Network"
   status: published

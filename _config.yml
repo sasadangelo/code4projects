@@ -105,3 +105,4 @@ exclude:
   - utility
   - resources/
   - README.md
+  - videos  # Montaigne's finished videos: large files, not for the site
