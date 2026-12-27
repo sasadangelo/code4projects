@@ -98,3 +98,7 @@ channels:
     enabled: false                      # paused
   facebook:
     enabled: false                      # paused
+  youtube:                              # the long video, made by /montaigne:video (not the social skill)
+    enabled: true
+  shorts:                               # the vertical short: YouTube Shorts and X
+    enabled: true
