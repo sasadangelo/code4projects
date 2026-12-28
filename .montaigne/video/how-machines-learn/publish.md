@@ -42,10 +42,10 @@ Chapters
 The second episode of "Generative & Agentic AI: From Foundations to Autonomous Platforms".
 Previous episode, What AI Really Is: https://www.youtube.com/watch?v=-D6J3U-hs2I
 
-Want the details? How a Neural Network Learns follows a real network while it learns to read handwritten digits: https://code4projects.org/how-a-neural-network-learns/?utm_source=youtube&utm_medium=video&utm_campaign=how-a-neural-network-learns
+Want the details? The article How a Neural Network Learns follows a real network while it learns to read handwritten digits: https://code4projects.org/how-a-neural-network-learns/?utm_source=youtube&utm_medium=video&utm_campaign=how-a-neural-network-learns
 
-Next episode: What a Large Language Model Is.
-https://code4projects.org/what-a-large-language-model-is/?utm_source=youtube&utm_medium=video&utm_campaign=what-a-large-language-model-is
+Next episode, How a Neural Network Learns (an optional deep dive): https://www.youtube.com/watch?v=NSiUROSASUU
+Then, What a Large Language Model Is: https://www.youtube.com/watch?v=b9C4vkfIY4M
 
 #MachineLearning #NeuralNetworks #AI
 ```
@@ -79,7 +79,7 @@ Description:
 ```
 "The machine learns." Everyone says it, almost nobody explains it. It makes a guess, measures the error, and takes a small step. From a line through six house prices to a large language model, it's the same idea.
 
-The full episode: [link to the long video]
+The full episode: https://www.youtube.com/watch?v=eNdR2C-srCs
 📖 The article: https://code4projects.org/how-machines-learn/?utm_source=shorts&utm_medium=video&utm_campaign=how-machines-learn
 
 #MachineLearning #AI #Shorts
@@ -113,5 +113,5 @@ How a machine really learns, explained without math: https://code4projects.org/h
 Second reply (once the long video is up):
 
 ```
-The full 6-minute episode on YouTube: [link to the long video]
+The full 6-minute episode on YouTube: https://www.youtube.com/watch?v=eNdR2C-srCs
 ```

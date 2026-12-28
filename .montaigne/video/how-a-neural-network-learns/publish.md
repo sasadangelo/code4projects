@@ -80,7 +80,7 @@ Description:
 ```
 A neural network looks at a 3 and says: it's a 4. To learn, it measures the error and sends it backward, layer by layer, and each of its 13,002 numbers moves a tiny bit. That's backpropagation, and the Transformers behind ChatGPT learn with the same algorithm, on billions of numbers.
 
-The full episode: [link to the long video]
+The full episode: https://www.youtube.com/watch?v=NSiUROSASUU
 📖 The article: https://code4projects.org/how-a-neural-network-learns/?utm_source=shorts&utm_medium=video&utm_campaign=how-a-neural-network-learns
 
 #Backpropagation #LLM #Shorts
@@ -91,6 +91,8 @@ Tags:
 ```
 backpropagation, backpropagation explained, how AI learns, neural network, how ChatGPT is trained, Transformer, large language model, next word prediction, AI explained
 ```
+
+Published: long video https://www.youtube.com/watch?v=NSiUROSASUU (2026-12-28).
 
 ## X — the short
 
@@ -115,7 +117,7 @@ How a neural network learns, with pictures and real numbers instead of formulas:
 Second reply (once the long video is up):
 
 ```
-The full 7-minute episode on YouTube: [link to the long video]
+The full 7-minute episode on YouTube: https://www.youtube.com/watch?v=NSiUROSASUU
 ```
 
 ## After the long video is published

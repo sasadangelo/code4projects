@@ -13,8 +13,8 @@ The chapters are in `what-a-large-language-model-is-chapters.txt`, beside this f
 
 ## YouTube — the long video
 
-Playlist: **Generative & Agentic AI: From Foundations to Autonomous Platforms**, after How Machines
-Learn.
+Playlist: **Generative & Agentic AI: From Foundations to Autonomous Platforms**, after How a Neural
+Network Learns.
 
 Title (59 characters):
 
@@ -41,8 +41,8 @@ Chapters
 6:43 Base models and chat models
 7:38 Recap and next episode
 
-The third episode of "Generative & Agentic AI: From Foundations to Autonomous Platforms".
-Previous episode, How Machines Learn: [link to the How Machines Learn video]
+The fourth episode of "Generative & Agentic AI: From Foundations to Autonomous Platforms".
+Previous episode, How a Neural Network Learns: https://www.youtube.com/watch?v=NSiUROSASUU
 
 Want to build one? The LangChain chatbot series keeps the conversation and resends it, exactly as in this video: https://code4projects.org/build-your-own-llm-chatbot-with-python-and-langchain-part-2/?utm_source=youtube&utm_medium=video&utm_campaign=build-your-own-llm-chatbot-with-python-and-langchain-part-2
 

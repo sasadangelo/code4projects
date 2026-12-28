@@ -131,13 +131,13 @@ and scale it up to billions of parameters.
 What you get is a large language model.
 
 ### 8. Recap and next episode
-> The loop guess → measure the error → small step, with the error bar shrinking. The line with "2 numbers" beside a network with "billions": "the same idea". The end card: code4projects.org, How Machines Learn; next episode: What a Large Language Model Is.
+> The loop guess → measure the error → small step, with the error bar shrinking. The line with "2 numbers" beside a network with "billions": "the same idea". The end card: code4projects.org, How Machines Learn; next episode: How a Neural Network Learns.
 So, how does a machine learn?
 It makes a guess, measures the error, and takes a small step.
 Again, and again.
 First with two numbers. Then with billions.
 It's the same idea.
-In the next episode, we'll open a real language model, and see what's inside.
+In the next episode, we'll go inside a neural network, and watch it learn.
 The full article is linked below. See you there.
 
 ## Short
@@ -214,5 +214,5 @@ fog, the inputs and weights of the neuron (0.8, 0.3, × 1.2, × 0.4) and the par
 0.38, -0.13), the point clouds, the layers' pictures, the word indexes (12, 57, 803, 9, 4, 911,
 from the post's figure) and the scores of the next words, the book shelf.
 
-Next episode: What a Large Language Model Is (`what-a-large-language-model-is`). Previous: What AI
+Next episode: How a Neural Network Learns (`how-a-neural-network-learns`; changed on 2026-12-28, when part 3 became an episode). Previous: What AI
 Really Is.

@@ -776,7 +776,7 @@ def recap(f: Frame):
     c = phase(f, 5)
     with f.group(alpha=c):
         f.text("Next episode", f.cx, 300 * s, 44 * s, "muted", "semibold", alpha=f.on(5))
-        f.text("What a Large Language Model Is", f.cx, 400 * s, 76 * s, "accent", alpha=f.on(5, delay=0.3))
+        f.text("How a Neural Network Learns", f.cx, 400 * s, 76 * s, "accent", alpha=f.on(5, delay=0.3))
         f.rect(560 * s, 560 * s, 800 * s, 200 * s, 24 * s, fill="surface", stroke="border", width=2 * s, alpha=f.on(6))
         f.text("The full article", f.cx, 620 * s, 36 * s, "muted", "semibold", alpha=f.on(6))
         f.text("How Machines Learn", f.cx, 690 * s, 52 * s, "text", alpha=f.on(6))

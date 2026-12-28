@@ -1538,6 +1538,7 @@
     linkedin: false
     instagram: false
     facebook: false
+    youtube: true
 - id: what-a-large-language-model-is
   title: "What a Large Language Model Is: Foundation Models in Plain English"
   status: published
