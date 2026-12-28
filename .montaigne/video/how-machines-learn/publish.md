@@ -1,11 +1,15 @@
 # How Machines Learn — publishing
 
-Files (in ~/Downloads):
+Files (made with the video skill, in `videos/how-machines-learn/`):
 
-- `how-machines-learn.mp4`: 5:31, 1920×1080, no captions burned in.
-- `how-machines-learn.srt`: the English subtitles, to upload with the long video.
-- `how-machines-learn-short.mp4`: 1:11, 1920×1080, captions burned in. For X and LinkedIn. It
-  is horizontal: YouTube treats it as a normal video, not a Short.
+- `how-machines-learn-long.mp4`: 5:43, 1920×1080, no captions burned in.
+- `how-machines-learn-long.srt`: the English subtitles, to upload with the long video.
+- `how-machines-learn-thumbnail.jpg`: 1280×720, the long video's thumbnail.
+- `how-machines-learn-short.mp4`: 1:14, vertical 1080×1920, captions burned in. For YouTube Shorts and X
+  (under the 140 s of a free account).
+- `how-machines-learn-short-thumbnail.jpg`: 1080×1920, the Short's thumbnail.
+
+The chapters are in `how-machines-learn-chapters.txt`, beside this file.
 
 ## YouTube — the long video
 
@@ -21,22 +25,22 @@ How Machines Learn: From a Straight Line to a Neural Network
 Description:
 
 ```
-Everyone says that machines learn. Almost nobody explains what that means. The answer is less mysterious than it sounds: a machine makes a guess, measures the error, and takes a small step, again and again. In five and a half minutes, without math: a line through house prices, dogs or muffins, neurons and networks, text as numbers, and attention.
+Everyone says that machines learn. Almost nobody explains what that means. The answer is less mysterious than it sounds: a machine makes a guess, measures the error, and takes a small step, again and again. In under six minutes, without math: a line through house prices, dogs or muffins, neurons and networks, text as numbers, and attention.
 
 📖 The full article: https://code4projects.org/how-machines-learn/?utm_source=youtube&utm_medium=video&utm_campaign=how-machines-learn
 
 Chapters
 0:00 What does "learning" mean?
-0:20 Rules or examples?
-0:47 A line that learns
-1:57 Dog or muffin?
-2:30 From one neuron to a network
-3:32 Text is numbers too
-4:20 Attention
-5:10 Recap and next episode
+0:21 Rules or examples?
+0:48 A line that learns
+2:01 Dog or muffin?
+2:36 From one neuron to a network
+3:39 Text is numbers too
+4:29 Attention
+5:21 Recap and next episode
 
 The second episode of "Generative & Agentic AI: From Foundations to Autonomous Platforms".
-Previous episode, What AI Really Is: https://code4projects.org/what-ai-really-is/?utm_source=youtube&utm_medium=video&utm_campaign=what-ai-really-is
+Previous episode, What AI Really Is: https://www.youtube.com/watch?v=-D6J3U-hs2I
 
 Want the details? How a Neural Network Learns follows a real network while it learns to read handwritten digits: https://code4projects.org/how-a-neural-network-learns/?utm_source=youtube&utm_medium=video&utm_campaign=how-a-neural-network-learns
 
@@ -52,12 +56,45 @@ Tags:
 how machines learn, machine learning, machine learning explained, neural network, neural networks explained, artificial neuron, linear regression, gradient descent, classification, deep learning, attention, Transformer, large language model, AI for beginners, artificial intelligence
 ```
 
-Settings: language English; upload `how-machines-learn.srt` under Subtitles as English; category
-Education; not made for kids. Thumbnail: the line through the house prices.
+Settings: language English; upload `how-machines-learn-long.srt` under *Subtitles → Upload file* as
+English; category Education; not made for kids.
+Thumbnail: `videos/how-machines-learn/how-machines-learn-thumbnail.jpg`, under *Thumbnail → Upload file*.
+
+## YouTube Shorts — the vertical short
+
+Upload `how-machines-learn-short.mp4` from the YouTube app or Studio; once the long video is
+published, link it as the Short's related video so viewers can go on to the full episode.
+Thumbnail: `how-machines-learn-short-thumbnail.jpg`, in YouTube Studio → Content → Shorts → the
+Short → Thumbnail → Upload file (or in the Studio app: Edit → Edit thumbnail).
+No subtitle file on the Short: its captions are burned in, and an `.srt` would show them twice.
+
+Title:
+
+```
+How a Machine Really Learns: Guess, Measure, Adjust
+```
+
+Description:
+
+```
+"The machine learns." Everyone says it, almost nobody explains it. It makes a guess, measures the error, and takes a small step. From a line through six house prices to a large language model, it's the same idea.
+
+The full episode: [link to the long video]
+📖 The article: https://code4projects.org/how-machines-learn/?utm_source=shorts&utm_medium=video&utm_campaign=how-machines-learn
+
+#MachineLearning #AI #Shorts
+```
+
+Tags:
+
+```
+how machines learn, machine learning, gradient descent, neural network, attention, large language model, AI explained
+```
 
 ## X — the short
 
-Upload `how-machines-learn-short.mp4` with the post, and the link in the first reply.
+Upload `how-machines-learn-short.mp4` with the post, and the link in the first reply (posts with a
+link reach fewer people on a free account).
 
 Post (160 characters):
 
@@ -73,23 +110,8 @@ First reply:
 How a machine really learns, explained without math: https://code4projects.org/how-machines-learn/?utm_source=twitter&utm_medium=social&utm_campaign=how-machines-learn
 ```
 
-## YouTube — the short (optional)
-
-It shows as a normal video (horizontal), not in the Shorts feed.
-
-Title:
+Second reply (once the long video is up):
 
 ```
-How a Machine Learns, in 70 Seconds
-```
-
-Description:
-
-```
-"The machine learns." Everyone says it, almost nobody explains it. It guesses, measures the error, takes a small step. That's it, from house prices to ChatGPT.
-
-The full episode: [link to the long video]
-📖 The article: https://code4projects.org/how-machines-learn/?utm_source=shorts&utm_medium=video&utm_campaign=how-machines-learn
-
-#MachineLearning #AI
+The full 6-minute episode on YouTube: [link to the long video]
 ```

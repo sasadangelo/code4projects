@@ -1,0 +1,10 @@
+0:00 A mind, or a file of numbers?
+0:24 One model per problem
+1:21 A model is a function
+2:03 Temperature
+2:27 Why a chatbot seems to remember
+3:20 Tokens and embeddings
+4:18 What "7 billion parameters" means
+5:50 Encoder and decoder
+6:43 Base models and chat models
+7:38 Recap and next episode
