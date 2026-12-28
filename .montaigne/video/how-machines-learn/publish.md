@@ -79,7 +79,7 @@ Description:
 ```
 "The machine learns." Everyone says it, almost nobody explains it. It makes a guess, measures the error, and takes a small step. From a line through six house prices to a large language model, it's the same idea.
 
-The full episode: https://www.youtube.com/watch?v=eNdR2C-srCs
+The full episode: https://www.youtube.com/watch?v=dQ93iS79QGg
 📖 The article: https://code4projects.org/how-machines-learn/?utm_source=shorts&utm_medium=video&utm_campaign=how-machines-learn
 
 #MachineLearning #AI #Shorts
@@ -113,5 +113,5 @@ How a machine really learns, explained without math: https://code4projects.org/h
 Second reply (once the long video is up):
 
 ```
-The full 6-minute episode on YouTube: https://www.youtube.com/watch?v=eNdR2C-srCs
+The full 6-minute episode on YouTube: https://www.youtube.com/watch?v=dQ93iS79QGg
 ```

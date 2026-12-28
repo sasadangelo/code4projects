@@ -43,7 +43,7 @@ Chapters
 6:43 Recap and next episode
 
 The third episode of "Generative & Agentic AI: From Foundations to Autonomous Platforms", an optional deep dive.
-Previous episode, How Machines Learn: https://www.youtube.com/watch?v=eNdR2C-srCs
+Previous episode, How Machines Learn: https://www.youtube.com/watch?v=dQ93iS79QGg
 Next episode, What a Large Language Model Is: https://www.youtube.com/watch?v=b9C4vkfIY4M
 
 #Backpropagation #NeuralNetworks #AI
