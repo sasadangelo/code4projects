@@ -10,6 +10,8 @@ image: /assets/img/what-a-large-language-model-is-hero.svg
 excerpt: "What is inside a large language model, explained without math: foundation models, tokens, parameters, quantization, and why a chatbot seems to remember."
 categories:
   - "Artificial Intelligence"
+sitemap:
+  lastmod: 2026-12-28
 ---
 
 ![What a Large Language Model Is: Foundation Models in Plain English]({{ site.baseurl }}/assets/img/what-a-large-language-model-is-hero.svg){:width="760" height="400" .responsive_img}
@@ -92,9 +94,11 @@ In the previous article I said that a network only understands numbers, and that
 
 Model names often end with a number: Llama 7B, Mistral 7B, Llama 70B. The B stands for billions, and the number counts the **parameters**: the weights and biases of the network, the same kind of numbers as the `a` and `b` of the house price line in the previous article. A 7B model has seven billion of them, all set during training.
 
-Andrej Karpathy, in his excellent one-hour [Intro to Large Language Models](https://www.youtube.com/watch?v=zjkBMFhNj_g), describes an open model as two files: a large file with the parameters, and a small program that runs them. That is literally how many models are distributed. You download a file, and the file *is* the model.
+Andrej Karpathy, in his excellent one-hour [Intro to Large Language Models](https://www.youtube.com/watch?v=zjkBMFhNj_g), sums up an open model in two parts: the parameters, and a program that runs them. His example, Llama 2 70B, is a 140 GB file of parameters next to about 500 lines of C.
 
-How large is that file? Each parameter is stored as a number, and the size depends on how many bits each number uses:
+Today, on [Hugging Face](https://huggingface.co/), a model is usually a folder: large files with the weights, often split into parts such as `model-00001-of-00004.safetensors`, and small ones such as `tokenizer.json`, with the tokenizer's vocabulary, and `config.json`, with the shape of the network. Programs such as llama.cpp and Ollama often use a single file in the [GGUF format](https://huggingface.co/docs/hub/gguf), which packs the weights together with that information. Either way, you download files, and the files *are* the model.
+
+How large are the weights? Each parameter is stored as a number, and the size depends on how many bits each number uses:
 
 | **Precision** | **Bits per parameter** | **Size of a 7B model** |
 |---|---|---|
@@ -138,7 +142,7 @@ To get an assistant, the base model is trained further, in two more phases:
 1. **Instruction tuning.** The model is trained on many examples of questions paired with good answers, often written by people. It learns the shape of a helpful reply.
 2. **Learning from human feedback.** People compare different answers and mark the better one, and the model is adjusted to prefer answers like those. This is where it learns to be polite, to refuse harmful requests, and to say "I'm not sure".
 
-The result is an **instruct** or **chat** model. When you download a model, the name usually tells you which kind it is: *Llama-3-8B* is a base model, *Llama-3-8B-Instruct* is the version tuned to follow instructions. For almost any application, the instruct version is the one you want.
+The result is an **instruct** or **chat** model. When you download a model, the name usually tells you which kind it is, though each maker uses its own word: *Llama-3-8B* is a base model and *Llama-3-8B-Instruct* is the version tuned to follow instructions and chat; Llama 2 called it *Llama-2-7b-chat*, and Google's Gemma adds *-it*. For almost any application, the instruct or chat version is the one you want.
 
 ## Conclusion
 
