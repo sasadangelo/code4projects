@@ -1564,6 +1564,8 @@
     linkedin: false
     instagram: false
     facebook: false
+    youtube: true
+    shorts: true
 - id: choosing-and-using-an-ai-model
   title: "Choosing and Using an AI Model: Tasks, Characteristics, and Risks"
   status: published

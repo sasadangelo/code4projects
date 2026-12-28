@@ -94,6 +94,9 @@ Tags:
 ChatGPT, large language model, how ChatGPT works, LLM explained, next token prediction, tokens, temperature, parameters, decoder, AI explained
 ```
 
+Published: long video https://www.youtube.com/watch?v=b9C4vkfIY4M, Short
+https://www.youtube.com/shorts/4c1SvnQVpoo (2026-12-28).
+
 ## X — the short
 
 Upload `what-a-large-language-model-is-short.mp4` with the post, and the link in the first reply.
