@@ -1506,6 +1506,8 @@
     linkedin: false
     instagram: false
     facebook: false
+    youtube: true
+    shorts: true
 - id: backpropagation-handwritten-digits
   title: "How a Neural Network Learns: Backpropagation Explained"
   status: published

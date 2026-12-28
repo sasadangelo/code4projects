@@ -10,6 +10,8 @@ image: /assets/img/how-a-neural-network-learns-hero.svg
 excerpt: "How a neural network learns to read handwritten digits, with pictures and real numbers instead of formulas: the cost, gradient descent, and backpropagation."
 categories:
   - "Artificial Intelligence"
+sitemap:
+  lastmod: 2026-12-28
 ---
 
 ![How a Neural Network Learns: Backpropagation Explained]({{ site.baseurl }}/assets/img/how-a-neural-network-learns-hero.svg){:width="760" height="400" .responsive_img}
@@ -183,7 +185,29 @@ The network has the same layers and the same 13,002 slots as at the start. Only 
 
 Backpropagation was made famous in 1986 by David Rumelhart, Geoffrey Hinton, and Ronald Williams, in a [paper in Nature](https://www.nature.com/articles/323533a0). It is still how almost every neural network is trained, including large language models. Hinton shared the [2024 Nobel Prize in Physics](https://www.nobelprize.org/prizes/physics/2024/press-release/) for his work on neural networks.
 
-The scale is different, the idea is the same. A model like Llama 3.1 8B has about 8 billion numbers instead of 13,002. Its guess is the next token of a text, as [Don't Fear Intelligent Machines, Work with Them]({{ site.baseurl }}/dont-fear-intelligent-machines-work-with-them/) shows step by step. Its cost measures how much probability it gave to the right next token. Backpropagation sends the blame back through its 32 layers, and gradient descent moves the 8 billion numbers a small step downhill. Then it repeats, for trillions of tokens.
+The scale is different, the idea is the same. A model like Llama 3.1 8B has about 8 billion numbers instead of 13,002, spread over 32 layers. What changes is where the right answers come from.
+
+### Any Book Is a Teacher
+
+For the digits, someone had to write the right answer next to every image. Nobody could do that for the text a language model reads, and nobody has to: the right answer is already in the text. Take any book, show the network how a sentence begins, and cover the next word. This is the opening of *Robinson Crusoe*, the example of the [previous article]({{ site.baseurl }}/how-machines-learn/):
+
+| **What the network sees** | **The right answer** |
+|---|---|
+| I was born in the year | 1632 |
+| I was born in the year 1632, in the | city |
+| I was born in the year 1632, in the city of | York |
+
+The network guesses, you uncover the word, and the book tells you whether the guess was right. Then you slide one word forward and do it again. It is still supervised learning, because every example has a right answer, but the answers come from the text itself and not from a person. That is why it is called *self-supervised learning*.
+
+The rest works like the digits:
+
+1. **The guess.** Instead of ten outputs, one per digit, the model has one for each token it knows, that is, each word or piece of a word: 128,256 for Llama 3.1. [Don't Fear Intelligent Machines, Work with Them]({{ site.baseurl }}/dont-fear-intelligent-machines-work-with-them/) follows one of these guesses step by step.
+2. **The cost.** The right answer is 1 for *York* and 0 for everything else. The formula is not the sum of squares we used for the digits, but it plays the same role: the less probability the model gave to the right token, the higher the cost.
+3. **The blame.** Backpropagation sends the error back through the 32 layers, and gradient descent moves the 8 billion numbers a small step downhill. Next time, *York* is a little more likely.
+
+Then it repeats, for trillions of tokens.
+
+> With digits, people supply the right answers. With text, the next word does.
 
 Nobody computes these steps by hand. Libraries such as PyTorch and TensorFlow build the backward pass automatically from the forward one, so the people who design a network only describe how the guess is computed.
 
@@ -197,7 +221,8 @@ In this article we covered:
 - the cost, which measures in one number how wrong the network is;
 - gradient descent, the walk downhill on the cost;
 - backpropagation, which sends the error backward as wishes, layer by layer;
-- batches and epochs, and a real training run where a random guess becomes the right answer.
+- batches and epochs, and a real training run where a random guess becomes the right answer;
+- how a language model trains the same way on any book, with the next word as the right answer.
 
 The [next article]({{ site.baseurl }}/what-a-large-language-model-is/) leaves digits behind and moves to language: what a large language model is, what is inside the files you download, and why a chatbot seems to remember what you told it.
 
