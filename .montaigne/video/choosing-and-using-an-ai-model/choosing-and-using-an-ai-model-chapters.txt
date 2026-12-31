@@ -1,0 +1,13 @@
+0:00 When the LLM is the problem
+0:25 Three questions, in this order
+0:41 Can ordinary code do it?
+1:13 Can a simpler AI approach do it?
+1:56 When you need an LLM
+2:19 The application around the model
+3:15 How to read a model's name
+3:50 Will it fit on my laptop?
+4:21 How much can it read?
+5:02 What it costs
+5:45 Your computer, or theirs?
+6:07 What can still go wrong
+6:42 The recap, and the next episode

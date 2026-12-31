@@ -1,0 +1,13 @@
+0:00 Who is bigger, a dog or a cat?
+0:25 The tokenizer: words become numbers
+1:12 The embedding matrix: a number becomes a vector
+1:55 A vector is a point in space
+2:33 Adding the position
+3:20 The decoder: 32 layers
+4:12 The unembedding matrix: a score for every token
+5:01 Softmax: from scores to probabilities
+5:48 The temperature
+6:28 Choosing the token
+7:07 And again, for every token
+7:37 Just a tool
+8:08 Don't fear it, work with it

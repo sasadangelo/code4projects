@@ -26,6 +26,16 @@ You should read this article if:
 - you want to understand the risks of AI well enough to explain them to your team or your manager;
 - you suspect that "we'll add AI" is a bigger decision than it sounds, and want to know why.
 
+## Do You Need an LLM at All?
+
+Most projects start from the question "which LLM should we use?". It is the last question, not the first.
+
+1. **Can ordinary code do it?** If a task has one right answer and you can write the steps, write the code. "Is this repair under warranty?" is a comparison between two dates: code gives the same answer every time, with no hallucinations, no tokens to pay, and no waiting.
+2. **Can a simpler AI approach do it?** Sorting emails is classification. Forecasting next month's repairs is regression. Keeping the water of a coffee machine at the right temperature can be fuzzy logic. These techniques are small, fast, and easy to check.
+3. **Only then: which LLM?** When the task is made of open language, such as understanding a free-form message or writing a reply, an LLM is the right tool, and the rest of this article helps you choose one.
+
+Skip the first two questions, and the LLM can become the problem instead of the solution.
+
 ## No Model Does Everything
 
 There is no single system that is best at every task, and most AI in use today is not generative at all, as the [map of the field]({{ site.baseurl }}/what-ai-really-is/) in the first article showed. Models are trained for specific purposes, and the right choice depends on the kind of data you have and what you need to do with it. The architectures from the previous article give a useful way to organize them:
@@ -58,7 +68,7 @@ Take a support system that answers customer questions using the company's manual
 ![Six steps of a support assistant: identify the customer, search the manuals, build the prompt, call the language model, check the answer, log and show it; only the fourth step is AI]({{ site.baseurl }}/assets/img/choosing-and-using-an-ai-model-application.svg){:width="760" height="400" loading="lazy" .responsive_img}
 *Five steps of ordinary code around one model call*
 
-One step out of six calls the model. The other five decide what the model sees, what it is allowed to say, and what happens when it is wrong. A car is a good comparison: the engine is essential, but nobody would drive an engine without brakes, a steering wheel, and seat belts. Building an AI application is, for the most part, building the car around the engine, which is exactly what you do in the [LangChain chatbot series]({{ site.baseurl }}/build-your-own-llm-chatbot-with-python-and-langchain-part-1/).
+One step out of six calls the model. The other five decide what the model sees, what it is allowed to say, and what happens when it is wrong. This code around the model is often called the *harness*. A car is a good comparison: the engine is essential, but nobody would drive an engine without brakes, a steering wheel, and seat belts. Building an AI application is, for the most part, building the car around the engine, which is exactly what you do in the [LangChain chatbot series]({{ site.baseurl }}/build-your-own-llm-chatbot-with-python-and-langchain-part-1/).
 
 This has a reassuring side. The skills that make good software, clear requirements, testing, security, and monitoring, are the same skills that make a good AI application.
 
@@ -136,6 +146,7 @@ These are the terms from the whole introduction, in one place:
 - **Quantization** — storing parameters with fewer bits to make a model smaller and faster.
 - **Fine-tuning** — continuing the training of a model on a small, specific data set.
 - **RAG** — retrieval-augmented generation: giving the model relevant documents together with the question.
+- **Harness** — the ordinary code around a model, which decides what it sees and checks what it answers.
 - **Hallucination** — a confident answer that is not true.
 - **Bias** — distortions in data or models that lead to unfair results.
 - **AI Act** — the European Union's regulation on artificial intelligence, based on the level of risk.
@@ -146,6 +157,7 @@ Choosing an AI model is an engineering decision like any other: match the tool t
 
 In this article we covered:
 
+- the three questions to ask before choosing an LLM: ordinary code, a simpler AI approach, and only then which LLM;
 - why no model does everything, and how tasks map to models;
 - why an AI application is mostly ordinary code around one model call;
 - how to read a model card, and what a model costs to train and to use;

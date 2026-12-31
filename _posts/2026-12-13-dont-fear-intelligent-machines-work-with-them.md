@@ -68,7 +68,7 @@ Here is our prompt, split by the Llama 3.1 tokenizer, with the numbers that GPT-
 
 A few things to notice:
 
-- **Ten tokens.** Seven words and three punctuation marks. The comma and the question mark are tokens of their own.
+- **Ten tokens.** Eight words and two punctuation marks. The comma and the question mark are tokens of their own.
 - **The space belongs to the word.** The `Ġ` symbol is how the Llama tokenizer writes a space. `Ġdog` means "a space followed by *dog*", and it is a different token from `dog` at the start of a sentence.
 - **The same word gets the same number.** Both occurrences of `Ġa` are token 264.
 - **Every model has its own numbers.** *Dog* is 5679 for Llama and 6446 for GPT-4o.
