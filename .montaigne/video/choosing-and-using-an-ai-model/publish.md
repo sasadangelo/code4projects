@@ -75,7 +75,7 @@ Description:
 ```
 "Is my repair free?" An LLM can invent the answer; one line of code can't. Three questions before you use an LLM: can ordinary code do it? Can a simpler AI approach do it? And only then, which LLM?
 
-The full episode: [link of the long video]
+The full episode: https://www.youtube.com/watch?v=Kan_CKE0BM4
 📖 The article: https://code4projects.org/choosing-and-using-an-ai-model/?utm_source=shorts&utm_medium=video&utm_campaign=choosing-and-using-an-ai-model
 
 #LLM #AI #Shorts
@@ -115,7 +115,7 @@ How to choose an AI model, read its name, and know what can go wrong: https://co
 Second reply (once the long video is up):
 
 ```
-The full 7-minute episode on YouTube: [link of the long video]
+The full 7-minute episode on YouTube: https://www.youtube.com/watch?v=Kan_CKE0BM4
 ```
 
 ## After the long video is published

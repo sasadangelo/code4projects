@@ -46,8 +46,7 @@ Previous episode, How a Neural Network Learns: https://www.youtube.com/watch?v=N
 
 Want to build one? The LangChain chatbot series keeps the conversation and resends it, exactly as in this video: https://code4projects.org/build-your-own-llm-chatbot-with-python-and-langchain-part-2/?utm_source=youtube&utm_medium=video&utm_campaign=build-your-own-llm-chatbot-with-python-and-langchain-part-2
 
-Next episode: Choosing and Using an AI Model.
-https://code4projects.org/choosing-and-using-an-ai-model/?utm_source=youtube&utm_medium=video&utm_campaign=choosing-and-using-an-ai-model
+Next episode, Choosing and Using an AI Model: https://www.youtube.com/watch?v=Kan_CKE0BM4
 
 #LLM #ChatGPT #AI
 ```

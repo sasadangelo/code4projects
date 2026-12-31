@@ -1539,6 +1539,7 @@
     instagram: false
     facebook: false
     youtube: true
+    shorts: true
 - id: what-a-large-language-model-is
   title: "What a Large Language Model Is: Foundation Models in Plain English"
   status: published
@@ -1597,6 +1598,8 @@
     linkedin: false
     instagram: false
     facebook: false
+    youtube: true
+    shorts: true
 - id: inside-the-decoder-attention
   title: "Inside the Decoder: How Attention Works"
   status: published
@@ -1670,6 +1673,8 @@
     linkedin: false
     instagram: false
     facebook: false
+    youtube: true
+    shorts: true
 - id: building-ai-agents-with-langchain-and-langgraph
   title: "What Is an AI Agent? Building Autonomous Workflows with LangChain and LangGraph"
   status: idea

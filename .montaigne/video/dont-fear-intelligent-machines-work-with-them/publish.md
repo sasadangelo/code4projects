@@ -43,7 +43,7 @@ Chapters
 8:08 Don't fear it, work with it
 
 The sixth episode of "Generative & Agentic AI: From Foundations to Autonomous Platforms".
-Previous episode, Choosing and Using an AI Model: [link of episode 5]
+Previous episode, Choosing and Using an AI Model: https://www.youtube.com/watch?v=Kan_CKE0BM4
 The first episode, What AI Really Is: https://www.youtube.com/watch?v=-D6J3U-hs2I
 What a Large Language Model Is: https://www.youtube.com/watch?v=b9C4vkfIY4M
 
@@ -80,7 +80,7 @@ Description:
 ```
 For a model like Llama 3.1, a dog is number 5679. That number becomes a point in a space with 4,096 dimensions, and a percentage picks the next word. No sentience, no intelligence: a tool that predicts the next token.
 
-The full episode: [link of the long video]
+The full episode: https://www.youtube.com/watch?v=aoarCcZrvoY
 📖 The article: https://code4projects.org/dont-fear-intelligent-machines-work-with-them/?utm_source=shorts&utm_medium=video&utm_campaign=dont-fear-intelligent-machines-work-with-them
 
 #ChatGPT #LLM #Shorts
@@ -115,5 +115,5 @@ Every step of the journey, with the real sizes and token numbers of Llama 3.1: h
 Second reply (once the long video is up):
 
 ```
-The full 9-minute episode on YouTube: [link of the long video]
+The full 9-minute episode on YouTube: https://www.youtube.com/watch?v=aoarCcZrvoY
 ```
